@@ -4,7 +4,7 @@
 
 **Justicier radical** — Vigilante · Ghost 4.9
 
-Void tue les « assassins » mais épargne voleurs et dealers. Il se dit ancienne victime et se méfie d'Ember. Hizo se demande s'il lui est lié.
+Void est le nom de justicier de Hizo Vertini. Il tue les « assassins » mais épargne voleurs et dealers, se dit ancienne victime et se méfie d'Ember.
 
 ## Fiche (unodex)
 
@@ -22,12 +22,12 @@ Void tue les « assassins » mais épargne voleurs et dealers. Il se dit ancienn
 
 - 27/08 · Combat : Abat Parish (amplifiée) ; expose ses balles à fausse overdose.
 - 12/10 · Combat : Affronte Silvio, Rocco et Mara.
-- 23/10 · Intrigue : Hizo soupçonne qu'il est lié à Void « de manière plus proche ».
+- 23/10 · Intrigue : Hizo se demande s'il est lié à Void « de manière plus proche » : c'est lui sous le masque.
 
 ## Événements
 
-- **27/08 → 28/08 · Void, Kuyo et Le Pinceau contre des amplifiés** (Justiciers · Lovun) : Une patrouille nocturne affronte six « soldats » dopés aux amplificateurs : Parish (niveau 4.8 poussé à ~5.9, 12 de Speed) domine un moment. Kuyo exige qu'on lui rende les amplificateurs, les détruit, et veut laisser les adversaires en vie par peur d'Ember. Void abat Parish, inconsciente, d'une balle ; il explique que ses balles contiennent une drogue artisanale censée faire passer la mort pour une overdose à l'autopsie. Le Pinceau lui demande s'il travaille pour Ember : « trop laxistes à mes yeux ».
-- **12/10 → 15/10 · Void contre Silvio, Rocco et Mara** (Justiciers · Lovun) : Void, justicier radical, fait le ménage chez les voleurs. Silvio surgit en applaudissant : « Tout le quartier te cherche ». Négociation puis combat ; Void s'enfonce dans le sol pour surprendre Rocco.
+- **27/08 → 28/08 · Void (Hizo), Kuyo et Le Pinceau contre des amplifiés** (Justiciers · Lovun) : Une patrouille de nuit, avec Void (Hizo sous le masque), affronte six « soldats » dopés aux amplificateurs. Parish, 4.8 poussée à environ 5.9 et 12 de Speed, domine un moment. Kuyo exige qu'on lui rende les amplificateurs, les détruit, et veut laisser les adversaires en vie par peur d'Ember. Void abat Parish d'une balle alors qu'elle est inconsciente : ses balles contiennent une drogue artisanale censée faire passer la mort pour une overdose à l'autopsie. Le Pinceau lui demande s'il travaille pour Ember. « Trop laxistes à mes yeux », répond-il.
+- **12/10 → 15/10 · Void (Hizo) contre Silvio, Rocco et Mara** (Justiciers · Lovun) : Void, justicier radical, fait le ménage chez les voleurs. Silvio surgit en applaudissant : « Tout le quartier te cherche. » Après la négociation, le combat. Void s'enfonce dans le sol pour surprendre Rocco.
 
 ## Partenaires de scène (messages échangés)
 

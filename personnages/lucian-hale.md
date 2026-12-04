@@ -26,7 +26,7 @@ Source : https://docs.google.com/document/d/13dXO2_CJHjxc6leu1R9ct9RAO3A_3BTA1TB
 
 ## Événements
 
-- **1/09 → 2/09 · Ablaze vend des amplificateurs « pour les tests d'Ember »** (Intrigue · Quartiers de Wellston) : Ablaze (fiche Ember) écoule des drogues amplificatrices à des gens « dans le besoin » pour les tests d'Ember et met en garde Le Pinceau. Lucian Hale rejoint Wellston avec un stock acheté au marché noir pour le revendre.
+- **1/09 → 2/09 · Ablaze vend des amplificateurs « pour les tests d'Ember »** (Intrigue · Quartiers de Wellston) : Dans les quartiers de Wellston, Ablaze écoule des drogues amplificatrices à des gens « dans le besoin », pour les tests d'Ember, et met Le Pinceau en garde. Au même moment, Lucian Hale arrive à Wellston avec un stock acheté au marché noir, qu'il compte revendre.
 
 ## Partenaires de scène (messages échangés)
 

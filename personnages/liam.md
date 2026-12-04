@@ -4,7 +4,7 @@
 
 ## Événements
 
-- **21/10 · Randonnée : l'encerclement par Liam et les masqués** (Combat · Limite de la ville) : Arlo tient la barrière, Blyke et Isen guident vers l'endroit où l'arc des masqués est le moins serré, Lucina relie ses compagnons par télépathie. Liam, flaque d'eau devenue silhouette, noie presque Julia dans une bulle. Hizo, caché, force sa vibration pour faire passer certains à travers le sol, mais moins longtemps que d'habitude. Beta, dont la capacité revient vers 21:30, retourne à l'attaque avec des douleurs plus rapides.
+- **21/10 · Randonnée : l'encerclement par Liam et les masqués** (Combat · Limite de la ville) : Arlo tient la barrière. Blyke et Isen guident le groupe vers l'endroit où l'arc des masqués est le moins serré, pendant que Lucina relie ses compagnons par télépathie. Liam, flaque d'eau devenue silhouette, noie presque Julia dans une bulle. Caché, Hizo force sa vibration pour faire passer certains à travers le sol, mais moins longtemps que d'habitude. Vers 21 h 30, la capacité de Beta revient : elle retourne à l'attaque, avec des douleurs plus rapides.
 
 ## Mystères liés
 

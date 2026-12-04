@@ -37,10 +37,10 @@ Source : https://marcmarquez.vercel.app/
 
 ## Événements
 
-- **22/08 · Ice contre Mitsu sur la plage** (Combat · Plage de Westview) : Ice plante un pic de glace dans l'épaule de Mitsu. Marc et Telemachus assistent à la scène ; Marc analyse déjà tout le monde avec son Passif.
-- **23/08 → 26/08 · ★ Affrontement inter-écoles Agwin vs Westview** (Tournant · Zone Turf Wars) : Le grand événement de la rentrée. Hizo (roi d'Agwin) tient tête à Mitsu mais repart blessé, sur une canne artisanale ; Irene écrase Ice avec une sphère de pression, sans que celle-ci n'abandonne ; Beta soigne jusqu'à l'épuisement. L'item « FIN AFFRONTEMENT » est consommé le 26.
-- **8/09 · Marc défie Kael à la vieille maison** (Combat · Vieille maison, Wellston) : Marc cherche des 1v1 pour étoffer ses « données » ; Kael accepte à contrecœur. Marc enregistre : invocation de lames d'ombres, défense basse.
-- **11/09 → 22/09 · ★ Rassemblement inter-écoles** (Tournant · Gymnase de Westview) : Les quatre proviseurs réunissent les élèves : trois zones d'entraînement (combat, théorie, soutien), yeux bandés pour certains. Cours de théorie le 17, exercices en binômes le 22 (Telemachus × Marc, Lucina × Ice). Issei est emmené à l'infirmerie.
+- **22/08 · Ice contre Mitsu sur la plage** (Combat · Plage de Westview) : Sur la plage de Westview, Ice plante un pic de glace dans l'épaule de Mitsu. Marc et Telemachus regardent la scène. Marc, lui, analyse déjà tout le monde grâce à son Passif.
+- **23/08 → 26/08 · ★ Affrontement inter-écoles Agwin vs Westview** (Tournant · Zone Turf Wars) : Les deux écoles se font face à Zone Turf Wars, et la rentrée prend des allures de guerre. Hizo, roi d'Agwin, tient tête à Mitsu ; il quitte le terrain blessé, appuyé sur une canne artisanale, mais debout. Irene, elle, écrase Ice sous une sphère de pression, et Ice, malgré tout, refuse d'abandonner. Beta soigne sans relâche, jusqu'à s'effondrer d'épuisement. Le 26, l'item « FIN AFFRONTEMENT » est consommé : l'affrontement est terminé, mais les rangs ne seront plus les mêmes.
+- **8/09 · Marc défie Kael à la vieille maison** (Combat · Vieille maison, Wellston) : À la vieille maison de Wellston, Marc cherche des 1v1 pour étoffer ses « données ». Kael accepte à contrecœur. Marc note tout : invocation de lames d'ombres, défense basse.
+- **11/09 → 22/09 · ★ Rassemblement inter-écoles** (Tournant · Gymnase de Westview) : Pour la première fois, les quatre proviseurs réunissent tous les élèves sous le même toit, au gymnase de Westview. Trois zones d'entraînement s'ouvrent : combat, théorie, soutien, certains les yeux bandés. Le 17, on s'assoit pour le cours de théorie ; le 22, on passe aux exercices en binômes : Telemachus avec Marc, Lucina avec Ice. Issei, lui, termine la journée à l'infirmerie.
 
 ## Partenaires de scène (messages échangés)
 

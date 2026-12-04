@@ -4,48 +4,52 @@ Un fichier lisible par personnage, généré à partir des données du site (`si
 
 | Personnage | Messages |
 |---|---|
-| [Beta](beta.md) | 358 |
-| [Telemachus](telemachus.md) | 356 |
-| [Lucina](lucina.md) | 271 |
-| [Ice](ice.md) | 256 |
-| [Louis](louis.md) | 224 |
-| [Isaure](isaure.md) | 217 |
-| [Kaïra](kaira.md) | 182 |
-| [Mitsu](mitsu.md) | 163 |
-| [Kael](kael.md) | 131 |
-| [Julia](julia.md) | 126 |
+| [Telemachus](telemachus.md) | 373 |
+| [Beta](beta.md) | 362 |
+| [Lucina](lucina.md) | 287 |
+| [Ice](ice.md) | 269 |
+| [Louis](louis.md) | 237 |
+| [Isaure](isaure.md) | 220 |
+| [Kaïra](kaira.md) | 185 |
+| [Mitsu](mitsu.md) | 165 |
+| [Kael](kael.md) | 150 |
+| [Julia](julia.md) | 134 |
 | [Hizo Vertini](hizo-vertini.md) | 113 |
-| [Irene](irene.md) | 105 |
-| [Leonie](leonie.md) | 98 |
+| [Irene](irene.md) | 106 |
+| [Leonie](leonie.md) | 99 |
 | [Arlequin](arlequin.md) | 93 |
-| [Soren](soren.md) | 74 |
-| [Byron](byron.md) | 71 |
+| [Byron](byron.md) | 91 |
+| [Soren](soren.md) | 78 |
+| [Laura](laura.md) | 67 |
 | [Marie](marie.md) | 59 |
 | [Volcan](volcan.md) | 59 |
 | [Vitalis](vitalis.md) | 59 |
+| [Wu Dao](wu-dao.md) | 57 |
 | [Keito](keito.md) | 56 |
 | [Power](power.md) | 54 |
-| [Laura](laura.md) | 52 |
-| [Marou](marou.md) | 46 |
+| [Marou](marou.md) | 47 |
 | [Kaito Vance](kaito-vance.md) | 41 |
 | [Blyke](blyke.md) | 40 |
 | [Marc](marc.md) | 39 |
 | [Void](void.md) | 37 |
 | [Silvio](silvio.md) | 37 |
 | [Silas](silas.md) | 36 |
+| [Orion](orion.md) | 33 |
 | [Rocco](rocco.md) | 27 |
+| [Elina](elina.md) | 27 |
 | [Issei](issei.md) | 26 |
 | [Le Pinceau](le-pinceau.md) | 26 |
 | [Isen](isen.md) | 26 |
 | [Elizabeth Shaw](elizabeth-shaw.md) | 25 |
 | [Ilya](ilya.md) | 25 |
 | [Mara](mara.md) | 25 |
+| [Orrin](orrin.md) | 25 |
 | [Rein](rein.md) | 24 |
 | [Elias](elias.md) | 24 |
-| [John](john.md) | 20 |
-| [Orrin](orrin.md) | 20 |
+| [John](john.md) | 24 |
 | [Garance](garance.md) | 19 |
 | [Ramlethal Valentine](ramlethal-valentine.md) | 16 |
+| [Axel](axel.md) | 16 |
 | [Arlo](arlo.md) | 15 |
 | [Tobias](tobias.md) | 15 |
 | [Sibyl](sibyl.md) | 15 |
@@ -67,3 +71,5 @@ Un fichier lisible par personnage, généré à partir des données du site (`si
 | [Parish](parish.md) | 8 |
 | [Harris](harris.md) | 8 |
 | [Remi](remi.md) | 8 |
+| [Skaði](ska-i.md) | 4 |
+| [Ruby](ruby.md) | 1 |

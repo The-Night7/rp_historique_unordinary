@@ -1,6 +1,6 @@
 # Julia
 
-126 messages · du 12/08 au 8/11 · 36 scènes
+134 messages · du 12/08 au 10/11 · 39 scènes
 
 **Télépathe discrète** — Wellston · Mental · Telepathy 4.4 → 4.5
 
@@ -35,20 +35,21 @@ Julia protège plus qu'elle ne combat. Durant la randonnée, elle est presque no
 
 ## Événements
 
-- **12/08 → 17/08 · Julia vole au secours de Leonie** (Rencontre · Rue de Wellston) : Leonie (Agwin, 2.2) se fait bousculer par deux élèves de niveau ~3. Julia intervient par télépathie depuis un banc, puis les met à terre. Premier contact, Leonie confie son rêve de devenir « aussi puissante que toi ».
-- **18/08 → 22/08 · Premier jour : Soren et Julia** (Rencontre · Lycée de Wellston) : Deux nouveaux au lycée, tous deux mal à l'aise dans la foule. Ils s'apprivoisent dans les couloirs (échange de numéros le 29 août).
-- **11/09 → 22/09 · ★ Rassemblement inter-écoles** (Tournant · Gymnase de Westview) : Les quatre proviseurs réunissent les élèves : trois zones d'entraînement (combat, théorie, soutien), yeux bandés pour certains. Cours de théorie le 17, exercices en binômes le 22 (Telemachus × Marc, Lucina × Ice). Issei est emmené à l'infirmerie.
-- **20/10 · Sortie scolaire : trois groupes (plage, randonnée, ville)** (Intrigue · Plage / Limite de la ville / Rue) : Blyke répartit les élèves : plage (Telemachus, Isaure, Lucina en « Remi », Louis, Keito, la 2 m « Morgane » et Rein), randonnée (Beta en « Arlo », Blyke, Isen, Julia, Hizo, Lucina) et ville (Kaïra, Kael, Laura, Leonie, Mitsu, John, « Terrence »). À l'écran, certains joueurs incarnent un autre personnage : Beta joue Arlo, Telemachus joue Isen et Terrence, Lucina joue Remi.
-- **21/10 · Randonnée : l'encerclement par Liam et les masqués** (Combat · Limite de la ville) : Arlo tient la barrière, Blyke et Isen guident vers l'endroit où l'arc des masqués est le moins serré, Lucina relie ses compagnons par télépathie. Liam, flaque d'eau devenue silhouette, noie presque Julia dans une bulle. Hizo, caché, force sa vibration pour faire passer certains à travers le sol, mais moins longtemps que d'habitude. Beta, dont la capacité revient vers 21:30, retourne à l'attaque avec des douleurs plus rapides.
-- **22/10 → 28/10 · Hôpital : John et Hizo ne retrouvent pas leur capacité** (Intrigue · Hôpital de Westview) : 24 h après l'attaque, 4 élèves sont portés disparus ; John et Hizo, inconscients, se réveillent le 22 : vomissements, capacité impossible à activer. Kaito Vance prélève le sang d'Hizo, cherche un remède et note que plusieurs étudiants ont disparu avant d'être « retrouvés » ; Hizo se demande s'il est lié à Void. Mitsu sort le 24, Laura le 23 ; Louis, Julia, Mitsu et Kaïra s'y croisent et se lient.
-- **5/11 · Louis dévoile son niveau** (Rencontre · Hôpital de Westview) : « Je suis 1.7 », dit Louis, crispé comme s'il s'attendait à être maltraité. Mitsu répond 5.5 en espérant ne pas passer pour un de « ces hauts niveaux ».
+- **12/08 → 17/08 · Julia vole au secours de Leonie** (Rencontre · Rue de Wellston) : Deux élèves d'environ niveau 3 bousculent Leonie, 2.2, venue d'Agwin. Depuis un banc, Julia n'a pas besoin de se lever : par télépathie, elle les met à terre. Au premier contact, Leonie lui confie son rêve : devenir « aussi puissante que toi ».
+- **18/08 → 22/08 · Premier jour : Soren et Julia** (Rencontre · Lycée de Wellston) : Ils sont nouveaux tous les deux, et mal à l'aise dans la foule du lycée. Soren et Julia s'apprivoisent peu à peu dans les couloirs, jusqu'à échanger leurs numéros le 29 août.
+- **11/09 → 22/09 · ★ Rassemblement inter-écoles** (Tournant · Gymnase de Westview) : Pour la première fois, les quatre proviseurs réunissent tous les élèves sous le même toit, au gymnase de Westview. Trois zones d'entraînement s'ouvrent : combat, théorie, soutien, certains les yeux bandés. Le 17, on s'assoit pour le cours de théorie ; le 22, on passe aux exercices en binômes : Telemachus avec Marc, Lucina avec Ice. Issei, lui, termine la journée à l'infirmerie.
+- **20/10 · Sortie scolaire : trois groupes (plage, randonnée, ville)** (Intrigue · Plage / Limite de la ville / Rue) : Blyke répartit les élèves en trois groupes. À la plage : Telemachus, Isaure, Lucina en « Remi », Louis, Keito, la « Morgane » de 2 m et Rein. En randonnée : Beta en « Arlo », Blyke, Isen, Julia, Hizo et Lucina. En ville : Kaïra, Kael, Laura, Leonie, Mitsu, John et « Terrence ». À l'écran, certains joueurs incarnent un autre personnage : Beta joue Arlo, Telemachus joue Isen et Terrence, Lucina joue Remi.
+- **21/10 · Randonnée : l'encerclement par Liam et les masqués** (Combat · Limite de la ville) : Arlo tient la barrière. Blyke et Isen guident le groupe vers l'endroit où l'arc des masqués est le moins serré, pendant que Lucina relie ses compagnons par télépathie. Liam, flaque d'eau devenue silhouette, noie presque Julia dans une bulle. Caché, Hizo force sa vibration pour faire passer certains à travers le sol, mais moins longtemps que d'habitude. Vers 21 h 30, la capacité de Beta revient : elle retourne à l'attaque, avec des douleurs plus rapides.
+- **22/10 → 28/10 · Hôpital : John et Hizo ne retrouvent pas leur capacité** (Intrigue · Hôpital de Westview) : Vingt-quatre heures après l'attaque, quatre élèves sont portés disparus. John et Hizo, inconscients, se réveillent le 22 : vomissements, capacité impossible à activer. Kaito Vance prélève le sang d'Hizo, cherche un remède et remarque que plusieurs étudiants ont disparu avant d'être « retrouvés ». Hizo se demande s'il est lié à Void, qui n'est autre que lui sous le masque. Laura sort le 23, Mitsu le 24. Entre-temps, Louis, Julia, Mitsu et Kaïra s'y croisent et se lient.
+- **5/11 · Louis dévoile son niveau** (Rencontre · Hôpital de Westview) : « Je suis 1.7 », dit Louis, crispé, comme s'il s'attendait à être maltraité. Mitsu répond 5.5, en espérant ne pas passer pour un de « ces hauts niveaux ».
+- **8/11 → 10/11 · Louis, Mitsu et Julia se quittent à l'hôpital** (Lien · Hôpital de Westview) : Le 8 novembre, Louis dit qu'il se fait tard et qu'il va préparer ses affaires pour le lendemain. Mitsu leur souhaite un bon rétablissement et s'en va. Julia reste silencieuse : elle ne sait pas quoi dire. Louis lui souhaite un bon retour, en espérant la revoir « dans de meilleures circonstances ». Le 9, il lui propose de l'aide pour ses bagages ; elle refuse, elle rentrera en transports en commun. Le 10, Julia sort vers la gare et le remercie.
 
 ## Partenaires de scène (messages échangés)
 
+- Louis : 41
 - Leonie : 37
-- Louis : 34
 - Soren : 32
-- Mitsu : 24
+- Mitsu : 26
 - Lucina : 17
 - Hizo Vertini : 15
 - Beta : 13
@@ -57,7 +58,7 @@ Julia protège plus qu'elle ne combat. Durant la randonnée, elle est presque no
 ## Lieux (messages)
 
 - rue : 41
-- hopital-de-westview : 33
+- hopital-de-westview : 40
 - couloir-a : 14
 - entrée-du-lycée : 12
 - limite-de-la-ville : 9

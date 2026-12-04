@@ -23,9 +23,9 @@ Source : https://the-night7.github.io/digital-bugs-uno/index.html
 
 ## Événements
 
-- **25/08 → 28/08 · Hizo et Kaito Vance : la justice en question** (Intrigue · Starbucks d'Agwin) : L'avocat-justicier Kaito laisse sa carte à Hizo après un débat sur les justiciers qui corrompent ou contournent la justice. Hizo lui évoque une « vieille affaire » personnelle.
-- **31/08 → 7/09 · La lettre de Kaito à Hizo** (Intrigue · Chez Hizo) : Une enveloppe poussiéreuse : une clé USB avec les photos de trois personnes responsables de la mort des proches de Hizo. Il lance un appel le 4 septembre ; quelqu'un répond le 7 (bruit de moteur).
-- **22/10 → 28/10 · Hôpital : John et Hizo ne retrouvent pas leur capacité** (Intrigue · Hôpital de Westview) : 24 h après l'attaque, 4 élèves sont portés disparus ; John et Hizo, inconscients, se réveillent le 22 : vomissements, capacité impossible à activer. Kaito Vance prélève le sang d'Hizo, cherche un remède et note que plusieurs étudiants ont disparu avant d'être « retrouvés » ; Hizo se demande s'il est lié à Void. Mitsu sort le 24, Laura le 23 ; Louis, Julia, Mitsu et Kaïra s'y croisent et se lient.
+- **25/08 → 28/08 · Hizo et Kaito Vance : la justice en question** (Intrigue · Starbucks d'Agwin) : Dans un Starbucks d'Agwin, Kaito, avocat et justicier, discute avec Hizo des justiciers qui corrompent la justice ou la contournent. Il lui laisse sa carte. Hizo, lui, évoque une « vieille affaire » qui le touche de près.
+- **31/08 → 7/09 · La lettre de Kaito à Hizo** (Intrigue · Chez Hizo) : Une enveloppe poussiéreuse chez Hizo : dedans, une clé USB et les photos de trois personnes responsables de la mort de ses proches. Le 4 septembre, il lance un appel. Le 7, quelqu'un répond, dans un bruit de moteur.
+- **22/10 → 28/10 · Hôpital : John et Hizo ne retrouvent pas leur capacité** (Intrigue · Hôpital de Westview) : Vingt-quatre heures après l'attaque, quatre élèves sont portés disparus. John et Hizo, inconscients, se réveillent le 22 : vomissements, capacité impossible à activer. Kaito Vance prélève le sang d'Hizo, cherche un remède et remarque que plusieurs étudiants ont disparu avant d'être « retrouvés ». Hizo se demande s'il est lié à Void, qui n'est autre que lui sous le masque. Laura sort le 23, Mitsu le 24. Entre-temps, Louis, Julia, Mitsu et Kaïra s'y croisent et se lient.
 
 ## Mystères liés
 

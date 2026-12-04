@@ -4,7 +4,7 @@
 
 ## Événements
 
-- **12/10 → 15/10 · Void contre Silvio, Rocco et Mara** (Justiciers · Lovun) : Void, justicier radical, fait le ménage chez les voleurs. Silvio surgit en applaudissant : « Tout le quartier te cherche ». Négociation puis combat ; Void s'enfonce dans le sol pour surprendre Rocco.
+- **12/10 → 15/10 · Void (Hizo) contre Silvio, Rocco et Mara** (Justiciers · Lovun) : Void, justicier radical, fait le ménage chez les voleurs. Silvio surgit en applaudissant : « Tout le quartier te cherche. » Après la négociation, le combat. Void s'enfonce dans le sol pour surprendre Rocco.
 
 ## Partenaires de scène (messages échangés)
 

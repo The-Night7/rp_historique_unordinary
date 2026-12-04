@@ -4,7 +4,7 @@
 
 ## Événements
 
-- **4/09 → 5/09 · Dossier fédéral contre les justiciers** (Intrigue · Bureau de Wellston) : Valérie confirme l'identité de deux jeunes justiciers et cherche à destituer le directeur Vaughn, peu coopératif avec le bureau. Adrian reste prudent.
+- **4/09 → 5/09 · Dossier fédéral contre les justiciers** (Intrigue · Bureau de Wellston) : Au bureau de Wellston, Valérie confirme l'identité de deux jeunes justiciers et cherche à faire destituer le directeur Vaughn, qui coopère peu avec le bureau. Adrian reste prudent.
 
 ## Partenaires de scène (messages échangés)
 

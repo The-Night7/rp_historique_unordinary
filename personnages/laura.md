@@ -1,6 +1,6 @@
 # Laura
 
-52 messages · du 22/09 au 8/11 · 26 scènes
+67 messages · du 22/09 au 18/11 · 34 scènes
 
 **Eau et études** — Agwin · Liquids Manipulation 3.5 → 3.6
 
@@ -43,28 +43,29 @@ Source : https://docs.google.com/document/d/1poJ9DIJHwp6E4cqxgez8ErLyBKkEGN8Z7WO
 
 ## Événements
 
-- **22/09 → 29/09 · Laura croise Soren puis Louis** (Rencontre · Agwin → Rowden) : Laura (3.5, Agwin) se promène en uniforme, aide Soren, puis Louis lui montre le chemin de la bibliothèque à Rowden.
-- **20/10 · Sortie scolaire : trois groupes (plage, randonnée, ville)** (Intrigue · Plage / Limite de la ville / Rue) : Blyke répartit les élèves : plage (Telemachus, Isaure, Lucina en « Remi », Louis, Keito, la 2 m « Morgane » et Rein), randonnée (Beta en « Arlo », Blyke, Isen, Julia, Hizo, Lucina) et ville (Kaïra, Kael, Laura, Leonie, Mitsu, John, « Terrence »). À l'écran, certains joueurs incarnent un autre personnage : Beta joue Arlo, Telemachus joue Isen et Terrence, Lucina joue Remi.
-- **20/10 → 21/10 · ★ L'atténuateur : niveaux divisés par deux** (Tournant · Les trois groupes) : Un frisson, puis une IEM coupe tous les téléphones. Les capacités chutent : « nos niveaux viennent d'être divisés par deux » (John, qui a déjà croisé ces hommes) ; Blyke ne produit qu'un filet d'énergie, la vision d'Isen se brouille, Lucina ne peut plus manipuler les autres et ne relie plus que quelques esprits, Arlo sent sa barrière faiblir, Kael et Kaïra produisent des lames plus petites, Mitsu une faux qui dégage moins d'aura, Laura ne peut plus protéger personne, Leonie ne peut plus posséder. Kaïra estime l'effet à environ 1 h. Keito, lui, y est bien moins sensible.
-- **21/10 · Ville : John, Kael et Mitsu pris pour cibles** (Combat · Rue de Westview) : Des tirs de laser (environ niveau 6) visent John et Kael, un tireur à frappe sismique martèle Kael, un « bastion » bloque la lame lancée par Mitsu, qui reçoit trois tirs et perd l'usage de sa jambe droite. John a compris que Terrence était dans le coup (« traître »). Laura, blessée, rampe à couvert. À 21:04 une silhouette immobilise John et lui injecte une solution ; il copie quand même les capacités de Laura et Mitsu avant de s'évanouir.
-- **22/10 → 28/10 · Hôpital : John et Hizo ne retrouvent pas leur capacité** (Intrigue · Hôpital de Westview) : 24 h après l'attaque, 4 élèves sont portés disparus ; John et Hizo, inconscients, se réveillent le 22 : vomissements, capacité impossible à activer. Kaito Vance prélève le sang d'Hizo, cherche un remède et note que plusieurs étudiants ont disparu avant d'être « retrouvés » ; Hizo se demande s'il est lié à Void. Mitsu sort le 24, Laura le 23 ; Louis, Julia, Mitsu et Kaïra s'y croisent et se lient.
-- **6/11 · Laura et Kael sur la plage** (Combat · Plage de Westview) : Entraînement à 3.6 contre Kael, Laura augmente trop la pression de l'eau ; Kael saigne du nez, refuse l'hôpital.
+- **22/09 → 29/09 · Laura croise Soren puis Louis** (Rencontre · Agwin → Rowden) : En uniforme, Laura, 3.5, d'Agwin, se promène. Elle aide Soren, puis Louis lui montre le chemin de la bibliothèque, à Rowden.
+- **20/10 · Sortie scolaire : trois groupes (plage, randonnée, ville)** (Intrigue · Plage / Limite de la ville / Rue) : Blyke répartit les élèves en trois groupes. À la plage : Telemachus, Isaure, Lucina en « Remi », Louis, Keito, la « Morgane » de 2 m et Rein. En randonnée : Beta en « Arlo », Blyke, Isen, Julia, Hizo et Lucina. En ville : Kaïra, Kael, Laura, Leonie, Mitsu, John et « Terrence ». À l'écran, certains joueurs incarnent un autre personnage : Beta joue Arlo, Telemachus joue Isen et Terrence, Lucina joue Remi.
+- **20/10 → 21/10 · ★ L'atténuateur : niveaux divisés par deux** (Tournant · Les trois groupes) : D'abord un frisson. Puis une IEM coupe tous les téléphones, et les capacités s'effondrent : « nos niveaux viennent d'être divisés par deux », lâche John, qui a déjà croisé ces hommes. Blyke ne produit plus qu'un filet d'énergie. La vision d'Isen se brouille. Lucina ne peut plus manipuler personne et ne relie plus que quelques esprits. La barrière d'Arlo faiblit, les lames de Kael et de Kaïra rapetissent, la faux de Mitsu dégage moins d'aura. Laura ne peut plus protéger personne, Leonie ne peut plus posséder. Kaïra estime l'effet à environ une heure. Seul Keito, curieusement, y est bien moins sensible.
+- **21/10 · Ville : John, Kael et Mitsu pris pour cibles** (Combat · Rue de Westview) : En ville, les lasers (environ niveau 6) visent John et Kael. Un tireur à frappe sismique martèle Kael, un « bastion » bloque la lame de Mitsu, qui reçoit trois tirs et perd l'usage de sa jambe droite. John comprend que Terrence est dans le coup : « traître ». Laura, blessée, rampe à couvert. À 21 h 04, une silhouette immobilise John et lui injecte une solution. Avant de s'évanouir, il copie quand même les capacités de Laura et de Mitsu.
+- **22/10 → 28/10 · Hôpital : John et Hizo ne retrouvent pas leur capacité** (Intrigue · Hôpital de Westview) : Vingt-quatre heures après l'attaque, quatre élèves sont portés disparus. John et Hizo, inconscients, se réveillent le 22 : vomissements, capacité impossible à activer. Kaito Vance prélève le sang d'Hizo, cherche un remède et remarque que plusieurs étudiants ont disparu avant d'être « retrouvés ». Hizo se demande s'il est lié à Void, qui n'est autre que lui sous le masque. Laura sort le 23, Mitsu le 24. Entre-temps, Louis, Julia, Mitsu et Kaïra s'y croisent et se lient.
+- **6/11 · Laura et Kael sur la plage** (Combat · Plage de Westview) : À 3.6, Laura s'entraîne contre Kael sur la plage. Elle pousse trop fort la pression de l'eau : Kael saigne du nez et refuse l'hôpital.
+- **8/11 → 18/11 · Laura s'entraîne les yeux bandés contre Kael** (Combat · Plage de Westview) : Laura veut trouver les faiblesses et les points forts de son pouvoir pour devenir plus forte. Kael suggère de l'éloigner d'une source d'eau, puis de lui bander les yeux : sans voir l'eau, sa maîtrise est moins efficace, moins sereine. Elle accepte, à condition qu'il y aille doucement. Le 12, il fonce sur elle avec sa dague sombre ; elle lance des jets d'eau au hasard, sans voir d'où vient l'attaque. Le 14, elle sent la lame, repousse Kael d'un grand jet réflexe, lève la main : « Stop… tu m'as eue. » Il l'aide à se relever (« et me prendre la prison ? Non merci »). Laura constate que Kael n'est pas un haut niveau, et trouve injuste qu'un haut niveau s'en sorte toujours, quoi qu'il fasse. Le 18, elle le remercie et dit devoir rentrer à Agwin.
 
 ## Partenaires de scène (messages échangés)
 
-- Kael : 21
+- Kael : 34
 - Louis : 14
 - Kaïra : 9
 - Mitsu : 9
 - John : 8
 - Soren : 6
 - Keito : 5
-- Julia : 4
+- Julia : 5
 
 ## Lieux (messages)
 
+- plage : 27
 - centre-ville : 15
-- plage : 12
 - rue : 11
 - gare-rowden : 5
 - bibliothèque : 2

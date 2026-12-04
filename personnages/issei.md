@@ -28,7 +28,7 @@ Issei cherche des cibles plus faibles, perd contre Kael, s'entraîne, recommence
 
 ## Événements
 
-- **25/08 → 26/08 · Kael renverse son plateau sur Issei** (Combat · Cantine du lycée de Wellston) : Un accident (la sauce) dégénère. Kael sort ses Dark Blades ; Issei finit à l'infirmerie. Kael, nouveau depuis deux semaines, fait ses premiers points de combat.
+- **25/08 → 26/08 · Kael renverse son plateau sur Issei** (Combat · Cantine du lycée de Wellston) : Un plateau renversé, de la sauce : un accident, qui dégénère. Kael sort ses Dark Blades et Issei finit à l'infirmerie. Nouveau depuis deux semaines, Kael vient d'engranger ses premiers points de combat.
 
 ## Partenaires de scène (messages échangés)
 

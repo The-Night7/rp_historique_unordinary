@@ -4,7 +4,7 @@
 
 ## Événements
 
-- **1/11 → 3/11 · Quartier low-tier : Volcan (Ember) contre quatre boostés** (Combat · Quartier low-tier) : Vitalis bat quatre amplifiés (Tiago, Marek, Odile, Sibyl). Volcan, masquée, les exécute pour avoir acheté les amplificateurs (« ils vont en payer chaque gramme »). Vitalis la reconnaît à ses griffes de feu comme « Ember encore » mais pas la même femme qu'avant ; brûlée et ralentie, elle encaisse. Arlequin intervient et dérape sur plusieurs mètres, tenue noircie.
+- **1/11 → 3/11 · Quartier low-tier : Volcan (Ember) contre quatre boostés** (Combat · Quartier low-tier) : Vitalis bat quatre amplifiés : Tiago, Marek, Odile, Sibyl. Volcan, masquée, les exécute pour avoir acheté les amplificateurs : « ils vont en payer chaque gramme ». Vitalis reconnaît ses griffes de feu, « Ember encore », mais pas la même femme qu'avant. Brûlée et ralentie, elle encaisse. Arlequin intervient et dérape sur plusieurs mètres, la tenue noircie.
 
 ## Partenaires de scène (messages échangés)
 

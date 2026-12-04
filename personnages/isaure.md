@@ -2,7 +2,7 @@
 
 # Isaure
 
-217 messages · du 20/10 au 8/11 · 29 scènes
+220 messages · du 20/10 au 19/11 · 32 scènes
 
 **La fille de la dette** — Debt 6.7 · Status
 
@@ -58,14 +58,15 @@ Source : https://isaure-lazare.vercel.app/
 
 ## Événements
 
-- **20/10 · Sortie scolaire : trois groupes (plage, randonnée, ville)** (Intrigue · Plage / Limite de la ville / Rue) : Blyke répartit les élèves : plage (Telemachus, Isaure, Lucina en « Remi », Louis, Keito, la 2 m « Morgane » et Rein), randonnée (Beta en « Arlo », Blyke, Isen, Julia, Hizo, Lucina) et ville (Kaïra, Kael, Laura, Leonie, Mitsu, John, « Terrence »). À l'écran, certains joueurs incarnent un autre personnage : Beta joue Arlo, Telemachus joue Isen et Terrence, Lucina joue Remi.
-- **20/10 → 21/10 · Plage : Keito trahit le groupe** (Combat · Plage de Westview) : Keito (8.8) se révèle du côté des masqués, cercle de flammes bleues autour du groupe. Telemachus refuse d'y croire (« tu ne peux pas être Keito »). Morgane (2 m) encaisse et riposte mais, divisée par deux, guérit moins vite ; Remi et Telemachus combinent la foudre. Son niveau, divisé par deux par l'atténuateur (~4.4), est revenu à 8.8 une fois l'effet dissipé. Rein le prend à revers, puis se vide de son sang (coup dans le cou).
-- **21/10 · ★ Injections dans la nuque et enlèvements** (Tournant · Plage / Limite / Rue) : Rein reçoit un produit dans la nuque (sur la plage) ; Keito injecte lui-même Telemachus (« fais un petit dodo ») et l'emporte sur l'épaule ; un téléporteur pique Lucina puis l'enlève, et emmène aussi Kael ; Liam injecte Hizo ; John est piqué dans la rue. Isaure, touchée à la jambe, voit des seringues plantées dans la nuque de ses agresseurs et éprouve une fatigue soudaine. Des sbires préviennent : « l'atténuateur va cesser son effet ». La police arrive 5, 15 et 20 minutes plus tard selon le groupe.
-- **22/10 → 24/10 · « Un quart » : Telemachus et Lucina sous le niveau 2** (Lien · Wellston, café Woaba Boba, centre commercial de Westview) : Ils font le compte à Wellston : tous deux sous le niveau 2, aura bouchée, fourmillements constants chez lui. Pour récupérer le portable de Telemachus, Lucina et lui roulent une heure jusqu'au centre commercial ; elle a les jambes engourdies et renverse deux pots de plantes en entrant.
-- **23/10 → 24/10 · Le téléphone d'Isaure** (Lien · Rue, café, centre commercial de Westview) : Isaure, qui a perdu son portable lors de l'attaque, a récupéré celui de Lucina par erreur ; Beta l'accompagne, Telemachus et Lucina viennent l'échanger. Début de leur rapprochement.
-- **24/10 · ★ Isaure clone le téléphone de Telemachus et rejoint Arlequin** (Tournant · Messagerie privée) : Isaure, qui a pris son téléphone pour le sien sur la plage, l'a cloné et a vu les photos : « Le roi des fées, c'est toi. Je veux in. » Il fait l'idiot, puis lui demande où elle habite, la prévient qu'elle recevra « le nécessaire », de ne jamais parler sous le casque et de supprimer l'échange. « Les Arlequins venaient de devenir un peu plus qu'un mensonge. »
-- **27/10 → 1/11 · Isaure et Beta : la colline de Rowden** (Lien · Appartement d'Isaure, colline de Rowden) : Beta, épuisée, soigne Isaure. Balade jusqu'au coucher de soleil, veste partagée, Isaure la porte jusque chez elle. Dîner à deux, cauchemar de Beta.
-- **6/11 → 8/11 · ★ Beta et Isaure se déclarent** (Tournant · Parc de Westview) : 6 nov : Isaure avoue avoir compris sa propre attirance. 7 nov : « tu serais d'accord de sortir avec une potentielle criminelle ? », premier baiser. 8 nov : « je t'aime », pique-nique ravagé par les fourmis.
+- **20/10 · Sortie scolaire : trois groupes (plage, randonnée, ville)** (Intrigue · Plage / Limite de la ville / Rue) : Blyke répartit les élèves en trois groupes. À la plage : Telemachus, Isaure, Lucina en « Remi », Louis, Keito, la « Morgane » de 2 m et Rein. En randonnée : Beta en « Arlo », Blyke, Isen, Julia, Hizo et Lucina. En ville : Kaïra, Kael, Laura, Leonie, Mitsu, John et « Terrence ». À l'écran, certains joueurs incarnent un autre personnage : Beta joue Arlo, Telemachus joue Isen et Terrence, Lucina joue Remi.
+- **20/10 → 21/10 · Plage : Keito trahit le groupe** (Combat · Plage de Westview) : Keito, 8.8, se range du côté des masqués et ferme un cercle de flammes bleues autour du groupe. Telemachus refuse d'y croire : « tu ne peux pas être Keito ». Morgane, 2 m, encaisse et riposte, mais l'effet divise aussi sa guérison. Remi et Telemachus combinent la foudre. Le niveau de Keito, ramené à environ 4.4 par l'atténuateur, est revenu à 8.8 quand l'effet s'est dissipé. Rein le prend à revers, puis se vide de son sang : un coup dans le cou.
+- **21/10 · ★ Injections dans la nuque et enlèvements** (Tournant · Plage / Limite / Rue) : Dans les trois groupes, les silhouettes surgissent en même temps. Sur la plage, Rein reçoit un produit dans la nuque ; Keito injecte lui-même Telemachus, d'un murmure : « fais un petit dodo », et l'emporte sur l'épaule. Un téléporteur pique Lucina, l'enlève, puis emmène aussi Kael. Liam injecte Hizo. Dans la rue, John est piqué à son tour. Touchée à la jambe, Isaure voit des seringues plantées dans la nuque de ses agresseurs et ressent une fatigue soudaine. Les sbires préviennent : « l'atténuateur va cesser son effet ». La police arrive cinq, quinze ou vingt minutes plus tard, selon le groupe. Trop tard.
+- **22/10 → 24/10 · « Un quart » : Telemachus et Lucina sous le niveau 2** (Lien · Wellston, café Woaba Boba, centre commercial de Westview) : À Wellston, ils font le compte : tous deux sous le niveau 2, l'aura bouchée, des fourmillements constants chez lui. Pour récupérer le portable de Telemachus, Lucina et lui roulent une heure jusqu'au centre commercial de Westview. Elle a les jambes engourdies et renverse deux pots de plantes en entrant.
+- **23/10 → 24/10 · Le téléphone d'Isaure** (Lien · Rue, café, centre commercial de Westview) : Isaure a perdu son portable pendant l'attaque et, par erreur, récupéré celui de Lucina. Beta l'accompagne ; Telemachus et Lucina viennent l'échanger. Ce jour-là, ils commencent à se rapprocher.
+- **24/10 · ★ Isaure clone le téléphone de Telemachus et rejoint Arlequin** (Tournant · Messagerie privée) : Sur la plage, Isaure a pris le téléphone de Telemachus pour le sien. Elle l'a cloné, et elle a vu les photos. « Le roi des fées, c'est toi. Je veux in. » Il fait d'abord l'idiot. Puis il lui demande où elle habite. Il la prévient qu'elle recevra « le nécessaire », qu'elle ne devra jamais parler sous le casque, et qu'elle doit supprimer l'échange. « Les Arlequins venaient de devenir un peu plus qu'un mensonge. »
+- **27/10 → 1/11 · Isaure et Beta : la colline de Rowden** (Lien · Appartement d'Isaure, colline de Rowden) : Épuisée, Beta soigne Isaure. Puis une balade jusqu'au coucher de soleil, une veste partagée, Isaure qui la porte jusque chez elle. Un dîner à deux, et le cauchemar de Beta.
+- **6/11 → 8/11 · ★ Beta et Isaure se déclarent** (Tournant · Parc de Westview) : Le 6 novembre, Isaure avoue enfin avoir compris sa propre attirance. Le 7, elle ose : « tu serais d'accord de sortir avec une potentielle criminelle ? ». Premier baiser. Le 8, c'est le « je t'aime », sous un pique-nique ravagé par les fourmis.
+- **10/11 → 24/11 · Beta et Isaure : la suite du pique-nique** (Lien · Parc de Rowden) : Le 10 novembre, Isaure dit qu'elle aurait dû garder les plats couverts jusqu'au repas. Beta répond qu'elle ne pouvait pas anticiper : c'est quand même sa faute. Le 13, Isaure propose de n'en blâmer personne et sort la nourriture ; Beta est d'accord. Le 19, elle lui tend sa part (« Bon appétit ! »), que Beta mange le 24.
 
 ## Mystères liés
 
@@ -74,7 +75,7 @@ Source : https://isaure-lazare.vercel.app/
 
 ## Partenaires de scène (messages échangés)
 
-- Beta : 179
+- Beta : 180
 - Telemachus : 50
 - Lucina : 24
 - Louis : 20
@@ -87,7 +88,7 @@ Source : https://isaure-lazare.vercel.app/
 
 - appart-de-isaure : 71
 - colline-de-rowden : 39
-- parc : 35
+- parc : 38
 - centre-commercial : 27
 - plage : 20
 - rue : 16
@@ -116,9 +117,9 @@ Source : https://isaure-lazare.vercel.app/
 
 ## Événements
 
-- **23/10 → 25/10 · Branish : Vitalis contre des amplifiés et Fury** (Justiciers · Branish) : 23 oct. : 5 amplifiés et un membre d'Ember ; Vitalis, sans atténuateur cette fois, saute sur eux. 24 oct. : elle assomme ou fait se rendre quatre d'entre eux et leur dit de détruire leurs amplificateurs ; Fury, agent d'Ember aux griffes enflammées, lui entaille le dos et ralentit sa régénération. Vitalis la soupçonne, avec Ember, d'être derrière l'attaque de Westview (« qu'avez-vous fait de Kael et des autres ? »). 25 oct. : duel de vitesse contre récupération, Arlequin observe.
-- **24/10 · ★ Isaure clone le téléphone de Telemachus et rejoint Arlequin** (Tournant · Messagerie privée) : Isaure, qui a pris son téléphone pour le sien sur la plage, l'a cloné et a vu les photos : « Le roi des fées, c'est toi. Je veux in. » Il fait l'idiot, puis lui demande où elle habite, la prévient qu'elle recevra « le nécessaire », de ne jamais parler sous le casque et de supprimer l'échange. « Les Arlequins venaient de devenir un peu plus qu'un mensonge. »
-- **1/11 → 3/11 · Quartier low-tier : Volcan (Ember) contre quatre boostés** (Combat · Quartier low-tier) : Vitalis bat quatre amplifiés (Tiago, Marek, Odile, Sibyl). Volcan, masquée, les exécute pour avoir acheté les amplificateurs (« ils vont en payer chaque gramme »). Vitalis la reconnaît à ses griffes de feu comme « Ember encore » mais pas la même femme qu'avant ; brûlée et ralentie, elle encaisse. Arlequin intervient et dérape sur plusieurs mètres, tenue noircie.
+- **23/10 → 25/10 · Branish : Vitalis contre des amplifiés et Fury** (Justiciers · Branish) : Le 23 octobre, cinq amplifiés et un membre d'Ember : Vitalis, sans atténuateur cette fois, leur saute dessus. Le 24, elle en assomme ou fait se rendre quatre, et leur dit de détruire leurs amplificateurs. Fury, agent d'Ember aux griffes enflammées, lui entaille le dos et ralentit sa régénération. Vitalis la soupçonne, avec Ember, d'être derrière l'attaque de Westview : « qu'avez-vous fait de Kael et des autres ? » Le 25, c'est un duel de vitesse contre récupération, sous les yeux d'Arlequin.
+- **24/10 · ★ Isaure clone le téléphone de Telemachus et rejoint Arlequin** (Tournant · Messagerie privée) : Sur la plage, Isaure a pris le téléphone de Telemachus pour le sien. Elle l'a cloné, et elle a vu les photos. « Le roi des fées, c'est toi. Je veux in. » Il fait d'abord l'idiot. Puis il lui demande où elle habite. Il la prévient qu'elle recevra « le nécessaire », qu'elle ne devra jamais parler sous le casque, et qu'elle doit supprimer l'échange. « Les Arlequins venaient de devenir un peu plus qu'un mensonge. »
+- **1/11 → 3/11 · Quartier low-tier : Volcan (Ember) contre quatre boostés** (Combat · Quartier low-tier) : Vitalis bat quatre amplifiés : Tiago, Marek, Odile, Sibyl. Volcan, masquée, les exécute pour avoir acheté les amplificateurs : « ils vont en payer chaque gramme ». Vitalis reconnaît ses griffes de feu, « Ember encore », mais pas la même femme qu'avant. Brûlée et ralentie, elle encaisse. Arlequin intervient et dérape sur plusieurs mètres, la tenue noircie.
 
 ## Partenaires de scène (scènes en commun)
 

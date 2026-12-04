@@ -1,6 +1,6 @@
 # Soren
 
-74 messages · du 18/08 au 23/09 · 24 scènes
+78 messages · du 18/08 au 29/11 · 26 scènes
 
 **Le timide qui explore** — Wellston · Creation · Crimson Thread 4.8 → 4.9
 
@@ -28,9 +28,10 @@ Soren n'aime pas les foules mais explore : Wellston, Rowden, Agwin.
 
 ## Événements
 
-- **18/08 → 22/08 · Premier jour : Soren et Julia** (Rencontre · Lycée de Wellston) : Deux nouveaux au lycée, tous deux mal à l'aise dans la foule. Ils s'apprivoisent dans les couloirs (échange de numéros le 29 août).
-- **5/09 → 11/09 · Soren à Rowden : Silas, Louis, Keito** (Rencontre · Colline de Rowden) : Soren part en balade et rencontre Silas (muet, calepin) et Louis (suspicieux, craint le « bureau »). Keito, roi de Rowden, domine la colline.
-- **22/09 → 29/09 · Laura croise Soren puis Louis** (Rencontre · Agwin → Rowden) : Laura (3.5, Agwin) se promène en uniforme, aide Soren, puis Louis lui montre le chemin de la bibliothèque à Rowden.
+- **18/08 → 22/08 · Premier jour : Soren et Julia** (Rencontre · Lycée de Wellston) : Ils sont nouveaux tous les deux, et mal à l'aise dans la foule du lycée. Soren et Julia s'apprivoisent peu à peu dans les couloirs, jusqu'à échanger leurs numéros le 29 août.
+- **5/09 → 11/09 · Soren à Rowden : Silas, Louis, Keito** (Rencontre · Colline de Rowden) : Soren part en balade sur la colline de Rowden. Il y croise Silas, muet, un calepin à la main, puis Louis, suspicieux, qui craint le « bureau ». Au-dessus d'eux, Keito, roi de Rowden, règne sur la colline.
+- **22/09 → 29/09 · Laura croise Soren puis Louis** (Rencontre · Agwin → Rowden) : En uniforme, Laura, 3.5, d'Agwin, se promène. Elle aide Soren, puis Louis lui montre le chemin de la bibliothèque, à Rowden.
+- **29/11 · Soren croise John au parc** (Rencontre · Parc de Wellston) : Revenu d'Agwin par le métro, Soren, 4.9, se promène dans le parc de Wellston, un œil sur son téléphone. John, 1.0, y attend Seraphina, qui a encore repoussé ou annulé au dernier moment, comme à son habitude. Perdu dans ses pensées, Soren passe à côté de lui sans le voir.
 
 ## Partenaires de scène (messages échangés)
 
@@ -39,6 +40,7 @@ Soren n'aime pas les foules mais explore : Wellston, Rowden, Agwin.
 - Silas : 28
 - Laura : 6
 - Keito : 5
+- John : 1
 
 ## Lieux (messages)
 
@@ -47,4 +49,4 @@ Soren n'aime pas les foules mais explore : Wellston, Rowden, Agwin.
 - entrée-du-lycée : 11
 - hall : 7
 - centre-ville : 7
-- gare-wellston : 2
+- parc : 3

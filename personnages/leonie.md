@@ -1,6 +1,6 @@
 # Leonie
 
-98 messages · du 12/08 au 2/11 · 34 scènes
+99 messages · du 12/08 au 10/11 · 35 scènes
 
 **La possédée de 2.2** — Agwin · Possession 2.2 → 2.5
 
@@ -34,17 +34,18 @@ Leonie ne peut posséder que plus faible qu'elle. Elle rêve de progresser mais 
 
 ## Événements
 
-- **12/08 → 17/08 · Julia vole au secours de Leonie** (Rencontre · Rue de Wellston) : Leonie (Agwin, 2.2) se fait bousculer par deux élèves de niveau ~3. Julia intervient par télépathie depuis un banc, puis les met à terre. Premier contact, Leonie confie son rêve de devenir « aussi puissante que toi ».
-- **19/08 → 22/08 · L'entraînement qui tourne mal : Leonie possède Kaïra** (Rencontre · Parc de Westview → Hôpital) : Pour s'entraîner, Leonie prend possession de Kaïra. Mitsu garde le corps inconscient sur le banc, Kaïra se rend à l'hôpital dans le corps possédé. Leonie rencontre ensuite Mitsu, un des rares hauts niveaux à lui parler sans mépris.
-- **11/09 → 22/09 · ★ Rassemblement inter-écoles** (Tournant · Gymnase de Westview) : Les quatre proviseurs réunissent les élèves : trois zones d'entraînement (combat, théorie, soutien), yeux bandés pour certains. Cours de théorie le 17, exercices en binômes le 22 (Telemachus × Marc, Lucina × Ice). Issei est emmené à l'infirmerie.
-- **20/10 · Sortie scolaire : trois groupes (plage, randonnée, ville)** (Intrigue · Plage / Limite de la ville / Rue) : Blyke répartit les élèves : plage (Telemachus, Isaure, Lucina en « Remi », Louis, Keito, la 2 m « Morgane » et Rein), randonnée (Beta en « Arlo », Blyke, Isen, Julia, Hizo, Lucina) et ville (Kaïra, Kael, Laura, Leonie, Mitsu, John, « Terrence »). À l'écran, certains joueurs incarnent un autre personnage : Beta joue Arlo, Telemachus joue Isen et Terrence, Lucina joue Remi.
-- **21/10 · Ville : John, Kael et Mitsu pris pour cibles** (Combat · Rue de Westview) : Des tirs de laser (environ niveau 6) visent John et Kael, un tireur à frappe sismique martèle Kael, un « bastion » bloque la lame lancée par Mitsu, qui reçoit trois tirs et perd l'usage de sa jambe droite. John a compris que Terrence était dans le coup (« traître »). Laura, blessée, rampe à couvert. À 21:04 une silhouette immobilise John et lui injecte une solution ; il copie quand même les capacités de Laura et Mitsu avant de s'évanouir.
+- **12/08 → 17/08 · Julia vole au secours de Leonie** (Rencontre · Rue de Wellston) : Deux élèves d'environ niveau 3 bousculent Leonie, 2.2, venue d'Agwin. Depuis un banc, Julia n'a pas besoin de se lever : par télépathie, elle les met à terre. Au premier contact, Leonie lui confie son rêve : devenir « aussi puissante que toi ».
+- **19/08 → 22/08 · L'entraînement qui tourne mal : Leonie possède Kaïra** (Rencontre · Parc de Westview → Hôpital) : Pour s'entraîner, Leonie prend possession de Kaïra. Sur le banc, Mitsu veille le corps inconscient pendant que Kaïra, dans un corps qui n'est plus le sien, file à l'hôpital. Leonie rencontre alors Mitsu : un des rares hauts niveaux à lui parler sans mépris.
+- **11/09 → 22/09 · ★ Rassemblement inter-écoles** (Tournant · Gymnase de Westview) : Pour la première fois, les quatre proviseurs réunissent tous les élèves sous le même toit, au gymnase de Westview. Trois zones d'entraînement s'ouvrent : combat, théorie, soutien, certains les yeux bandés. Le 17, on s'assoit pour le cours de théorie ; le 22, on passe aux exercices en binômes : Telemachus avec Marc, Lucina avec Ice. Issei, lui, termine la journée à l'infirmerie.
+- **20/10 · Sortie scolaire : trois groupes (plage, randonnée, ville)** (Intrigue · Plage / Limite de la ville / Rue) : Blyke répartit les élèves en trois groupes. À la plage : Telemachus, Isaure, Lucina en « Remi », Louis, Keito, la « Morgane » de 2 m et Rein. En randonnée : Beta en « Arlo », Blyke, Isen, Julia, Hizo et Lucina. En ville : Kaïra, Kael, Laura, Leonie, Mitsu, John et « Terrence ». À l'écran, certains joueurs incarnent un autre personnage : Beta joue Arlo, Telemachus joue Isen et Terrence, Lucina joue Remi.
+- **21/10 · Ville : John, Kael et Mitsu pris pour cibles** (Combat · Rue de Westview) : En ville, les lasers (environ niveau 6) visent John et Kael. Un tireur à frappe sismique martèle Kael, un « bastion » bloque la lame de Mitsu, qui reçoit trois tirs et perd l'usage de sa jambe droite. John comprend que Terrence est dans le coup : « traître ». Laura, blessée, rampe à couvert. À 21 h 04, une silhouette immobilise John et lui injecte une solution. Avant de s'évanouir, il copie quand même les capacités de Laura et de Mitsu.
+- **10/11 · Kaïra bouscule Leonie** (Rencontre · Rue de Westview) : Leonie reproche à Kaïra de l'avoir bousculée. Kaïra s'excuse et promet que ça ne se reproduira plus.
 
 ## Partenaires de scène (messages échangés)
 
 - Julia : 37
 - Mitsu : 32
-- Kaïra : 21
+- Kaïra : 22
 - Kael : 7
 - Hizo Vertini : 6
 - John : 6
@@ -53,7 +54,7 @@ Leonie ne peut posséder que plus faible qu'elle. Elle rêve de progresser mais 
 
 ## Lieux (messages)
 
-- rue : 48
+- rue : 49
 - parc : 25
 - centre-commercial : 6
 - Côté Gauche : 5

@@ -1,6 +1,6 @@
 # John
 
-20 messages · du 20/10 au 22/10 · 3 scènes
+24 messages · du 20/10 au 29/11 · 7 scènes
 
 **Le copieur qui a vu venir** — Détection · Aura Manipulation 7.5
 
@@ -33,11 +33,13 @@ John connaissait les masqués (ils avaient déjà tenté d'enlever Sera) et sait
 
 ## Événements
 
-- **20/10 · Sortie scolaire : trois groupes (plage, randonnée, ville)** (Intrigue · Plage / Limite de la ville / Rue) : Blyke répartit les élèves : plage (Telemachus, Isaure, Lucina en « Remi », Louis, Keito, la 2 m « Morgane » et Rein), randonnée (Beta en « Arlo », Blyke, Isen, Julia, Hizo, Lucina) et ville (Kaïra, Kael, Laura, Leonie, Mitsu, John, « Terrence »). À l'écran, certains joueurs incarnent un autre personnage : Beta joue Arlo, Telemachus joue Isen et Terrence, Lucina joue Remi.
-- **20/10 → 21/10 · ★ L'atténuateur : niveaux divisés par deux** (Tournant · Les trois groupes) : Un frisson, puis une IEM coupe tous les téléphones. Les capacités chutent : « nos niveaux viennent d'être divisés par deux » (John, qui a déjà croisé ces hommes) ; Blyke ne produit qu'un filet d'énergie, la vision d'Isen se brouille, Lucina ne peut plus manipuler les autres et ne relie plus que quelques esprits, Arlo sent sa barrière faiblir, Kael et Kaïra produisent des lames plus petites, Mitsu une faux qui dégage moins d'aura, Laura ne peut plus protéger personne, Leonie ne peut plus posséder. Kaïra estime l'effet à environ 1 h. Keito, lui, y est bien moins sensible.
-- **21/10 · Ville : John, Kael et Mitsu pris pour cibles** (Combat · Rue de Westview) : Des tirs de laser (environ niveau 6) visent John et Kael, un tireur à frappe sismique martèle Kael, un « bastion » bloque la lame lancée par Mitsu, qui reçoit trois tirs et perd l'usage de sa jambe droite. John a compris que Terrence était dans le coup (« traître »). Laura, blessée, rampe à couvert. À 21:04 une silhouette immobilise John et lui injecte une solution ; il copie quand même les capacités de Laura et Mitsu avant de s'évanouir.
-- **21/10 · ★ Injections dans la nuque et enlèvements** (Tournant · Plage / Limite / Rue) : Rein reçoit un produit dans la nuque (sur la plage) ; Keito injecte lui-même Telemachus (« fais un petit dodo ») et l'emporte sur l'épaule ; un téléporteur pique Lucina puis l'enlève, et emmène aussi Kael ; Liam injecte Hizo ; John est piqué dans la rue. Isaure, touchée à la jambe, voit des seringues plantées dans la nuque de ses agresseurs et éprouve une fatigue soudaine. Des sbires préviennent : « l'atténuateur va cesser son effet ». La police arrive 5, 15 et 20 minutes plus tard selon le groupe.
-- **22/10 → 28/10 · Hôpital : John et Hizo ne retrouvent pas leur capacité** (Intrigue · Hôpital de Westview) : 24 h après l'attaque, 4 élèves sont portés disparus ; John et Hizo, inconscients, se réveillent le 22 : vomissements, capacité impossible à activer. Kaito Vance prélève le sang d'Hizo, cherche un remède et note que plusieurs étudiants ont disparu avant d'être « retrouvés » ; Hizo se demande s'il est lié à Void. Mitsu sort le 24, Laura le 23 ; Louis, Julia, Mitsu et Kaïra s'y croisent et se lient.
+- **20/10 · Sortie scolaire : trois groupes (plage, randonnée, ville)** (Intrigue · Plage / Limite de la ville / Rue) : Blyke répartit les élèves en trois groupes. À la plage : Telemachus, Isaure, Lucina en « Remi », Louis, Keito, la « Morgane » de 2 m et Rein. En randonnée : Beta en « Arlo », Blyke, Isen, Julia, Hizo et Lucina. En ville : Kaïra, Kael, Laura, Leonie, Mitsu, John et « Terrence ». À l'écran, certains joueurs incarnent un autre personnage : Beta joue Arlo, Telemachus joue Isen et Terrence, Lucina joue Remi.
+- **20/10 → 21/10 · ★ L'atténuateur : niveaux divisés par deux** (Tournant · Les trois groupes) : D'abord un frisson. Puis une IEM coupe tous les téléphones, et les capacités s'effondrent : « nos niveaux viennent d'être divisés par deux », lâche John, qui a déjà croisé ces hommes. Blyke ne produit plus qu'un filet d'énergie. La vision d'Isen se brouille. Lucina ne peut plus manipuler personne et ne relie plus que quelques esprits. La barrière d'Arlo faiblit, les lames de Kael et de Kaïra rapetissent, la faux de Mitsu dégage moins d'aura. Laura ne peut plus protéger personne, Leonie ne peut plus posséder. Kaïra estime l'effet à environ une heure. Seul Keito, curieusement, y est bien moins sensible.
+- **21/10 · Ville : John, Kael et Mitsu pris pour cibles** (Combat · Rue de Westview) : En ville, les lasers (environ niveau 6) visent John et Kael. Un tireur à frappe sismique martèle Kael, un « bastion » bloque la lame de Mitsu, qui reçoit trois tirs et perd l'usage de sa jambe droite. John comprend que Terrence est dans le coup : « traître ». Laura, blessée, rampe à couvert. À 21 h 04, une silhouette immobilise John et lui injecte une solution. Avant de s'évanouir, il copie quand même les capacités de Laura et de Mitsu.
+- **21/10 · ★ Injections dans la nuque et enlèvements** (Tournant · Plage / Limite / Rue) : Dans les trois groupes, les silhouettes surgissent en même temps. Sur la plage, Rein reçoit un produit dans la nuque ; Keito injecte lui-même Telemachus, d'un murmure : « fais un petit dodo », et l'emporte sur l'épaule. Un téléporteur pique Lucina, l'enlève, puis emmène aussi Kael. Liam injecte Hizo. Dans la rue, John est piqué à son tour. Touchée à la jambe, Isaure voit des seringues plantées dans la nuque de ses agresseurs et ressent une fatigue soudaine. Les sbires préviennent : « l'atténuateur va cesser son effet ». La police arrive cinq, quinze ou vingt minutes plus tard, selon le groupe. Trop tard.
+- **22/10 → 28/10 · Hôpital : John et Hizo ne retrouvent pas leur capacité** (Intrigue · Hôpital de Westview) : Vingt-quatre heures après l'attaque, quatre élèves sont portés disparus. John et Hizo, inconscients, se réveillent le 22 : vomissements, capacité impossible à activer. Kaito Vance prélève le sang d'Hizo, cherche un remède et remarque que plusieurs étudiants ont disparu avant d'être « retrouvés ». Hizo se demande s'il est lié à Void, qui n'est autre que lui sous le masque. Laura sort le 23, Mitsu le 24. Entre-temps, Louis, Julia, Mitsu et Kaïra s'y croisent et se lient.
+- **20/11 → 25/11 · Orrin recharge les capacités** (Intrigue · Base Spectre de Wellston) : Le 20 novembre, Telemachus se réveille : sa capacité est presque absente (« il a voulu nous bloquer »). Il part en moto pour Wellston. John, Kael et Lucina sont appelés devant la salle de recharge. Le 24, une semaine après, leurs capacités ont cessé de fonctionner et Orrin ouvre enfin la porte. Les capacités ne sont pas éternelles, dit-il, et il propose, en échange de services, d'augmenter un peu leur puissance, sans remède miracle. Telemachus trouve que son comportement a fait un 180° et demande quels services ; Kael s'inquiète. Le 25, Lucina, arrivée en retard, rappelle qu'ils ont déjà accepté la dernière fois.
+- **29/11 · Soren croise John au parc** (Rencontre · Parc de Wellston) : Revenu d'Agwin par le métro, Soren, 4.9, se promène dans le parc de Wellston, un œil sur son téléphone. John, 1.0, y attend Seraphina, qui a encore repoussé ou annulé au dernier moment, comme à son habitude. Perdu dans ses pensées, Soren passe à côté de lui sans le voir.
 
 ## Mystères liés
 
@@ -47,8 +49,8 @@ John connaissait les masqués (ils avaient déjà tenté d'enlever Sera) et sait
 
 - Mitsu : 13
 - Kaïra : 13
+- Kael : 9
 - Laura : 8
-- Kael : 8
 - Terrence : 6
 - Leonie : 6
 - Louis : 3
@@ -58,3 +60,6 @@ John connaissait les masqués (ils avaient déjà tenté d'enlever Sera) et sait
 
 - rue : 17
 - hopital-de-westview : 3
+- salle-de-recharge : 2
+- entrée-du-lycée : 1
+- parc : 1

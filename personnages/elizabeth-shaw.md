@@ -4,7 +4,7 @@
 
 ## Événements
 
-- **22/08 → 23/08 · Irene et Elizabeth Shaw débattent du « potentiel »** (Rencontre · Centre commercial d'Agwin) : L'As d'Agwin (7.4) et une royale de Westview (4.4) discutent de ce que veut dire être fort, sous la pluie, au centre commercial.
+- **22/08 → 23/08 · Irene et Elizabeth Shaw débattent du « potentiel »** (Rencontre · Centre commercial d'Agwin) : Sous la pluie, au centre commercial d'Agwin, l'As d'Agwin (7.4) et une royale de Westview (4.4) se demandent ce que veut dire être fort. Aucune des deux ne cède.
 
 ## Partenaires de scène (messages échangés)
 

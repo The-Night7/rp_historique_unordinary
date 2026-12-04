@@ -26,7 +26,7 @@ Source : https://docs.google.com/document/d/1QV4m1LeM2aSghTOULf_ZJdHnEI-w07SO80T
 
 ## Événements
 
-- **7/09 → 8/09 · Les royaux d'Agwin se réunissent** (Intrigue · Lycée d'Agwin) : Irene demande à Ramlethal d'aller chercher Hizo et Johaness. Hizo dort sur le toit, puis traverse le sol vers le bureau du proviseur.
+- **7/09 → 8/09 · Les royaux d'Agwin se réunissent** (Intrigue · Lycée d'Agwin) : Irene demande à Ramlethal d'aller chercher Hizo et Johaness. Hizo dort sur le toit. Quand il se réveille, il traverse le sol jusqu'au bureau du proviseur.
 
 ## Partenaires de scène (messages échangés)
 

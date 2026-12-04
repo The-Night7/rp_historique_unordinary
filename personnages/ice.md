@@ -1,6 +1,6 @@
 # Ice
 
-256 messages · du 22/08 au 30/10 · 24 scènes
+269 messages · du 22/08 au 13/11 · 27 scènes
 
 **La reine qui refuse d'abandonner** — Westview · Reine · Quantum 5.5 → 5.6
 
@@ -30,15 +30,16 @@ Ice crée glace et pics. Son arc est celui d'une combattante qui perd — contre
 
 ## Événements
 
-- **22/08 · Ice contre Mitsu sur la plage** (Combat · Plage de Westview) : Ice plante un pic de glace dans l'épaule de Mitsu. Marc et Telemachus assistent à la scène ; Marc analyse déjà tout le monde avec son Passif.
-- **23/08 → 26/08 · ★ Affrontement inter-écoles Agwin vs Westview** (Tournant · Zone Turf Wars) : Le grand événement de la rentrée. Hizo (roi d'Agwin) tient tête à Mitsu mais repart blessé, sur une canne artisanale ; Irene écrase Ice avec une sphère de pression, sans que celle-ci n'abandonne ; Beta soigne jusqu'à l'épuisement. L'item « FIN AFFRONTEMENT » est consommé le 26.
-- **11/09 → 22/09 · ★ Rassemblement inter-écoles** (Tournant · Gymnase de Westview) : Les quatre proviseurs réunissent les élèves : trois zones d'entraînement (combat, théorie, soutien), yeux bandés pour certains. Cours de théorie le 17, exercices en binômes le 22 (Telemachus × Marc, Lucina × Ice). Issei est emmené à l'infirmerie.
-- **18/10 · Ice digère sa défaite** (Lien · Toit de Westview) : Au déjeuner, Telemachus la rassure : elle n'a manqué que d'observation face à Irene. Ice vient de passer 5.6.
-- **25/10 → 30/10 · Lucina et Ice s'entraînent** (Lien · Bibliothèque → limite de la ville → centre-ville) : Plus de 400 messages. Lucina explique que sa capacité agit sur tous les aspects de l'esprit, pas seulement lire les pensées ; migraine de surmenage ; défi, rires, et rivalité amicale (« reine des glaces »).
+- **22/08 · Ice contre Mitsu sur la plage** (Combat · Plage de Westview) : Sur la plage de Westview, Ice plante un pic de glace dans l'épaule de Mitsu. Marc et Telemachus regardent la scène. Marc, lui, analyse déjà tout le monde grâce à son Passif.
+- **23/08 → 26/08 · ★ Affrontement inter-écoles Agwin vs Westview** (Tournant · Zone Turf Wars) : Les deux écoles se font face à Zone Turf Wars, et la rentrée prend des allures de guerre. Hizo, roi d'Agwin, tient tête à Mitsu ; il quitte le terrain blessé, appuyé sur une canne artisanale, mais debout. Irene, elle, écrase Ice sous une sphère de pression, et Ice, malgré tout, refuse d'abandonner. Beta soigne sans relâche, jusqu'à s'effondrer d'épuisement. Le 26, l'item « FIN AFFRONTEMENT » est consommé : l'affrontement est terminé, mais les rangs ne seront plus les mêmes.
+- **11/09 → 22/09 · ★ Rassemblement inter-écoles** (Tournant · Gymnase de Westview) : Pour la première fois, les quatre proviseurs réunissent tous les élèves sous le même toit, au gymnase de Westview. Trois zones d'entraînement s'ouvrent : combat, théorie, soutien, certains les yeux bandés. Le 17, on s'assoit pour le cours de théorie ; le 22, on passe aux exercices en binômes : Telemachus avec Marc, Lucina avec Ice. Issei, lui, termine la journée à l'infirmerie.
+- **18/10 · Ice digère sa défaite** (Lien · Toit de Westview) : Au déjeuner, sur le toit, Telemachus rassure Ice : face à Irene, il lui a seulement manqué de l'observation. Ice vient de passer 5.6.
+- **25/10 → 30/10 · Lucina et Ice s'entraînent** (Lien · Bibliothèque → limite de la ville → centre-ville) : Plus de quatre cents messages. Lucina explique que sa capacité agit sur tous les aspects de l'esprit, pas seulement sur la lecture des pensées, jusqu'à la migraine de surmenage. Entre défis, rires et rivalité amicale (« reine des glaces »), Ice et elle s'entraînent de la bibliothèque à la limite de la ville, puis au centre-ville.
+- **9/11 → 15/11 · Ice et Lucina sèchent l'histoire** (Lien · Centre-ville de Westview) : Entre deux notes de maths, 19 pour Lucina et 17 pour Ice, les deux filles se moquent de l'histoire. Ice la sèche sans scrupule. Lucina la taquine : « Bientôt on verra Ice la reine bannie. »
 
 ## Partenaires de scène (messages échangés)
 
-- Lucina : 176
+- Lucina : 189
 - Mitsu : 46
 - Telemachus : 40
 - Beta : 32
@@ -50,8 +51,8 @@ Ice crée glace et pics. Son arc est celui d'une combattante qui perd — contre
 ## Lieux (messages)
 
 - limite-de-la-ville : 78
+- centre-ville : 61
 - bibliotèque : 48
-- centre-ville : 48
 - toit : 25
 - zone-turf-wars : 24
 - plage : 22

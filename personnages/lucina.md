@@ -1,6 +1,6 @@
 # Lucina
 
-271 messages · du 7/09 au 30/10 · 33 scènes
+287 messages · du 7/09 au 2/12 · 39 scènes
 
 **God's Mind, réduite au silence** — Westview · Mental · 5.2 → 5.3
 
@@ -61,20 +61,24 @@ Source : https://docs.google.com/document/d/19va5De-jDkUA-LKT9YRGGOm9Cvcvpg4t0Ue
 - 22/10 · Évolution : Rechargée en dix minutes par Orrin (partiellement et temporairement) ; accepte le marché mais sans le remercier.
 - 25/10 · Arc : Cherche à la bibliothèque des cas semblables au sien ; migraine de surmenage.
 - 28/10 · Arc : Confie à Ice sa capacité « affaiblie voire disparue » ; ressent ce que vivent les plus faibles.
+- 2/12 · Arc : Prévient Orrin : à son niveau actuel, affronter un haut niveau serait du suicide.
 
 ## Événements
 
-- **6/09 → 8/09 · Telemachus et Lucina se rapprochent** (Lien · Toit de Westview) : Telemachus la rattrape quand elle glisse, ils s'accordent sur un dîner. Leur duo reviendra les 23-24 octobre.
-- **11/09 → 22/09 · ★ Rassemblement inter-écoles** (Tournant · Gymnase de Westview) : Les quatre proviseurs réunissent les élèves : trois zones d'entraînement (combat, théorie, soutien), yeux bandés pour certains. Cours de théorie le 17, exercices en binômes le 22 (Telemachus × Marc, Lucina × Ice). Issei est emmené à l'infirmerie.
-- **20/10 · Sortie scolaire : trois groupes (plage, randonnée, ville)** (Intrigue · Plage / Limite de la ville / Rue) : Blyke répartit les élèves : plage (Telemachus, Isaure, Lucina en « Remi », Louis, Keito, la 2 m « Morgane » et Rein), randonnée (Beta en « Arlo », Blyke, Isen, Julia, Hizo, Lucina) et ville (Kaïra, Kael, Laura, Leonie, Mitsu, John, « Terrence »). À l'écran, certains joueurs incarnent un autre personnage : Beta joue Arlo, Telemachus joue Isen et Terrence, Lucina joue Remi.
-- **20/10 → 21/10 · ★ L'atténuateur : niveaux divisés par deux** (Tournant · Les trois groupes) : Un frisson, puis une IEM coupe tous les téléphones. Les capacités chutent : « nos niveaux viennent d'être divisés par deux » (John, qui a déjà croisé ces hommes) ; Blyke ne produit qu'un filet d'énergie, la vision d'Isen se brouille, Lucina ne peut plus manipuler les autres et ne relie plus que quelques esprits, Arlo sent sa barrière faiblir, Kael et Kaïra produisent des lames plus petites, Mitsu une faux qui dégage moins d'aura, Laura ne peut plus protéger personne, Leonie ne peut plus posséder. Kaïra estime l'effet à environ 1 h. Keito, lui, y est bien moins sensible.
-- **21/10 · Randonnée : l'encerclement par Liam et les masqués** (Combat · Limite de la ville) : Arlo tient la barrière, Blyke et Isen guident vers l'endroit où l'arc des masqués est le moins serré, Lucina relie ses compagnons par télépathie. Liam, flaque d'eau devenue silhouette, noie presque Julia dans une bulle. Hizo, caché, force sa vibration pour faire passer certains à travers le sol, mais moins longtemps que d'habitude. Beta, dont la capacité revient vers 21:30, retourne à l'attaque avec des douleurs plus rapides.
-- **21/10 · ★ Injections dans la nuque et enlèvements** (Tournant · Plage / Limite / Rue) : Rein reçoit un produit dans la nuque (sur la plage) ; Keito injecte lui-même Telemachus (« fais un petit dodo ») et l'emporte sur l'épaule ; un téléporteur pique Lucina puis l'enlève, et emmène aussi Kael ; Liam injecte Hizo ; John est piqué dans la rue. Isaure, touchée à la jambe, voit des seringues plantées dans la nuque de ses agresseurs et éprouve une fatigue soudaine. Des sbires préviennent : « l'atténuateur va cesser son effet ». La police arrive 5, 15 et 20 minutes plus tard selon le groupe.
-- **21/10 → 22/10 · ★ Le marché d'Orrin : 25 % de capacité en échange de services** (Tournant · Salle de recharge, base Spectre de Wellston) : Réveil 24 h plus tard : nausée, vomissements. Keito, recruté par Orrin, tient une barrière de feu entre Telemachus et Lucina. Les capacités ne s'activent plus. Orrin impose le marché (capacités contre services, sinon impotents à vie), fait étrangler Telemachus par Rein dominée, puis règle sa machine à 25 % : Lucina d'abord (dix minutes de sommeil), Kael, Rein, Telemachus. La machine « retire » aussi, par une sensation précise que Telemachus reconnaît. Il impose aussi un verrou : impossible de parler d'Orrin ou du lieu. Recharge d'environ une semaine. Lucina récupère de quoi lire les pensées mais plus rien pour les contrôler ; elle et Telemachus tombent sous le niveau 2.
-- **22/10 → 24/10 · « Un quart » : Telemachus et Lucina sous le niveau 2** (Lien · Wellston, café Woaba Boba, centre commercial de Westview) : Ils font le compte à Wellston : tous deux sous le niveau 2, aura bouchée, fourmillements constants chez lui. Pour récupérer le portable de Telemachus, Lucina et lui roulent une heure jusqu'au centre commercial ; elle a les jambes engourdies et renverse deux pots de plantes en entrant.
-- **22/10 → 29/10 · Récupérations partielles : Lucina, Telemachus, Beta** (Lien · Westview) : 22 oct. : Beta a récupéré sa capacité ; Lucina, elle, « n'a quasiment plus rien » (ni sorts offensifs ni de soutien). 24–29 oct. : Telemachus médite pour élargir le « mince filet » d'aura laissé par la seringue et qui bute sur un « bouchon » ; chaque séance le fissure un peu plus. 28 oct. : Lucina confie à Ice sa capacité « affaiblie voire disparue ».
-- **23/10 → 24/10 · Le téléphone d'Isaure** (Lien · Rue, café, centre commercial de Westview) : Isaure, qui a perdu son portable lors de l'attaque, a récupéré celui de Lucina par erreur ; Beta l'accompagne, Telemachus et Lucina viennent l'échanger. Début de leur rapprochement.
-- **25/10 → 30/10 · Lucina et Ice s'entraînent** (Lien · Bibliothèque → limite de la ville → centre-ville) : Plus de 400 messages. Lucina explique que sa capacité agit sur tous les aspects de l'esprit, pas seulement lire les pensées ; migraine de surmenage ; défi, rires, et rivalité amicale (« reine des glaces »).
+- **6/09 → 8/09 · Telemachus et Lucina se rapprochent** (Lien · Toit de Westview) : Sur le toit de Westview, Lucina glisse : Telemachus la rattrape. Ils s'accordent sur un dîner. Leur duo reviendra les 23 et 24 octobre.
+- **11/09 → 22/09 · ★ Rassemblement inter-écoles** (Tournant · Gymnase de Westview) : Pour la première fois, les quatre proviseurs réunissent tous les élèves sous le même toit, au gymnase de Westview. Trois zones d'entraînement s'ouvrent : combat, théorie, soutien, certains les yeux bandés. Le 17, on s'assoit pour le cours de théorie ; le 22, on passe aux exercices en binômes : Telemachus avec Marc, Lucina avec Ice. Issei, lui, termine la journée à l'infirmerie.
+- **20/10 · Sortie scolaire : trois groupes (plage, randonnée, ville)** (Intrigue · Plage / Limite de la ville / Rue) : Blyke répartit les élèves en trois groupes. À la plage : Telemachus, Isaure, Lucina en « Remi », Louis, Keito, la « Morgane » de 2 m et Rein. En randonnée : Beta en « Arlo », Blyke, Isen, Julia, Hizo et Lucina. En ville : Kaïra, Kael, Laura, Leonie, Mitsu, John et « Terrence ». À l'écran, certains joueurs incarnent un autre personnage : Beta joue Arlo, Telemachus joue Isen et Terrence, Lucina joue Remi.
+- **20/10 → 21/10 · ★ L'atténuateur : niveaux divisés par deux** (Tournant · Les trois groupes) : D'abord un frisson. Puis une IEM coupe tous les téléphones, et les capacités s'effondrent : « nos niveaux viennent d'être divisés par deux », lâche John, qui a déjà croisé ces hommes. Blyke ne produit plus qu'un filet d'énergie. La vision d'Isen se brouille. Lucina ne peut plus manipuler personne et ne relie plus que quelques esprits. La barrière d'Arlo faiblit, les lames de Kael et de Kaïra rapetissent, la faux de Mitsu dégage moins d'aura. Laura ne peut plus protéger personne, Leonie ne peut plus posséder. Kaïra estime l'effet à environ une heure. Seul Keito, curieusement, y est bien moins sensible.
+- **21/10 · Randonnée : l'encerclement par Liam et les masqués** (Combat · Limite de la ville) : Arlo tient la barrière. Blyke et Isen guident le groupe vers l'endroit où l'arc des masqués est le moins serré, pendant que Lucina relie ses compagnons par télépathie. Liam, flaque d'eau devenue silhouette, noie presque Julia dans une bulle. Caché, Hizo force sa vibration pour faire passer certains à travers le sol, mais moins longtemps que d'habitude. Vers 21 h 30, la capacité de Beta revient : elle retourne à l'attaque, avec des douleurs plus rapides.
+- **21/10 · ★ Injections dans la nuque et enlèvements** (Tournant · Plage / Limite / Rue) : Dans les trois groupes, les silhouettes surgissent en même temps. Sur la plage, Rein reçoit un produit dans la nuque ; Keito injecte lui-même Telemachus, d'un murmure : « fais un petit dodo », et l'emporte sur l'épaule. Un téléporteur pique Lucina, l'enlève, puis emmène aussi Kael. Liam injecte Hizo. Dans la rue, John est piqué à son tour. Touchée à la jambe, Isaure voit des seringues plantées dans la nuque de ses agresseurs et ressent une fatigue soudaine. Les sbires préviennent : « l'atténuateur va cesser son effet ». La police arrive cinq, quinze ou vingt minutes plus tard, selon le groupe. Trop tard.
+- **21/10 → 22/10 · ★ Le marché d'Orrin : 25 % de capacité en échange de services** (Tournant · Salle de recharge, base Spectre de Wellston) : Ils se réveillent vingt-quatre heures plus tard, nauséeux, vomissant. Keito, recruté par Orrin, tient une barrière de feu entre Telemachus et Lucina. Plus aucune capacité ne répond. Orrin pose alors son marché : des capacités contre des services, sinon impotents à vie. Il fait étrangler Telemachus par Rein, dominée, puis règle sa machine à 25 % : Lucina d'abord, dix minutes de sommeil, puis Kael, Rein, Telemachus. La machine « retire » aussi, par une sensation précise que Telemachus reconnaît. Orrin ajoute un verrou : impossible de parler de lui ou du lieu. La recharge durera environ une semaine. Lucina garde de quoi lire les pensées, mais plus rien pour les contrôler. Elle et Telemachus tombent sous le niveau 2.
+- **22/10 → 24/10 · « Un quart » : Telemachus et Lucina sous le niveau 2** (Lien · Wellston, café Woaba Boba, centre commercial de Westview) : À Wellston, ils font le compte : tous deux sous le niveau 2, l'aura bouchée, des fourmillements constants chez lui. Pour récupérer le portable de Telemachus, Lucina et lui roulent une heure jusqu'au centre commercial de Westview. Elle a les jambes engourdies et renverse deux pots de plantes en entrant.
+- **22/10 → 29/10 · Récupérations partielles : Lucina, Telemachus, Beta** (Lien · Westview) : Le 22 octobre, Beta a retrouvé sa capacité. Lucina, elle, « n'a quasiment plus rien », ni sorts offensifs ni de soutien. Du 24 au 29, Telemachus médite pour élargir le « mince filet » d'aura laissé par la seringue, qui bute sur un « bouchon » : chaque séance le fissure un peu plus. Le 28, Lucina confie à Ice sa capacité « affaiblie voire disparue ».
+- **23/10 → 24/10 · Le téléphone d'Isaure** (Lien · Rue, café, centre commercial de Westview) : Isaure a perdu son portable pendant l'attaque et, par erreur, récupéré celui de Lucina. Beta l'accompagne ; Telemachus et Lucina viennent l'échanger. Ce jour-là, ils commencent à se rapprocher.
+- **25/10 → 30/10 · Lucina et Ice s'entraînent** (Lien · Bibliothèque → limite de la ville → centre-ville) : Plus de quatre cents messages. Lucina explique que sa capacité agit sur tous les aspects de l'esprit, pas seulement sur la lecture des pensées, jusqu'à la migraine de surmenage. Entre défis, rires et rivalité amicale (« reine des glaces »), Ice et elle s'entraînent de la bibliothèque à la limite de la ville, puis au centre-ville.
+- **9/11 → 15/11 · Ice et Lucina sèchent l'histoire** (Lien · Centre-ville de Westview) : Entre deux notes de maths, 19 pour Lucina et 17 pour Ice, les deux filles se moquent de l'histoire. Ice la sèche sans scrupule. Lucina la taquine : « Bientôt on verra Ice la reine bannie. »
+- **20/11 → 25/11 · Orrin recharge les capacités** (Intrigue · Base Spectre de Wellston) : Le 20 novembre, Telemachus se réveille : sa capacité est presque absente (« il a voulu nous bloquer »). Il part en moto pour Wellston. John, Kael et Lucina sont appelés devant la salle de recharge. Le 24, une semaine après, leurs capacités ont cessé de fonctionner et Orrin ouvre enfin la porte. Les capacités ne sont pas éternelles, dit-il, et il propose, en échange de services, d'augmenter un peu leur puissance, sans remède miracle. Telemachus trouve que son comportement a fait un 180° et demande quels services ; Kael s'inquiète. Le 25, Lucina, arrivée en retard, rappelle qu'ils ont déjà accepté la dernière fois.
+- **30/11 → 3/12 · ★ Le prix d'Orrin : des hauts niveaux** (Intrigue · Base Spectre de Wellston) : Le 30 novembre, Orrin pose enfin son prix. Il lui faut des hauts niveaux pour un projet, « au moins un ou deux » avant la prochaine recharge ; qu'on les désactive en route, peu lui importe. Telemachus, le sourire immobile, résume : les ramener sans leurs capacités ? « C'est bien ça. » Lucina ne refuse pas, mais prévient qu'à son niveau actuel sa capacité ne vaut plus rien : affronter un haut niveau, ce serait du suicide. Kael, lui-même haut niveau avant l'attaque, commence à demander pourquoi, puis comprend tout seul, et ce qu'il comprend n'a rien de rassurant : avec ce qu'il réclame, Orrin pourrait se bâtir une armée de hauts niveaux à sa main. Le 3 décembre, Orrin programme la machine. Telemachus passe le premier, réglé à 50 % de sa capacité, deux fois le quart habituel. Il en ressort songeur, et remercie poliment.
 
 ## Mystères liés
 
@@ -83,20 +87,20 @@ Source : https://docs.google.com/document/d/19va5De-jDkUA-LKT9YRGGOm9Cvcvpg4t0Ue
 
 ## Partenaires de scène (messages échangés)
 
-- Ice : 176
-- Telemachus : 81
+- Ice : 189
+- Telemachus : 83
 - Beta : 38
 - Isaure : 24
 - Julia : 17
-- Kael : 16
-- Orrin : 14
+- Kael : 17
+- Orrin : 16
 - Hizo Vertini : 9
 
 ## Lieux (messages)
 
 - limite-de-la-ville : 86
+- centre-ville : 59
 - bibliotèque : 48
-- centre-ville : 46
 - centre-commercial : 18
+- salle-de-recharge : 17
 - toit : 14
-- salle-de-recharge : 14

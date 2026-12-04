@@ -4,7 +4,7 @@
 
 ## Événements
 
-- **1/09 → 3/09 · Beta consulte le professeur Elias** (Rencontre · Lycée de Wellston) : Beta a des soucis de capacité (pertes temporaires). Le professeur Elias lui conseille de pratiquer, de se reposer, et de revenir en cas de problème.
+- **1/09 → 3/09 · Beta consulte le professeur Elias** (Rencontre · Lycée de Wellston) : La capacité de Beta lui joue des tours : elle en perd des morceaux, temporairement. Au lycée de Wellston, le professeur Elias lui conseille de pratiquer, de se reposer, et de revenir au moindre problème.
 
 ## Partenaires de scène (messages échangés)
 

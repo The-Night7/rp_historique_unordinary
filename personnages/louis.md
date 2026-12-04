@@ -1,6 +1,6 @@
 # Louis
 
-224 messages · du 5/09 au 8/11 · 35 scènes
+237 messages · du 5/09 au 29/11 · 41 scènes
 
 **L'observateur au calepin** — Rowden · Enhancement 1.5 → 1.7
 
@@ -27,33 +27,36 @@ Faible mais lucide, Louis note tout dans son calepin, craint le « bureau » et 
 - 20/10 · Combat : Prend un laser dans la jambe pendant l'attaque de la plage.
 - 22/10 · Arc : Plus de 200 messages avec Kaïra à l'hôpital : une amitié se noue.
 - 5/11 · Évolution : Annonce « Je suis 1.7 » à Julia et Mitsu.
+- 29/11 · Lien : Skaði lui conseille les arts martiaux ; sa famille n'a pas les moyens de lui payer des cours.
 
 ## Événements
 
-- **5/09 → 11/09 · Soren à Rowden : Silas, Louis, Keito** (Rencontre · Colline de Rowden) : Soren part en balade et rencontre Silas (muet, calepin) et Louis (suspicieux, craint le « bureau »). Keito, roi de Rowden, domine la colline.
-- **22/09 → 29/09 · Laura croise Soren puis Louis** (Rencontre · Agwin → Rowden) : Laura (3.5, Agwin) se promène en uniforme, aide Soren, puis Louis lui montre le chemin de la bibliothèque à Rowden.
-- **20/10 · Sortie scolaire : trois groupes (plage, randonnée, ville)** (Intrigue · Plage / Limite de la ville / Rue) : Blyke répartit les élèves : plage (Telemachus, Isaure, Lucina en « Remi », Louis, Keito, la 2 m « Morgane » et Rein), randonnée (Beta en « Arlo », Blyke, Isen, Julia, Hizo, Lucina) et ville (Kaïra, Kael, Laura, Leonie, Mitsu, John, « Terrence »). À l'écran, certains joueurs incarnent un autre personnage : Beta joue Arlo, Telemachus joue Isen et Terrence, Lucina joue Remi.
-- **20/10 → 21/10 · ★ L'atténuateur : niveaux divisés par deux** (Tournant · Les trois groupes) : Un frisson, puis une IEM coupe tous les téléphones. Les capacités chutent : « nos niveaux viennent d'être divisés par deux » (John, qui a déjà croisé ces hommes) ; Blyke ne produit qu'un filet d'énergie, la vision d'Isen se brouille, Lucina ne peut plus manipuler les autres et ne relie plus que quelques esprits, Arlo sent sa barrière faiblir, Kael et Kaïra produisent des lames plus petites, Mitsu une faux qui dégage moins d'aura, Laura ne peut plus protéger personne, Leonie ne peut plus posséder. Kaïra estime l'effet à environ 1 h. Keito, lui, y est bien moins sensible.
-- **20/10 → 21/10 · Plage : Keito trahit le groupe** (Combat · Plage de Westview) : Keito (8.8) se révèle du côté des masqués, cercle de flammes bleues autour du groupe. Telemachus refuse d'y croire (« tu ne peux pas être Keito »). Morgane (2 m) encaisse et riposte mais, divisée par deux, guérit moins vite ; Remi et Telemachus combinent la foudre. Son niveau, divisé par deux par l'atténuateur (~4.4), est revenu à 8.8 une fois l'effet dissipé. Rein le prend à revers, puis se vide de son sang (coup dans le cou).
-- **22/10 → 28/10 · Hôpital : John et Hizo ne retrouvent pas leur capacité** (Intrigue · Hôpital de Westview) : 24 h après l'attaque, 4 élèves sont portés disparus ; John et Hizo, inconscients, se réveillent le 22 : vomissements, capacité impossible à activer. Kaito Vance prélève le sang d'Hizo, cherche un remède et note que plusieurs étudiants ont disparu avant d'être « retrouvés » ; Hizo se demande s'il est lié à Void. Mitsu sort le 24, Laura le 23 ; Louis, Julia, Mitsu et Kaïra s'y croisent et se lient.
-- **5/11 · Louis dévoile son niveau** (Rencontre · Hôpital de Westview) : « Je suis 1.7 », dit Louis, crispé comme s'il s'attendait à être maltraité. Mitsu répond 5.5 en espérant ne pas passer pour un de « ces hauts niveaux ».
+- **5/09 → 11/09 · Soren à Rowden : Silas, Louis, Keito** (Rencontre · Colline de Rowden) : Soren part en balade sur la colline de Rowden. Il y croise Silas, muet, un calepin à la main, puis Louis, suspicieux, qui craint le « bureau ». Au-dessus d'eux, Keito, roi de Rowden, règne sur la colline.
+- **22/09 → 29/09 · Laura croise Soren puis Louis** (Rencontre · Agwin → Rowden) : En uniforme, Laura, 3.5, d'Agwin, se promène. Elle aide Soren, puis Louis lui montre le chemin de la bibliothèque, à Rowden.
+- **20/10 · Sortie scolaire : trois groupes (plage, randonnée, ville)** (Intrigue · Plage / Limite de la ville / Rue) : Blyke répartit les élèves en trois groupes. À la plage : Telemachus, Isaure, Lucina en « Remi », Louis, Keito, la « Morgane » de 2 m et Rein. En randonnée : Beta en « Arlo », Blyke, Isen, Julia, Hizo et Lucina. En ville : Kaïra, Kael, Laura, Leonie, Mitsu, John et « Terrence ». À l'écran, certains joueurs incarnent un autre personnage : Beta joue Arlo, Telemachus joue Isen et Terrence, Lucina joue Remi.
+- **20/10 → 21/10 · ★ L'atténuateur : niveaux divisés par deux** (Tournant · Les trois groupes) : D'abord un frisson. Puis une IEM coupe tous les téléphones, et les capacités s'effondrent : « nos niveaux viennent d'être divisés par deux », lâche John, qui a déjà croisé ces hommes. Blyke ne produit plus qu'un filet d'énergie. La vision d'Isen se brouille. Lucina ne peut plus manipuler personne et ne relie plus que quelques esprits. La barrière d'Arlo faiblit, les lames de Kael et de Kaïra rapetissent, la faux de Mitsu dégage moins d'aura. Laura ne peut plus protéger personne, Leonie ne peut plus posséder. Kaïra estime l'effet à environ une heure. Seul Keito, curieusement, y est bien moins sensible.
+- **20/10 → 21/10 · Plage : Keito trahit le groupe** (Combat · Plage de Westview) : Keito, 8.8, se range du côté des masqués et ferme un cercle de flammes bleues autour du groupe. Telemachus refuse d'y croire : « tu ne peux pas être Keito ». Morgane, 2 m, encaisse et riposte, mais l'effet divise aussi sa guérison. Remi et Telemachus combinent la foudre. Le niveau de Keito, ramené à environ 4.4 par l'atténuateur, est revenu à 8.8 quand l'effet s'est dissipé. Rein le prend à revers, puis se vide de son sang : un coup dans le cou.
+- **22/10 → 28/10 · Hôpital : John et Hizo ne retrouvent pas leur capacité** (Intrigue · Hôpital de Westview) : Vingt-quatre heures après l'attaque, quatre élèves sont portés disparus. John et Hizo, inconscients, se réveillent le 22 : vomissements, capacité impossible à activer. Kaito Vance prélève le sang d'Hizo, cherche un remède et remarque que plusieurs étudiants ont disparu avant d'être « retrouvés ». Hizo se demande s'il est lié à Void, qui n'est autre que lui sous le masque. Laura sort le 23, Mitsu le 24. Entre-temps, Louis, Julia, Mitsu et Kaïra s'y croisent et se lient.
+- **5/11 · Louis dévoile son niveau** (Rencontre · Hôpital de Westview) : « Je suis 1.7 », dit Louis, crispé, comme s'il s'attendait à être maltraité. Mitsu répond 5.5, en espérant ne pas passer pour un de « ces hauts niveaux ».
+- **8/11 → 10/11 · Louis, Mitsu et Julia se quittent à l'hôpital** (Lien · Hôpital de Westview) : Le 8 novembre, Louis dit qu'il se fait tard et qu'il va préparer ses affaires pour le lendemain. Mitsu leur souhaite un bon rétablissement et s'en va. Julia reste silencieuse : elle ne sait pas quoi dire. Louis lui souhaite un bon retour, en espérant la revoir « dans de meilleures circonstances ». Le 9, il lui propose de l'aide pour ses bagages ; elle refuse, elle rentrera en transports en commun. Le 10, Julia sort vers la gare et le remercie.
+- **20/11 → 29/11 · Louis bouscule Skaði** (Rencontre · Hall du lycée de Rowden) : Distrait, Louis, 1.7, rentre dans Skaði, 3.1, qui range son casier. Il s'excuse en suant à grosses gouttes. Skaði trouve étrange qu'il s'excuse alors qu'on le croirait au moins mid-tier, puis lui demande s'il est souvent distrait, et s'il se rapetisse toujours ainsi. Louis répond qu'il n'a pas le choix : se faire tabasser pour un regard normal, ou parce qu'il est bas niveau. Il soutient son regard. Le 29, Skaði esquisse un sourire : ceux qui le tabassent, ce sont des mid ? Elle détourne vite les yeux, car soutenir un regard n'a jamais été son fort, puis lui conseille les arts martiaux, pour riposter ou au moins limiter les dégâts : apprendre à tomber vient en premier. Louis en connaît un peu, mais sa famille n'a pas les moyens de lui payer des cours. Alors, à force de tomber, il a appris à observer les gens pour les comprendre et trouver comment les battre.
 
 ## Partenaires de scène (messages échangés)
 
 - Kaïra : 108
-- Julia : 34
+- Julia : 41
 - Soren : 30
 - Silas : 29
+- Mitsu : 28
 - Keito : 26
-- Mitsu : 26
 - Isaure : 20
 - Telemachus : 19
 
 ## Lieux (messages)
 
 - Couloir hôpital : 108
-- hopital-de-westview : 47
+- hopital-de-westview : 54
 - colline-de-rowden : 32
 - plage : 24
 - centre-ville : 8
-- gare-rowden : 5
+- hall-dentrée : 6

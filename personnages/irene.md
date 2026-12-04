@@ -1,6 +1,6 @@
 # Irene
 
-105 messages · du 22/08 au 5/11 · 24 scènes
+106 messages · du 22/08 au 13/11 · 25 scènes
 
 **L'As d'Agwin** — Agwin · Reine · White Hole 7.4
 
@@ -28,12 +28,13 @@ Reine d'Agwin, niveau divin 7.4, Irene domine physiquement et diplomatiquement. 
 
 ## Événements
 
-- **22/08 → 23/08 · Irene et Elizabeth Shaw débattent du « potentiel »** (Rencontre · Centre commercial d'Agwin) : L'As d'Agwin (7.4) et une royale de Westview (4.4) discutent de ce que veut dire être fort, sous la pluie, au centre commercial.
-- **23/08 → 26/08 · ★ Affrontement inter-écoles Agwin vs Westview** (Tournant · Zone Turf Wars) : Le grand événement de la rentrée. Hizo (roi d'Agwin) tient tête à Mitsu mais repart blessé, sur une canne artisanale ; Irene écrase Ice avec une sphère de pression, sans que celle-ci n'abandonne ; Beta soigne jusqu'à l'épuisement. L'item « FIN AFFRONTEMENT » est consommé le 26.
-- **1/09 → 2/09 · Hizo croise Irene : « tu es trop faible »** (Rencontre · Centre-ville d'Agwin) : Hizo reconnaît avoir perdu face au « valet » de Westview. Irene lui rappelle qu'il reste roi tant qu'il ne rend pas son titre à Broven. Il redoute Void, capable lui aussi d'intangibilité.
-- **7/09 → 8/09 · Les royaux d'Agwin se réunissent** (Intrigue · Lycée d'Agwin) : Irene demande à Ramlethal d'aller chercher Hizo et Johaness. Hizo dort sur le toit, puis traverse le sol vers le bureau du proviseur.
-- **11/09 → 22/09 · ★ Rassemblement inter-écoles** (Tournant · Gymnase de Westview) : Les quatre proviseurs réunissent les élèves : trois zones d'entraînement (combat, théorie, soutien), yeux bandés pour certains. Cours de théorie le 17, exercices en binômes le 22 (Telemachus × Marc, Lucina × Ice). Issei est emmené à l'infirmerie.
-- **2/11 → 3/11 · Marou face à Irene** (Rencontre · Entrée du lycée d'Agwin) : Marou (6.6) arrive à 6 h devant le lycée d'Agwin. Irene perçoit un niveau divin et le teste sous une forte pression ; il se rend sans se battre. Sa capacité, « sournoise », affaiblit et use (il le décrit comme un adversaire qu'on use plutôt que l'on bat) ; l'hors-RP de Marou rapproche sa capacité des atténuateurs.
+- **22/08 → 23/08 · Irene et Elizabeth Shaw débattent du « potentiel »** (Rencontre · Centre commercial d'Agwin) : Sous la pluie, au centre commercial d'Agwin, l'As d'Agwin (7.4) et une royale de Westview (4.4) se demandent ce que veut dire être fort. Aucune des deux ne cède.
+- **23/08 → 26/08 · ★ Affrontement inter-écoles Agwin vs Westview** (Tournant · Zone Turf Wars) : Les deux écoles se font face à Zone Turf Wars, et la rentrée prend des allures de guerre. Hizo, roi d'Agwin, tient tête à Mitsu ; il quitte le terrain blessé, appuyé sur une canne artisanale, mais debout. Irene, elle, écrase Ice sous une sphère de pression, et Ice, malgré tout, refuse d'abandonner. Beta soigne sans relâche, jusqu'à s'effondrer d'épuisement. Le 26, l'item « FIN AFFRONTEMENT » est consommé : l'affrontement est terminé, mais les rangs ne seront plus les mêmes.
+- **1/09 → 2/09 · Hizo croise Irene : « tu es trop faible »** (Rencontre · Centre-ville d'Agwin) : Hizo reconnaît avoir perdu face au « valet » de Westview. Irene ne l'épargne pas : il reste roi tant qu'il ne rend pas son titre à Broven. Hizo, lui, redoute Void, capable lui aussi d'intangibilité — ce Void qui, sous le masque, n'est autre que lui.
+- **7/09 → 8/09 · Les royaux d'Agwin se réunissent** (Intrigue · Lycée d'Agwin) : Irene demande à Ramlethal d'aller chercher Hizo et Johaness. Hizo dort sur le toit. Quand il se réveille, il traverse le sol jusqu'au bureau du proviseur.
+- **11/09 → 22/09 · ★ Rassemblement inter-écoles** (Tournant · Gymnase de Westview) : Pour la première fois, les quatre proviseurs réunissent tous les élèves sous le même toit, au gymnase de Westview. Trois zones d'entraînement s'ouvrent : combat, théorie, soutien, certains les yeux bandés. Le 17, on s'assoit pour le cours de théorie ; le 22, on passe aux exercices en binômes : Telemachus avec Marc, Lucina avec Ice. Issei, lui, termine la journée à l'infirmerie.
+- **2/11 → 3/11 · Marou face à Irene** (Rencontre · Entrée du lycée d'Agwin) : À 6 h, Marou, 6.6, arrive devant le lycée d'Agwin. Irene perçoit un niveau divin et le teste sous une forte pression ; il se rend sans se battre. Sa capacité, « sournoise », affaiblit et use : un adversaire qu'on use plutôt qu'on ne bat, dit-il. Hors RP, Marou rapproche sa capacité des atténuateurs.
+- **8/11 → 13/11 · Irene laisse partir Marou** (Rencontre · Entrée du lycée d'Agwin) : Irene active sa capacité et propose un affrontement à Marou. Il refuse : il ne se bat pas « pour rien », se dit feignant, ne veut qu'une scolarité banale, et trouve toxique de se donner en spectacle devant tout le monde : « tu rayonnes ici ; je préfère rester dans ton ombre ». Le 13, Irene désactive sa capacité et le laisse partir en estimant qu'il gâche son potentiel. Elle lui souhaite bonne chance.
 
 ## Partenaires de scène (messages échangés)
 
@@ -50,7 +51,7 @@ Reine d'Agwin, niveau divin 7.4, Irene domine physiquement et diplomatiquement. 
 
 - centre-commercial : 37
 - zone-turf-wars : 27
-- entrée-du-lycée : 22
+- entrée-du-lycée : 23
 - centre-ville : 9
 - couloir : 3
 - gymnase : 2
