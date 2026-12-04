@@ -35,7 +35,8 @@
         "type": "evo",
         "texte": "Vomit, se rendort : sa capacité revient après environ dix minutes, à 25 %. Il accepte les conditions d'Orrin."
       },
-      {"date": "2026-11-06", "type": "fight", "texte": "S'entraîne contre Laura et saigne du nez."}
+      {"date": "2026-11-06", "type": "fight", "texte": "S'entraîne contre Laura et saigne du nez."},
+      {"date": "2026-12-03", "type": "plot", "texte": "Comprend qu'avec les hauts niveaux qu'il réclame, Orrin pourrait se bâtir une armée."}
     ]
   },
   "apres_attaque": {

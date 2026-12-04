@@ -26,7 +26,8 @@
       {"date": "2026-09-29", "type": "bond", "texte": "Guide Laura à la bibliothèque de Rowden."},
       {"date": "2026-10-20", "type": "fight", "texte": "Prend un laser dans la jambe pendant l'attaque de la plage."},
       {"date": "2026-10-22", "type": "arc", "texte": "Plus de 200 messages avec Kaïra à l'hôpital : une amitié se noue."},
-      {"date": "2026-11-05", "type": "evo", "texte": "Annonce « Je suis 1.7 » à Julia et Mitsu."}
+      {"date": "2026-11-05", "type": "evo", "texte": "Annonce « Je suis 1.7 » à Julia et Mitsu."},
+      {"date": "2026-11-29", "type": "bond", "texte": "Skaði lui conseille les arts martiaux ; sa famille n'a pas les moyens de lui payer des cours."}
     ]
   }
 }

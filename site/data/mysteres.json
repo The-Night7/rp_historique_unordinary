@@ -32,7 +32,7 @@
     "statut": "En partie révélé",
     "regex": "Orrin|Spectre|atténuateur",
     "personnes": ["Orrin","Keito","Liam","Telemachus","Lucina","Kael","Rein"],
-    "resume": "Keito en donne le but le 25 octobre : ramener tous les High Tier au niveau des Low Tier par la technologie. Le lieu, l'organisation et le reste de ses plans restent verrouillés."
+    "resume": "Keito en donne le but le 25 octobre : ramener tous les High Tier au niveau des Low Tier par la technologie. Le 30 novembre, il exige qu'on lui ramène un ou deux hauts niveaux « pour un projet », désactivés si besoin ; Kael y voit une armée en construction. Le lieu, l'organisation et le reste de ses plans restent verrouillés."
   },
   {
     "id": "remede",
@@ -41,6 +41,6 @@
     "statut": "Ouvert",
     "regex": "injection|injecté|récupération partielle|bouchon|déblocage|remède",
     "personnes": ["Hizo Vertini","John","Rein","Telemachus","Lucina","Kael","Kaito Vance"],
-    "resume": "Rein, John et Hizo n'ont rien retrouvé. Telemachus, Lucina et Kael récupèrent un quart, Telemachus tente de forcer son « bouchon ». Kaito Vance cherche un remède dans le sang d'Hizo."
+    "resume": "Rein, John et Hizo n'ont rien retrouvé. Telemachus, Lucina et Kael récupèrent un quart, Telemachus tente de forcer son « bouchon ». Le 3 décembre, Orrin règle sa recharge à 50 %. Kaito Vance cherche un remède dans le sang d'Hizo."
   }
 ]

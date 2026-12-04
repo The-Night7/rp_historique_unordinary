@@ -606,12 +606,12 @@
   },
   {
     "date": "2026-11-20",
-    "fin": "2026-11-24",
+    "fin": "2026-11-29",
     "titre": "Louis bouscule Skaði",
     "type": "rencontre",
     "lieu": "Hall du lycée de Rowden",
     "personnages": ["Louis","Skaði"],
-    "texte": "Distrait, Louis, 1.7, rentre dans Skaði, 3.1, qui range son casier. Il s'excuse en suant à grosses gouttes. Skaði trouve étrange qu'il s'excuse alors qu'on le croirait au moins mid-tier, puis lui demande s'il est souvent distrait, et s'il se rapetisse toujours ainsi. Louis répond qu'il n'a pas le choix : se faire tabasser pour un regard normal, ou parce qu'il est bas niveau. Il soutient son regard."
+    "texte": "Distrait, Louis, 1.7, rentre dans Skaði, 3.1, qui range son casier. Il s'excuse en suant à grosses gouttes. Skaði trouve étrange qu'il s'excuse alors qu'on le croirait au moins mid-tier, puis lui demande s'il est souvent distrait, et s'il se rapetisse toujours ainsi. Louis répond qu'il n'a pas le choix : se faire tabasser pour un regard normal, ou parce qu'il est bas niveau. Il soutient son regard. Le 29, Skaði esquisse un sourire : ceux qui le tabassent, ce sont des mid ? Elle détourne vite les yeux, car soutenir un regard n'a jamais été son fort, puis lui conseille les arts martiaux, pour riposter ou au moins limiter les dégâts : apprendre à tomber vient en premier. Louis en connaît un peu, mais sa famille n'a pas les moyens de lui payer des cours. Alors, à force de tomber, il a appris à observer les gens pour les comprendre et trouver comment les battre."
   },
   {
     "date": "2026-11-26",
@@ -621,5 +621,50 @@
     "lieu": "Bureau de Wellston",
     "personnages": ["Byron","Telemachus"],
     "texte": "Byron apporte un café noir à Telemachus, propose de faire surveiller sa moto par l'agent de faction et lui confirme qu'il n'y a rien à son nom : ni plainte, ni signalement, ni fiche de disparition. Rien d'officiel, donc, mais il faut garder l'œil ouvert. Telemachus attend les premiers chiffres du docteur : le sang est rapide, le frottis part au laboratoire et ne reviendra pas aujourd'hui. Il note qu'il a senti une pression derrière lui, sans bruit de pas, juste avant la brûlure. La réceptionniste, interrogée, dit que personne n'a demandé après lui, mais qu'un homme à la voix calme a appelé la veille pour savoir si le bâtiment recevait des témoins de Westview sans rendez-vous, avant de raccrocher sans donner son nom. Telemachus laisse son numéro. Byron fait vérifier l'origine de la ligne ; la première lecture partielle des résultats lui sera remise le lendemain."
+  },
+  {
+    "date": "2026-11-29",
+    "fin": "2026-12-03",
+    "titre": "Axel et Wu Dao : premier jour à New Bostin",
+    "type": "rencontre",
+    "lieu": "Lycée de New Bostin",
+    "personnages": ["Axel","Wu Dao","Elina"],
+    "texte": "La matinée est déjà bien entamée quand Axel, 3.2, franchit les portes du lycée de New Bostin, le sac sur une épaule et le plan des salles en poche. Il s'arrête dans le hall pour mémoriser son emploi du temps, et c'est là que Wu Dao, 2.0, l'aborde avec une politesse presque insouciante : c'est son premier jour, il n'a pas d'emploi du temps et ne sait pas où aller. Axel, nouveau lui aussi, propose de chercher ensemble. Wu Dao l'appelle « Alex », se fait reprendre, et se frappe le front de honte devant la porte du directeur. C'est Elina qui leur ouvre : la reine du lycée venait faire son rapport et proposer des séances d'entraînement pour ceux qui veulent progresser. Wu Dao la présente comme une amie récente ; Axel, qui compte bien devenir royal avant la fin de son cursus, la jauge sans se laisser impressionner. D'un regard noir, Elina somme le directeur de refaire ses emplois du temps, puis leur offre des séances de défense, que les deux garçons acceptent. Le 2 décembre, Wu Dao ressort enfin avec son emploi du temps, un sourire triomphant aux lèvres : il sera en classe 2."
+  },
+  {
+    "date": "2026-11-29",
+    "fin": "2026-11-29",
+    "titre": "Soren croise John au parc",
+    "type": "rencontre",
+    "lieu": "Parc de Wellston",
+    "personnages": ["Soren","John"],
+    "texte": "Revenu d'Agwin par le métro, Soren, 4.9, se promène dans le parc de Wellston, un œil sur son téléphone. John, 1.0, y attend Seraphina, qui a encore repoussé ou annulé au dernier moment, comme à son habitude. Perdu dans ses pensées, Soren passe à côté de lui sans le voir."
+  },
+  {
+    "date": "2026-11-30",
+    "fin": "2026-12-03",
+    "titre": "★ Le prix d'Orrin : des hauts niveaux",
+    "type": "plot",
+    "lieu": "Base Spectre de Wellston",
+    "personnages": ["Orrin","Telemachus","Lucina","Kael"],
+    "texte": "Le 30 novembre, Orrin pose enfin son prix. Il lui faut des hauts niveaux pour un projet, « au moins un ou deux » avant la prochaine recharge ; qu'on les désactive en route, peu lui importe. Telemachus, le sourire immobile, résume : les ramener sans leurs capacités ? « C'est bien ça. » Lucina ne refuse pas, mais prévient qu'à son niveau actuel sa capacité ne vaut plus rien : affronter un haut niveau, ce serait du suicide. Kael, lui-même haut niveau avant l'attaque, commence à demander pourquoi, puis comprend tout seul, et ce qu'il comprend n'a rien de rassurant : avec ce qu'il réclame, Orrin pourrait se bâtir une armée de hauts niveaux à sa main. Le 3 décembre, Orrin programme la machine. Telemachus passe le premier, réglé à 50 % de sa capacité, deux fois le quart habituel. Il en ressort songeur, et remercie poliment."
+  },
+  {
+    "date": "2026-12-03",
+    "fin": "2026-12-04",
+    "titre": "Wu Dao avoue qu'il est nécromancien",
+    "type": "lien",
+    "lieu": "Couloir C du lycée de New Bostin",
+    "personnages": ["Wu Dao","Axel"],
+    "texte": "En route vers les salles, Wu Dao demande son pouvoir à Axel. La télékinésie, répond-il, comme si de rien n'était. À son tour, Wu Dao détourne les yeux : « c'est un peu glauque ». Il est nécromancien : il absorbe l'âme d'un animal pour la réinvoquer plus tard, avec toute la force qu'il avait de son vivant, et il demande s'il lui fait peur. Axel en rit : tant qu'il ne lui envoie pas d'animal mort dessus, ils devraient bien s'entendre. Wu Dao détaille : deux invocations à la fois pour l'instant, des ombres auxquelles il donne des ordres plutôt qu'il ne les pilote, et trois chances, dans les minutes qui suivent la mort d'un être, de l'« absorber », d'autant plus maigres que sa cible le dépasse en niveau. Une progression « presque infinie », si la chance suit. Mais il esquive la question « juste les animaux ? » : son père lui a fait promettre de taire cette particularité, sauf urgence extrême. Axel s'en aperçoit, n'insiste pas, et le lui fait comprendre. Tous deux ont hâte de s'entraîner avec la reine, et Wu Dao lui demande ce qu'il sait des royaux."
+  },
+  {
+    "date": "2026-12-04",
+    "fin": "2026-12-04",
+    "titre": "Ruby découvre New Bostin",
+    "type": "ecole",
+    "lieu": "Entrée du lycée de New Bostin",
+    "personnages": ["Ruby"],
+    "texte": "Ruby, 3.8, franchit l'entrée du lycée de New Bostin du pas tranquille de qui viendrait là tous les jours. En réalité, tout est nouveau : Ruby admire les lieux et se réjouit déjà de rencontrer de nouvelles têtes."
   }
 ]
