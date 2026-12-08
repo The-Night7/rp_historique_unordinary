@@ -70,7 +70,7 @@
 
   async function load(base) {
     base = base || "data/";
-    const get = async f => { const r = await fetch(base + f); if (!r.ok) throw new Error(base + f + " : " + r.status + " " + r.statusText); try { return await r.json(); } catch (e) { throw new Error(base + f + " : JSON invalide (" + e.message + ")"); } };
+    const get = async f => { const r = await fetch(base + f, { cache: "no-cache" }); if (!r.ok) throw new Error(base + f + " : " + r.status + " " + r.statusText); try { return await r.json(); } catch (e) { throw new Error(base + f + " : JSON invalide (" + e.message + ")"); } };
     const D = {};
     for (const [k, f] of [["stats", "stats.json"], ["actes", "actes.json"], ["evenements", "evenements.json"], ["mysteres", "mysteres.json"], ["fils", "fils.json"], ["tableaux", "tableaux.json"]]) D[k] = await get(f);
     const list = await get("personnages.json");
