@@ -30,7 +30,7 @@ Aura Deity (aura jaune). Niveau actuel 6.3 = (potentiel 9.5 × maîtrise 6.6) / 
 
 - Effet subi : Injecté par Keito, enlevé
 - Capacité : **partielle**
-- Récupération : Injecté le 21 oct. ; 25 % rendus par Orrin le 22 (sous le niveau 2) ; fissure du « bouchon » le 25, puis 10–20 % de plus forcés vers le 28 (estimation du personnage) ; recharge hebdomadaire à renouveler à la base ; presque plus rien le 20 nov., puis recharge réglée à 50 % le 3 déc.
+- Récupération : Injecté le 21 oct. ; 25 % rendus par Orrin le 22 (sous le niveau 2) ; fissure du « bouchon » le 25, puis 10–20 % de plus forcés vers le 28 (estimation du personnage) ; recharge hebdomadaire à renouveler à la base ; presque plus rien le 20 nov., puis recharge réglée à 50 % le 3 déc., soit 60–70 % avec ses 10–20 % forcés.
 
 ## Récupération de la capacité (estimation)
 
@@ -41,8 +41,8 @@ Aura Deity (aura jaune). Niveau actuel 6.3 = (potentiel 9.5 × maîtrise 6.6) / 
 - 25/10 : 25 % — Premières pulsations, fissure
 - 28/10 : 35–45 % — 10–20 % forcés en plus du quart
 - 31/10 : 35–45 % — Bouchon toujours là, plus fragile
-- 20/11 : 0–10 % — Au réveil, capacité presque absente
-- 3/12 : 50 % — Recharge d'Orrin réglée à 50 %
+- 20/11 : 10–20 % — Recharge épuisée : il ne reste que ses 10–20 % forcés
+- 3/12 : 60–70 % — Recharge d'Orrin réglée à 50 %, plus ses 10–20 % forcés
 
 ## Chronologie de sa fiche
 
@@ -80,7 +80,7 @@ Aura Deity (aura jaune). Niveau actuel 6.3 = (potentiel 9.5 × maîtrise 6.6) / 
 - 28/10 · Évolution : Force 10 à 20 % de capacité de plus à travers la fissure.
 - 29/10 · Intrigue : Témoigne au bureau de Wellston (Byron) : marque froide, prise de sang.
 - 26/11 · Intrigue : Au bureau de Wellston, apprend qu'un homme à la voix calme a appelé pour savoir où vont les témoins de Westview.
-- 3/12 · Évolution : Passe le premier dans la machine d'Orrin : recharge réglée à 50 %.
+- 3/12 · Évolution : Passe le premier dans la machine d'Orrin : recharge réglée à 50 %, auxquels s'ajoutent les 10–20 % qu'il avait forcés seul (60–70 % au total).
 
 ## Événements
 
