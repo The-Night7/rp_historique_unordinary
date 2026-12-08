@@ -6,7 +6,7 @@
     "statut": "Ouvert",
     "regex": "cheveux bleus|fioles|amplificat|vendeurs masqu",
     "personnes": ["Arlequin","Telemachus","Vitalis","Volcan","Fury"],
-    "resume": "Le fournisseur des fioles : long manteau noir, chapeau, masque, cheveux bleus. Il fixe le jour et le lieu, donne les doses, prend l'argent. Décrit par Vesna le 7 octobre, jamais identifié. Le lien avec Ember n'est pas prouvé."
+    "resume": "Le fournisseur des fioles : long manteau noir, chapeau, masque, cheveux bleus. Il fixe le jour et le lieu, donne les doses, prend l'argent. Décrit par Vesna le 7 octobre, jamais identifié. Le 6 décembre à Lovun, Brims, chapeau, masque et cheveux bleu-violet sur sa fiche, affirme que les fioles du vendeur venaient de son groupe : la piste se rapproche, sans preuve que ce soit lui."
   },
   {
     "id": "casque",
@@ -23,7 +23,7 @@
     "statut": "Ouvert",
     "regex": "Ember|EMBER",
     "personnes": ["Vitalis","Volcan","Fury","Isaure","Keito"],
-    "resume": "Vitalis le soupçonne. Les logs montrent deux mécanismes distincts : fioles (Ember) et atténuateur / injection (Spectre). Aucune preuve d'un lien."
+    "resume": "Vitalis le soupçonne. Les logs montrent deux mécanismes distincts : fioles (Ember) et atténuateur / injection (Spectre). Aucune preuve d'un lien. Le 6 décembre, Brims, emblème de flamme sur la veste, revendique les fioles détruites à Lovun et manie électricité, griffes de feu et régénération, plusieurs capacités chez un seul homme."
   },
   {
     "id": "orrin",
@@ -41,6 +41,6 @@
     "statut": "Ouvert",
     "regex": "injection|injecté|récupération partielle|bouchon|déblocage|remède",
     "personnes": ["Hizo Vertini","John","Rein","Telemachus","Lucina","Kael","Kaito Vance"],
-    "resume": "John et Hizo n'ont rien retrouvé. Telemachus, Lucina, Kael et Rein récupèrent un quart, Telemachus tente de forcer son « bouchon ». Le 3 décembre, Orrin règle sa recharge à 50 %, soit 60–70 % avec les 10–20 % qu'il avait forcés. Kaito Vance cherche un remède dans le sang d'Hizo."
+    "resume": "John et Hizo n'ont rien retrouvé. Telemachus, Lucina, Kael et Rein récupèrent un quart, Telemachus tente de forcer son « bouchon ». Le 3 décembre, Orrin règle sa recharge à 50 %, soit 60–70 % avec les 10–20 % qu'il avait forcés ; le 7, Lucina, Kael et Rein reçoivent aussi la moitié de leur capacité. Kaito Vance cherche un remède dans le sang d'Hizo."
   }
 ]

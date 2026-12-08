@@ -43,7 +43,8 @@
         "type": "arc",
         "texte": "Avoue ses sentiments ; le 7 : « sortir avec une potentielle criminelle ? »."
       },
-      {"date": "2026-11-08", "type": "bond", "texte": "« Je t'aime » dit à Beta."}
+      {"date": "2026-11-08", "type": "bond", "texte": "« Je t'aime » dit à Beta."},
+      {"date": "2026-12-06", "type": "evo", "texte": "Entraînement d'endurance à la cave : « Aucune nouvelle dette. Rien de rendu. Une journée calme, pour une fois. »"}
     ]
   },
   "fiche_rp": {

@@ -2,7 +2,7 @@
 
 # Isaure
 
-220 messages · du 20/10 au 19/11 · 32 scènes
+221 messages · du 20/10 au 6/12 · 33 scènes
 
 **La fille de la dette** — Debt 6.7 · Status
 
@@ -55,6 +55,7 @@ Source : https://isaure-lazare.vercel.app/
 - 28/10 · Arc : « J'ai dû jouer le sac à frappe à cause de quelqu'un qui se pensait assez forte pour se frotter à EMBER. »
 - 6/11 · Arc : Avoue ses sentiments ; le 7 : « sortir avec une potentielle criminelle ? ».
 - 8/11 · Lien : « Je t'aime » dit à Beta.
+- 6/12 · Évolution : Entraînement d'endurance à la cave : « Aucune nouvelle dette. Rien de rendu. Une journée calme, pour une fois. »
 
 ## Événements
 
@@ -86,7 +87,7 @@ Source : https://isaure-lazare.vercel.app/
 
 ## Lieux (messages)
 
-- appart-de-isaure : 71
+- appart-de-isaure : 72
 - colline-de-rowden : 39
 - parc : 38
 - centre-commercial : 27

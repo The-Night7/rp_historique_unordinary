@@ -36,19 +36,21 @@
         "texte": "Vomit, se rendort : sa capacité revient après environ dix minutes, à 25 %. Il accepte les conditions d'Orrin."
       },
       {"date": "2026-11-06", "type": "fight", "texte": "S'entraîne contre Laura et saigne du nez."},
-      {"date": "2026-12-03", "type": "plot", "texte": "Comprend qu'avec les hauts niveaux qu'il réclame, Orrin pourrait se bâtir une armée."}
+      {"date": "2026-12-03", "type": "plot", "texte": "Comprend qu'avec les hauts niveaux qu'il réclame, Orrin pourrait se bâtir une armée."},
+      {"date": "2026-12-07", "type": "evo", "texte": "Recharge d'Orrin à 50 % : 5.3 ramené à 2.7. « Oui m'sieur. »"}
     ]
   },
   "apres_attaque": {
     "effet": "Enlevé (téléporteur), nausée",
     "statut": "partielle",
-    "recuperation": "Capacité revenue après un petit sommeil et ~10 min (25 %)"
+    "recuperation": "Capacité revenue après un petit sommeil et ~10 min (25 %) ; recharges hebdomadaires à la base, épuisée le 24 nov. ; recharge à 50 % le 7 déc. (5.3 ramené à 2.7)"
   },
   "recuperation_capacite": [
     {"date": "2026-10-19", "min": 100, "max": 100, "texte": "Pleine capacité"},
     {"date": "2026-10-20", "min": 50, "max": 50, "texte": "Lames plus petites"},
     {"date": "2026-10-21", "min": 0, "max": 0, "texte": "Enlevé, injecté"},
     {"date": "2026-10-22", "min": 25, "max": 25, "texte": "Revenue à 25 % après un sommeil"},
-    {"date": "2026-11-24", "min": 0, "max": 0, "texte": "Recharge épuisée au bout d'une semaine"}
+    {"date": "2026-11-24", "min": 0, "max": 0, "texte": "Recharge épuisée au bout d'une semaine"},
+    {"date": "2026-12-07", "min": 50, "max": 50, "texte": "Recharge d'Orrin : 5.3 ramené à 2.7"}
   ]
 }

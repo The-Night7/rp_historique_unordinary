@@ -1,6 +1,6 @@
 # Kael
 
-150 messages · du 25/08 au 3/12 · 53 scènes
+152 messages · du 25/08 au 7/12 · 54 scènes
 
 **Le neutre aux lames sombres, enlevé** — Wellston · Creation · Dark Blades 5.2 → 5.3
 
@@ -24,7 +24,7 @@ Nouveau au lycée de Wellston, Kael veut rester neutre. Pendant l'attaque, il es
 
 - Effet subi : Enlevé (téléporteur), nausée
 - Capacité : **partielle**
-- Récupération : Capacité revenue après un petit sommeil et ~10 min (25 %)
+- Récupération : Capacité revenue après un petit sommeil et ~10 min (25 %) ; recharges hebdomadaires à la base, épuisée le 24 nov. ; recharge à 50 % le 7 déc. (5.3 ramené à 2.7)
 
 ## Récupération de la capacité (estimation)
 
@@ -33,6 +33,7 @@ Nouveau au lycée de Wellston, Kael veut rester neutre. Pendant l'attaque, il es
 - 21/10 : 0 % — Enlevé, injecté
 - 22/10 : 25 % — Revenue à 25 % après un sommeil
 - 24/11 : 0 % — Recharge épuisée au bout d'une semaine
+- 7/12 : 50 % — Recharge d'Orrin : 5.3 ramené à 2.7
 
 ## Repères de parcours
 
@@ -43,6 +44,7 @@ Nouveau au lycée de Wellston, Kael veut rester neutre. Pendant l'attaque, il es
 - 22/10 · Évolution : Vomit, se rendort : sa capacité revient après environ dix minutes, à 25 %. Il accepte les conditions d'Orrin.
 - 6/11 · Combat : S'entraîne contre Laura et saigne du nez.
 - 3/12 · Intrigue : Comprend qu'avec les hauts niveaux qu'il réclame, Orrin pourrait se bâtir une armée.
+- 7/12 · Évolution : Recharge d'Orrin à 50 % : 5.3 ramené à 2.7. « Oui m'sieur. »
 
 ## Événements
 
@@ -58,6 +60,7 @@ Nouveau au lycée de Wellston, Kael veut rester neutre. Pendant l'attaque, il es
 - **8/11 → 18/11 · Laura s'entraîne les yeux bandés contre Kael** (Combat · Plage de Westview) : Laura veut trouver les faiblesses et les points forts de son pouvoir pour devenir plus forte. Kael suggère de l'éloigner d'une source d'eau, puis de lui bander les yeux : sans voir l'eau, sa maîtrise est moins efficace, moins sereine. Elle accepte, à condition qu'il y aille doucement. Le 12, il fonce sur elle avec sa dague sombre ; elle lance des jets d'eau au hasard, sans voir d'où vient l'attaque. Le 14, elle sent la lame, repousse Kael d'un grand jet réflexe, lève la main : « Stop… tu m'as eue. » Il l'aide à se relever (« et me prendre la prison ? Non merci »). Laura constate que Kael n'est pas un haut niveau, et trouve injuste qu'un haut niveau s'en sorte toujours, quoi qu'il fasse. Le 18, elle le remercie et dit devoir rentrer à Agwin.
 - **20/11 → 25/11 · Orrin recharge les capacités** (Intrigue · Base Spectre de Wellston) : Le 20 novembre, Telemachus se réveille : sa capacité est presque absente (« il a voulu nous bloquer »). Il part en moto pour Wellston. John, Kael et Lucina sont appelés devant la salle de recharge. Le 24, une semaine après, leurs capacités ont cessé de fonctionner et Orrin ouvre enfin la porte. Les capacités ne sont pas éternelles, dit-il, et il propose, en échange de services, d'augmenter un peu leur puissance, sans remède miracle. Telemachus trouve que son comportement a fait un 180° et demande quels services ; Kael s'inquiète. Le 25, Lucina, arrivée en retard, rappelle qu'ils ont déjà accepté la dernière fois.
 - **30/11 → 3/12 · ★ Le prix d'Orrin : des hauts niveaux** (Intrigue · Base Spectre de Wellston) : Le 30 novembre, Orrin pose enfin son prix. Il lui faut des hauts niveaux pour un projet, « au moins un ou deux » avant la prochaine recharge ; qu'on les désactive en route, peu lui importe. Telemachus, le sourire immobile, résume : les ramener sans leurs capacités ? « C'est bien ça. » Lucina ne refuse pas, mais prévient qu'à son niveau actuel sa capacité ne vaut plus rien : affronter un haut niveau, ce serait du suicide. Kael, lui-même haut niveau avant l'attaque, commence à demander pourquoi, puis comprend tout seul, et ce qu'il comprend n'a rien de rassurant : avec ce qu'il réclame, Orrin pourrait se bâtir une armée de hauts niveaux à sa main. Le 3 décembre, Orrin programme la machine. Telemachus passe le premier, réglé à 50 % de sa capacité, deux fois le quart habituel. Il en ressort songeur, et remercie poliment.
+- **7/12 · Recharge de Lucina, Kael et Rein** (Intrigue · Base Spectre de Wellston) : Telemachus rappelle les autres dans la salle de recharge. Lucina s'installe après lui, Kael attend son tour, et Rein, absente de la scène, passe aussi. Chacun leur tour, Orrin les branche ; une demi-heure plus tard, ils reprennent conscience, la capacité revenue à la moitié : Rein 4.9 ramenée à 2.5, Lucina 5.4 à 2.7, Kael 5.3 à 2.7. « Bien. Maintenant que ça c'est fait, je compte sur vous pour me ramener d'autres hauts niveaux. » Kael ne fait pas de vague, « oui m'sieur », et repart la tête dans les nuages. Lucina va vers Telemachus : « Ça va, Machus ? » Il lui sourit. Tout va bien, dit-il, et il acquiesce à Orrin.
 
 ## Mystères liés
 
@@ -66,20 +69,20 @@ Nouveau au lycée de Wellston, Kael veut rester neutre. Pendant l'attaque, il es
 
 ## Partenaires de scène (messages échangés)
 
-- Telemachus : 35
+- Telemachus : 36
 - Laura : 34
+- Lucina : 19
 - Marie : 18
 - Marc : 18
 - Beta : 17
-- Lucina : 17
+- Orrin : 17
 - Mitsu : 16
-- Orrin : 15
 
 ## Lieux (messages)
 
 - rue : 46
 - plage : 27
-- salle-de-recharge : 16
+- salle-de-recharge : 18
 - entrée-du-lycée : 14
 - vieille-maison : 12
 - cantine : 11

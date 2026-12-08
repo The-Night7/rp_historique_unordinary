@@ -12,6 +12,18 @@
       {"niveau": 5, "Power": 8, "Defense": 4, "Recovery": 4, "Trick": 5, "Speed": 4}
     ]
   },
+  "parcours": {
+    "titre": "Le roi qui veut apprendre le contrôle",
+    "tag": "Wellston · Roi",
+    "resume": "Roi de Wellston, Blyke organise la sortie scolaire du 20 octobre et garde sa capacité malgré l'attaque. Début décembre, il descend à Lovun sous une capuche et un autre nom, Nobody, et détruit les fioles d'un réseau de revendeurs, avant de tomber sur Brims, un homme d'Ember qui le blesse et garde un lambeau de son sweat. Depuis, il note ses défauts dans un cahier et les travaille un par un.",
+    "reperes": [
+      {"date": "2026-10-20", "type": "plot", "texte": "Répartit les élèves de la sortie scolaire en trois groupes : plage, randonnée, ville."},
+      {"date": "2026-12-05", "type": "evo", "texte": "S'entraîne au contrôle dans sa chambre : huit lueurs tenues sans grossir."},
+      {"date": "2026-12-05", "type": "arc", "texte": "Devient Nobody, justicier masqué, à Lovun : trois fioles détruites, quatre revendeurs mis en déroute."},
+      {"date": "2026-12-06", "type": "fight", "texte": "Battu par Brims (Ember) : mollet lacéré, lambeau de sweat emporté. Il s'enfuit par la rue."},
+      {"date": "2026-12-07", "type": "evo", "texte": "Le cahier des défaites : « j'ouvre toujours à distance, j'esquive toujours du même côté, je m'énerve, vite », puis « respirer avant de tirer »."}
+    ]
+  },
   "apres_attaque": {
     "effet": "Filet d'énergie à la place des salves",
     "statut": "complète",

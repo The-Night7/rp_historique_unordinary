@@ -1,6 +1,6 @@
 # Louis
 
-237 messages · du 5/09 au 29/11 · 41 scènes
+238 messages · du 5/09 au 7/12 · 42 scènes
 
 **L'observateur au calepin** — Rowden · Enhancement 1.5 → 1.7
 
@@ -59,4 +59,4 @@ Faible mais lucide, Louis note tout dans son calepin, craint le « bureau » et 
 - colline-de-rowden : 32
 - plage : 24
 - centre-ville : 8
-- hall-dentrée : 6
+- hall-dentrée : 7

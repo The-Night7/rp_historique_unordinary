@@ -1,0 +1,20 @@
+{
+  "nom": "Nobody",
+  "parcours": {
+    "titre": "Personne, sous la capuche",
+    "tag": "Justicier · Lovun",
+    "resume": "Identité de justicier de Blyke, roi de Wellston : capuche rabattue, visage masqué, lumière rouge au bout des doigts. Sa première nuit à Lovun, le 5 décembre, il détruit les fioles d'un réseau de revendeurs, puis s'enfuit blessé face à Brims, d'Ember.",
+    "reperes": [
+      {
+        "date": "2026-12-05",
+        "type": "fight",
+        "texte": "Détruit trois fioles à Lovun et met Bastien au tapis."
+      },
+      {
+        "date": "2026-12-06",
+        "type": "fight",
+        "texte": "Fuit Brims, le mollet lacéré ; Odran jure de se souvenir de « ta capuche et ta lumière rouge »."
+      }
+    ]
+  }
+}

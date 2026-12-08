@@ -1,0 +1,24 @@
+{
+  "nom": "Brims",
+  "fiche_unodex": {
+    "ecole": "Ember (supposé)",
+    "taille": "Inconnue",
+    "type": "Inconnu",
+    "capacite": "Botanist⁺",
+    "nature": "Inconnue",
+    "note": "Fiche montrée le 6 décembre : niveau 6.0⁺, Power, Speed et Recovery marqués « + ». En combat : électricité, griffes de feu, régénération.",
+    "stats_par_niveau": []
+  },
+  "parcours": {
+    "titre": "L'homme au masque strié d'orange",
+    "tag": "Ember · Lovun",
+    "resume": "Combinaison noire, masque strié d'orange, emblème de flamme : Brims revendique les fioles que Nobody a détruites à Lovun. Électricité, griffes de feu et régénération, il blesse Nobody et garde un lambeau de son sweat.",
+    "reperes": [
+      {
+        "date": "2026-12-06",
+        "type": "fight",
+        "texte": "Bat Nobody sur les toits de Lovun et lui promet de se faire rembourser les trois fioles."
+      }
+    ]
+  }
+}

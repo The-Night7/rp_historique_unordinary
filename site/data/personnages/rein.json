@@ -26,18 +26,20 @@
         "date": "2026-10-22",
         "type": "arc",
         "texte": "Capacité impossible à activer ; contrôlée par Orrin, elle étrangle Telemachus sans s'en souvenir."
-      }
+      },
+      {"date": "2026-12-07", "type": "evo", "texte": "Recharge d'Orrin à 50 %, hors scène : 4.9 ramené à 2.5."}
     ]
   },
   "apres_attaque": {
     "effet": "Piquée à la nuque, enlevée, dominée par Orrin",
     "statut": "partielle",
-    "recuperation": "Capacité inactivable au réveil le 22 oct. ; 25 % rendus par la machine d'Orrin le même jour, juste après Kael ; sort non documenté ensuite"
+    "recuperation": "Capacité inactivable au réveil le 22 oct. ; 25 % rendus par la machine d'Orrin le même jour, juste après Kael ; recharge à 50 % le 7 déc. (4.9 ramené à 2.5)"
   },
   "recuperation_capacite": [
     {"date": "2026-10-19", "min": 100, "max": 100, "texte": "Pleine capacité"},
     {"date": "2026-10-20", "min": 50, "max": 50, "texte": "L'atténuateur divise par deux"},
     {"date": "2026-10-21", "min": 0, "max": 0, "texte": "Piquée à la nuque, plus aucune capacité"},
-    {"date": "2026-10-22", "min": 25, "max": 25, "texte": "Orrin rend un quart"}
+    {"date": "2026-10-22", "min": 25, "max": 25, "texte": "Orrin rend un quart"},
+    {"date": "2026-12-07", "min": 50, "max": 50, "texte": "Recharge d'Orrin : 4.9 ramené à 2.5"}
   ]
 }

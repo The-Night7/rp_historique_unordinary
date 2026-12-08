@@ -1,6 +1,6 @@
 # Soren
 
-78 messages · du 18/08 au 29/11 · 26 scènes
+80 messages · du 18/08 au 6/12 · 27 scènes
 
 **Le timide qui explore** — Wellston · Creation · Crimson Thread 4.8 → 4.9
 
@@ -32,6 +32,7 @@ Soren n'aime pas les foules mais explore : Wellston, Rowden, Agwin.
 - **5/09 → 11/09 · Soren à Rowden : Silas, Louis, Keito** (Rencontre · Colline de Rowden) : Soren part en balade sur la colline de Rowden. Il y croise Silas, muet, un calepin à la main, puis Louis, suspicieux, qui craint le « bureau ». Au-dessus d'eux, Keito, roi de Rowden, règne sur la colline.
 - **22/09 → 29/09 · Laura croise Soren puis Louis** (Rencontre · Agwin → Rowden) : En uniforme, Laura, 3.5, d'Agwin, se promène. Elle aide Soren, puis Louis lui montre le chemin de la bibliothèque, à Rowden.
 - **29/11 · Soren croise John au parc** (Rencontre · Parc de Wellston) : Revenu d'Agwin par le métro, Soren, 4.9, se promène dans le parc de Wellston, un œil sur son téléphone. John, 1.0, y attend Seraphina, qui a encore repoussé ou annulé au dernier moment, comme à son habitude. Perdu dans ses pensées, Soren passe à côté de lui sans le voir.
+- **6/12 · Soren et John se recroisent** (Rencontre · Parc de Wellston) : De nouveau au parc de Wellston, Soren passe à côté de John sans vraiment le voir, perdu dans ses pensées. John reconnaît l'uniforme de Wellston, pas le garçon. Soren, lui, a l'impression de l'avoir déjà aperçu : il lève la tête, puis la rebaisse.
 
 ## Partenaires de scène (messages échangés)
 
@@ -40,7 +41,7 @@ Soren n'aime pas les foules mais explore : Wellston, Rowden, Agwin.
 - Silas : 28
 - Laura : 6
 - Keito : 5
-- John : 1
+- John : 3
 
 ## Lieux (messages)
 
@@ -49,4 +50,4 @@ Soren n'aime pas les foules mais explore : Wellston, Rowden, Agwin.
 - entrée-du-lycée : 11
 - hall : 7
 - centre-ville : 7
-- parc : 3
+- parc : 5

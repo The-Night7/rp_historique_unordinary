@@ -666,5 +666,77 @@
     "lieu": "Entrée du lycée de New Bostin",
     "personnages": ["Ruby"],
     "texte": "Ruby, 3.8, franchit l'entrée du lycée de New Bostin du pas tranquille de qui viendrait là tous les jours. En réalité, tout est nouveau : Ruby admire les lieux et se réjouit déjà de rencontrer de nouvelles têtes."
+  },
+  {
+    "date": "2026-12-04",
+    "fin": "2026-12-04",
+    "titre": "Wu Dao, ancien Valet",
+    "type": "lien",
+    "lieu": "Couloir C du lycée de New Bostin",
+    "personnages": ["Wu Dao","Axel"],
+    "texte": "Axel n'a jamais été royal, mais compte bien le devenir avant la fin du lycée. Wu Dao, lui, l'a déjà été, ou presque : Valet au collège, choisi pour sa polyvalence, ses notes et sa façon de se battre. Le souvenir n'a rien de doux. Avec son 2.0, les niveaux moyens refusaient de recevoir des ordres d'un plus faible que soi, et chaque fois, ils allaient trop loin et le forçaient à aller loin aussi. Il ne dit pas tout, mais il précise une chose : niveau 2.0 ou pas, il bat sans peine tout ce qui est sous 3.5, et au-dessus, ce n'est « pas impossible ». Il souhaite à Axel de réussir honnêtement : « si tu arrives à me battre, tu as toutes tes chances »."
+  },
+  {
+    "date": "2026-12-05",
+    "fin": "2026-12-07",
+    "titre": "Ruby rejoint les nouveaux",
+    "type": "rencontre",
+    "lieu": "Couloir C du lycée de New Bostin",
+    "personnages": ["Ruby","Axel","Wu Dao"],
+    "texte": "Ruby mâche, regarde partout sauf devant elle, et percute Axel de plein fouet. Elle s'excuse dix fois, rougit, avoue qu'elle est nouvelle et qu'elle visite au hasard. Les deux garçons l'adoptent sur-le-champ : Ruby Mahoni, 17 ans, en dernière année comme Wu Dao, alors qu'Axel Vaughn, 16 ans, est en deuxième. Un seul de ses yeux est visible, rouge, et elle s'amuse de voir les gens s'interroger : ses mystères, elle les garde. Elle ébouriffe Axel comme un petit frère, Wu Dao le déclare « notre protégé ». Puis Ruby lance une course jusqu'à la salle de maths, le perdant devra un gage. Chacun promet de ne pas utiliser son pouvoir. Wu Dao gagne d'une demi-seconde et la rattrape avant qu'elle ne heurte le mur, et reste là, contre elle, un peu plus longtemps que nécessaire, le cœur qui s'emballe sans qu'il sache pourquoi. Ruby rougit, sourit, et l'entraîne dans la classe."
+  },
+  {
+    "date": "2026-12-05",
+    "fin": "2026-12-06",
+    "titre": "★ Nobody : le roi de Wellston sous la capuche",
+    "type": "vigilante",
+    "lieu": "Lovun",
+    "personnages": ["Blyke","Nobody","Bastien","Odran","Fenn","Cassia"],
+    "texte": "Ce soir, pas de couronne. Capuche rabattue, visage masqué, Blyke descend à Lovun sous un autre nom : Nobody, personne. Dans une ruelle, quatre jeunes se partagent des fioles au liquide trouble, deux cents la dose : Bastien (Surtension, 4.2) vend et bondit à huit mètres, Odran encaisse sans rien sentir et creuse un lampadaire d'un coup de poing, Fenn tient la sortie au bout d'un câble d'aura, et Cassia, d'un sonar, sent quelque chose bouger sur les toits. Repéré, Nobody tire le premier : un rayon fin dans la mallette, deux fioles sur trois éclatent. Il coupe le câble de Fenn en visant son crochet, renvoie Bastien en plein bond d'une salve lourde, et le vendeur s'écrase sur la tôle d'un garage, la tête en sang. Il perce la cuisse d'Odran, esquive la grille qu'il lui lance, et propose un marché : la fiole contre un médecin pour leur ami. Cassia pose la mallette. Odran, lui, se laisse tomber du toit, le poing chargé de tout ce qu'il a encaissé : Nobody saute dans le vide, le balcon s'effondre à sa place, et un dernier rayon traverse la dernière fiole. « T'as cassé quatre cents balles de came et t'as mis mon pote dans le coma. Je vais m'en souvenir, de ta capuche. Et de ta lumière rouge. » Blyke repart sans fierté : si la lumière rouge remonte jusqu'à Wellston, quelqu'un fera le rapprochement."
+  },
+  {
+    "date": "2026-12-06",
+    "fin": "2026-12-06",
+    "titre": "★ Brims : l'homme d'Ember réclame ses fioles",
+    "type": "combat",
+    "lieu": "Lovun (toits)",
+    "personnages": ["Brims","Nobody","Blyke"],
+    "texte": "Trois toits plus au sud, un arc électrique s'abat là où Nobody allait se poser. Combinaison noire, capuche, masque strié d'orange, gants noirs, emblème de flamme sur la veste : Brims, 6.0, un « + » à côté de chaque chiffre. Ces fioles, dit-il, c'est eux qui les avaient confiées au vendeur, et il veut un nom et une école. Ses mains crachent de l'électricité, puis s'allongent en griffes de feu. Deux capacités, pense Blyke, c'est quoi ce délire. Les griffes roussissent sa manche ; une salve rouge lui déchire le flanc, et la peau se referme sous ses yeux. « De l'énergie pure, qui frappe au lieu de brûler. T'as pas un pouvoir de gamin de quartier. » Plus rapide, plus solide, et il guérit : Nobody comprend qu'il ne fait pas le poids. Les griffes lui lacèrent le mollet ; il se sert d'une explosion à bout portant pour basculer dans la rue plutôt que vers le ciel, et s'enfuit en boitant. Brims ne le suit pas. Il glisse dans sa poche un lambeau de sweat gris roussi, taché de sang. « Cours, petit. Soigne ta jambe. On se reverra, et ce jour-là, tu me rembourseras les trois fioles. » Au loin, une sirène commence enfin à monter."
+  },
+  {
+    "date": "2026-12-05",
+    "fin": "2026-12-08",
+    "titre": "Blyke, le cahier des défaites",
+    "type": "ecole",
+    "lieu": "Chambre d'Isen et Blyke, internat de Wellston",
+    "personnages": ["Blyke"],
+    "texte": "Avant Lovun, Blyke s'entraînait déjà au contrôle dans sa chambre, en prenant soin de ne pas toucher au côté d'Isen : huit lueurs au bout des doigts, tenues sans grossir, parce qu'« un roi qui sait seulement frapper fort, Wellston en a déjà eu un ». Après Brims, le mollet brûlé, il ressort un vieux cahier et y écrit ce que l'autre a lu en lui : j'ouvre toujours à distance, j'esquive toujours du même côté, je m'énerve, vite. Il souligne la dernière ligne au lieu de la rayer, et range le cahier sous le sweat roussi. Les soirs suivants, il travaille ses défauts un par un : esquiver du mauvais côté avec des boulettes de papier, avancer au lieu de tirer face à un oreiller. Une boulette de trop le fait exploser contre l'armoire ; il ajoute une quatrième ligne, « respirer avant de tirer », et cache l'éraflure sous une affiche. La colère, il le sait, ne se travaillera pas seul dans une chambre : « il faudra un vrai adversaire pour ça »."
+  },
+  {
+    "date": "2026-12-06",
+    "fin": "2026-12-06",
+    "titre": "Soren et John se recroisent",
+    "type": "rencontre",
+    "lieu": "Parc de Wellston",
+    "personnages": ["Soren","John"],
+    "texte": "De nouveau au parc de Wellston, Soren passe à côté de John sans vraiment le voir, perdu dans ses pensées. John reconnaît l'uniforme de Wellston, pas le garçon. Soren, lui, a l'impression de l'avoir déjà aperçu : il lève la tête, puis la rebaisse."
+  },
+  {
+    "date": "2026-12-07",
+    "fin": "2026-12-07",
+    "titre": "Recharge de Lucina, Kael et Rein",
+    "type": "plot",
+    "lieu": "Base Spectre de Wellston",
+    "personnages": ["Orrin","Lucina","Kael","Rein","Telemachus","John"],
+    "texte": "Telemachus rappelle les autres dans la salle de recharge. Lucina s'installe après lui, Kael attend son tour, et Rein, absente de la scène, passe aussi. Chacun leur tour, Orrin les branche ; une demi-heure plus tard, ils reprennent conscience, la capacité revenue à la moitié : Rein 4.9 ramenée à 2.5, Lucina 5.4 à 2.7, Kael 5.3 à 2.7. « Bien. Maintenant que ça c'est fait, je compte sur vous pour me ramener d'autres hauts niveaux. » Kael ne fait pas de vague, « oui m'sieur », et repart la tête dans les nuages. Lucina va vers Telemachus : « Ça va, Machus ? » Il lui sourit. Tout va bien, dit-il, et il acquiesce à Orrin."
+  },
+  {
+    "date": "2026-12-08",
+    "fin": "2026-12-08",
+    "titre": "Des lettres devant la porte d'Hizo",
+    "type": "plot",
+    "lieu": "Appartement d'Hizo",
+    "personnages": ["Hizo Vertini"],
+    "texte": "Hizo n'a pas donné signe de vie dans son appartement depuis si longtemps que plusieurs lettres se sont entassées devant la porte."
   }
 ]
