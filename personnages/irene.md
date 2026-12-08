@@ -45,7 +45,7 @@ Reine d'Agwin, niveau divin 7.4, Irene domine physiquement et diplomatiquement. 
 - Hizo Vertini : 18
 - Ice : 16
 - Marie : 14
-- Rein : 9
+- Morgane : 11
 
 ## Lieux (messages)
 

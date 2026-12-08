@@ -201,8 +201,7 @@
       {"de": "arlequinI", "vers": "branish", "texte": "dettes · « elle »"},
       {"de": "volcan", "vers": "lowtier", "texte": "exécute"},
       {"de": "vitalis", "vers": "lowtier", "texte": "4 boostés"},
-      {"de": "arlequin", "vers": "lowtier", "texte": "« il » (2 nov.)"},
-      {"de": "arlequinI", "vers": "lowtier", "texte": "« elle » (3 nov.)"},
+      {"de": "arlequinI", "vers": "lowtier", "texte": "« elle »"},
       {"de": "lighter", "vers": "volcan", "texte": "« une drogue ? »"},
       {"de": "vitalis", "vers": "attaque", "texte": "soupçon", "hypothese": true},
       {"de": "ember", "vers": "attaque", "texte": "?", "hypothese": true}
@@ -616,7 +615,7 @@
         "date": "1–3 nov.",
         "x": 93,
         "y": 27,
-        "detail": "Se glisse derrière Marek, Odile, Sibyl et Tiago pendant que Vitalis les affronte, puis face à Volcan : le 2 novembre c'est un « il » (Telemachus), le 3 novembre une « elle » (Isaure)."
+        "detail": "Se glisse derrière Marek, Odile, Sibyl et Tiago pendant que Vitalis les affronte, puis face à Volcan : c'est Isaure sous le masque, Vitalis n'a jamais croisé l'Arlequin garçon."
       }
     ],
     "fils": [
@@ -637,8 +636,7 @@
       {"de": "gang", "vers": "bleu", "texte": "Vesna le décrit"},
       {"de": "arlT", "vers": "bleu", "texte": "« qui est-ce ? »"},
       {"de": "arlI", "vers": "branish", "texte": "dettes · « elle »"},
-      {"de": "arlT", "vers": "lowtier", "texte": "« il » (2 nov.)"},
-      {"de": "arlI", "vers": "lowtier", "texte": "« elle » (3 nov.)"}
+      {"de": "arlI", "vers": "lowtier", "texte": "« elle »"}
     ]
   }
 ]

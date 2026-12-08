@@ -11,14 +11,14 @@ const STATN=['Power','Defense','Recovery','Trick','Speed'];
 const files=[];
 const arlequin=(only)=>{
   const c=S.chars['Arlequin'],f=C.FICHES['Arlequin'],a=C.ARCS['Arlequin'];
-  const ATT='2026-10-20',JOIN='2026-10-24',LT='2026-10-31';
+  const ATT='2026-10-20',JOIN='2026-10-24';
   const isJoin=e=>e.d===JOIN&&/Isaure/.test(e.t);
   const evsAll=C.EVENTS.filter(e=>(e.c||[]).includes('Arlequin')).sort((x,y)=>x.d<y.d?-1:1);
-  const T={ev:evsAll.filter(e=>e.d<ATT||e.d>=LT),sc:c.scenes.filter(x=>x[0]<ATT||x[0]>=LT),bt:a.beats.filter(b=>b[0]<ATT||b[0]>=LT),rows:f.rows.filter(r=>r[0]<6.5)};
-  const I={ev:evsAll.filter(e=>isJoin(e)||e.d>=ATT&&e.d!==JOIN||e.d===JOIN&&!isJoin(e)&&false),sc:c.scenes.filter(x=>x[0]>=ATT),bt:a.beats.filter(b=>b[0]>=JOIN||(b[0]>=ATT&&b[0]<LT)),rows:f.rows.filter(r=>r[0]>=6.5)};
+  const T={ev:evsAll.filter(e=>e.d<ATT),sc:c.scenes.filter(x=>x[0]<ATT),bt:a.beats.filter(b=>b[0]<ATT),rows:f.rows.filter(r=>r[0]<6.5)};
+  const I={ev:evsAll.filter(e=>isJoin(e)||e.d>=ATT&&e.d!==JOIN||e.d===JOIN&&!isJoin(e)&&false),sc:c.scenes.filter(x=>x[0]>=ATT),bt:a.beats.filter(b=>b[0]>=ATT),rows:f.rows.filter(r=>r[0]>=6.5)};
   I.ev=evsAll.filter(e=>isJoin(e)||e.d>=ATT);
   const L=['# Arlequin','',`${c.msgs} messages · du ${fd(c.first)} au ${fd(c.last)} · ${c.scenes.length} scènes (pseudo unique dans les logs)`,'',`**${a.title}** — ${a.tag}`,'',a.summary,'',
-   '> Arlequin est un masque partagé. Les logs gardent le pseudo « Arlequin » ; le récit (pronoms « il » / « elle ») et la capacité utilisée (copies pour Telemachus, dettes pour Isaure) permettent de les distinguer. Les scènes du 31 octobre au 3 novembre (quartier low-tier) comptent pour les deux : « il » le 2 novembre, « elle » le 3.',''];
+   '> Arlequin est un masque partagé. Les logs gardent le pseudo « Arlequin » ; le récit (pronoms « il » / « elle ») et la capacité utilisée (copies pour Telemachus, dettes pour Isaure) permettent de les distinguer. Avant l\'attaque du 20 octobre, c\'est Telemachus ; ensuite, à Branish comme au quartier low-tier, c\'est Isaure (Vitalis n\'a jamais croisé l\'Arlequin garçon).',''];
   const part=(title,img,who,sec,extra)=>{
     L.push(`# ${title}`,'');
     L.push(`- Image : ${img}`,`- ${extra}`,`- ${sec.sc.length} scènes, ${sec.sc.reduce((t,x)=>t+x[3],0)} messages`,'');

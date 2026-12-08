@@ -81,9 +81,9 @@ Source : https://isaure-lazare.vercel.app/
 - Lucina : 24
 - Louis : 20
 - Keito : 19
+- Morgane : 12
 - Remi : 7
 - Rein : 6
-- Blyke : 2
 
 ## Lieux (messages)
 

@@ -50,7 +50,7 @@ Faible mais lucide, Louis note tout dans son calepin, craint le « bureau » et 
 - Mitsu : 28
 - Keito : 26
 - Isaure : 20
-- Telemachus : 19
+- Morgane : 20
 
 ## Lieux (messages)
 

@@ -26,9 +26,9 @@
 - Isaure : 7
 - Keito : 7
 - Rein : 5
+- Morgane : 5
 - Kaïra : 2
 - Blyke : 2
-- Laura : 2
 
 ## Lieux (messages)
 

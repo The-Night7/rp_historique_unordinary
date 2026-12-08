@@ -50,9 +50,9 @@ Source : https://docs.google.com/document/d/1S2Dol6hi5fX252Oklghjm67KPcBjUeIkaDP
 - Mitsu : 10
 - Kaïra : 8
 - Irene : 3
+- Morgane : 3
 - Lucian Hale : 1
 - Ramlethal Valentine : 1
-- Ice : 1
 
 ## Lieux (messages)
 

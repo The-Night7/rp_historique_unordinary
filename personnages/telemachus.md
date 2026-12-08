@@ -60,7 +60,7 @@ Aura Deity (aura jaune). Niveau actuel 6.3 = (potentiel 9.5 × maîtrise 6.6) / 
 - **XII. Un quart** (22–25 oct.) : Orrin, 25 % de capacité, Isaure clone son téléphone, premières pulsations.
 - **XIII. Des grosses flèches** (25–28 oct.) : Keito au parc ; la fissure s'élargit, 10 à 20 % forcés.
 - **XIV. Ce qui se mesure** (29–31 oct.) : Bureau de Wellston, Byron, examen de la nuque.
-- **XV. À l'autre bout de la ruelle** (31 oct. – 1er nov.) : Quartier low-tier : Vitalis contre quatre amplifiés, Arlequin derrière eux.
+- **XV. À l'autre bout de la ruelle** (31 oct. – 1er nov.) : Quartier low-tier : Vitalis contre quatre amplifiés, à l’autre bout de la ruelle.
 
 ## Repères de parcours
 

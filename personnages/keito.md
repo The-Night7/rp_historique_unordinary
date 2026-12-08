@@ -66,9 +66,9 @@ Statuts : terrorisme, association avec Spectre.
 - Isaure : 19
 - Rein : 15
 - Orrin : 11
+- Morgane : 10
 - Lucina : 9
 - Kael : 9
-- Remi : 7
 
 ## Lieux (messages)
 

@@ -322,13 +322,13 @@ function viewPerso(name) {
 }
 // Arlequin est une identité partagée : la page sépare ce qui revient à Telemachus, à Isaure et ce que les logs ne tranchent pas.
 function arlequinPage({ c, a, f, journey, sc, full, markers }) {
-  const CUT = "2026-10-24", ATT = "2026-10-20", LT = "2026-10-31"; // LT : quartier low-tier (Telemachus « il » et Isaure « elle » y sont ensemble) ; Isaure rejoint le 24 octobre ; l'attaque de Spectre commence le 20 (Telemachus est enlevé le 21)
+  const CUT = "2026-10-24", ATT = "2026-10-20"; // Telemachus porte le masque avant l'attaque ; Isaure le reprend le 24 octobre (Branish, puis le quartier low-tier, où Vitalis la croise : Vitalis n'a jamais rencontré l'Arlequin garçon)
   const imgs = imgsOf("Arlequin");
   const photo = (u, who) => u ? `<img class="arl-img" src="${esc(u)}" alt="Arlequin porté par ${esc(who)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : "";
   const rowsT = f.rows.filter(r => r[0] < 6.5), rowsI = f.rows.filter(r => r[0] >= 6.5);
   const isJoin = j => j.d === CUT && /Isaure/.test(j.t);
-  const jT = journey.filter(j => j.d < ATT || j.d >= LT), jI = journey.filter(j => j.d >= CUT - 0 && true ? (isJoin(j) || (j.d >= ATT && j.d < LT) || j.d >= LT) : false);
-  const scT = sc.filter(x => x[0] < ATT || x[0] >= LT), scI = sc.filter(x => x[0] >= ATT);
+  const jT = journey.filter(j => j.d < ATT), jI = journey.filter(j => isJoin(j) || j.d >= ATT);
+  const scT = sc.filter(x => x[0] < ATT), scI = sc.filter(x => x[0] >= ATT);
   const msgs = (list) => list.reduce((t, x) => t + x[3], 0);
   const topOf = (list, f2) => { const m = {}; list.forEach(x => f2(x).forEach(k => m[k] = (m[k] || 0) + 1)); return Object.entries(m).sort((p, q) => q[1] - p[1]).slice(0, 6); };
   const jhtml = l => l.length ? l.map(j => `<div class="beat"><time>${fdr(j.d, j.e)}</time><div><span class="tag k-${j.k}">${j.src === "ev" ? "Événement · " : ""}${klab(j.k)}</span><br>${j.src === "ev" ? `<b>${esc(j.t)}</b> — ${esc(j.s)}` : esc(j.t)}</div></div>`).join("") : "<p class='sub'>Rien de documenté.</p>";
@@ -345,7 +345,7 @@ function arlequinPage({ c, a, f, journey, sc, full, markers }) {
   <h2>Activité & moments clés</h2>
   <div class="card">${activityChart({ series: full, markers, acts: true, h: 230, color: ccol("Arlequin") })}</div>
 
-  <h2>Le tableau d'enquête d'Arlequin</h2><p class="sub" style="margin:0 0 10px">Un seul tableau, deux Arlequin : Telemachus (« il », Aura Deity) et Isaure (« elle », Debt), chacun avec ses événements, ses partenaires et ses pistes. Le quartier low-tier les réunit.</p>${bdHTML("bd-pe", boardForArlequin())}
+  <h2>Le tableau d'enquête d'Arlequin</h2><p class="sub" style="margin:0 0 10px">Un seul tableau, deux Arlequin : Telemachus (« il », Aura Deity) et Isaure (« elle », Debt), chacun avec ses événements, ses partenaires et ses pistes. Après l'attaque, à Branish comme au quartier low-tier, c'est Isaure.</p>${bdHTML("bd-pe", boardForArlequin())}
 
   <h2>Sous le masque : Telemachus <span class="sub">· 27 août → 7 octobre, puis le 2 novembre</span></h2>
   <div class="card"><div class="arl-head">${photo(imgs[0], "Telemachus")}<div><h3 style="margin:0">Arlequin garçon</h3><p class="sub" style="margin:2px 0 0">${scT.length} scènes, ${msgs(scT)} messages · capacité <b>Aura Deity</b> (copie)</p></div></div>
@@ -514,8 +514,8 @@ function ccolK(k) { return ({ combat: "#d6453d", rencontre: "#3a74d8", plot: "#8
 const mystNode = (m, extra = {}) => ({ id: "m:" + m.id, k: "inconnu", n: m.short || m.t, s: "", st: m.st, d: m.sum, href: "#/mystere/" + m.id, ...extra });
 
 // Arlequin est un masque partagé : sur tout tableau, il devient « Arlequin (Telemachus) » et/ou « Arlequin (Isaure) » selon la date.
-// Telemachus avant l'attaque (20 oct.), Isaure du 24 oct. (Branish, « elle », Debt), les deux au quartier low-tier (31 oct. →).
-const arlWho = e => e.d < "2026-10-20" ? ["T"] : e.d < "2026-10-31" ? ["I"] : ["T", "I"];
+// Telemachus avant l'attaque (20 oct.), Isaure ensuite (Branish, quartier low-tier : « elle », Debt).
+const arlWho = e => e.d < "2026-10-20" ? ["T"] : ["I"];
 const arlNodes = (who, extra = {}) => who.map(w => ({ id: "p:Arlequin:" + w, base: "Arlequin", who: w, k: "perso", p: "Arlequin", ik: w === "T" ? "Arlequin (garçon)" : "Arlequin (fille)", n: w === "T" ? "Arlequin (Telemachus)" : "Arlequin (Isaure)", s: w === "T" ? "Aura Deity · « il »" : "Debt · « elle »", d: ARCS["Arlequin"].summary, ...extra }));
 const peopleFor = (chars, e) => chars.flatMap(c => c === "Arlequin" ? arlNodes(arlWho(e)) : [personNode(c)]);
 const idsOf = (list, c) => list.filter(p => (p.base || p.n) === c).map(p => p.id);
@@ -629,10 +629,10 @@ function boardForArlequin() {
     if (!sh.length) edges.push([arl, nd.id, "présent"]); sh.forEach(e => edges.push([nd.id, "e" + evId(e), "présent"]));
   });
   partners("aT", partnersOf(d => d < ARL_ATT, 3), eT, 40, 26, 16);
-  // Isaure : l'événement de son arrivée, Branish (dettes, « elle »), puis le quartier low-tier (partagé avec Telemachus)
+  // Isaure : l'événement de son arrivée, Branish (dettes, « elle »), puis le quartier low-tier
   const iEvs = [...eJ, ...eB];
   chain(iEvs, "aI", 62, 62, 26, 26 + 18 * Math.max(0, iEvs.length - 1));
-  eL.forEach((e, i) => { const nd = eventNode(e, { x: 64 + i * 16, y: 62 }); nodes.push(nd); edges.push([iEvs.length ? "e" + evId(iEvs[iEvs.length - 1]) : "aI", nd.id, "puis"], ["aI", nd.id, "« elle » (3 nov.)"], ["aT", nd.id, "« il » (2 nov.)"]); });
+  eL.forEach((e, i) => { const nd = eventNode(e, { x: 64 + i * 16, y: 62 }); nodes.push(nd); edges.push([iEvs.length ? "e" + evId(iEvs[iEvs.length - 1]) : "aI", nd.id, "puis"], ["aI", nd.id, "« elle »"]); });
   partners("aI", ["Telemachus", "Beta"].map(n => [n, 0]), eJ, 84, 26, 16);
   partners("aI", partnersOf(d => d >= ARL_ATT, 4), [...eB, ...eL], 84, 60, 12);
   const mc = MYST.find(m => m.id === "casque"), mb = MYST.find(m => m.id === "bleu");

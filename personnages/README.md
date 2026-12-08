@@ -31,6 +31,7 @@ Un fichier lisible par personnage, généré à partir des données du site (`si
 | [Marou](marou.md) | 47 |
 | [Kaito Vance](kaito-vance.md) | 41 |
 | [Marc](marc.md) | 39 |
+| [Morgane](morgane.md) | 38 |
 | [Void](void.md) | 37 |
 | [Silvio](silvio.md) | 37 |
 | [Silas](silas.md) | 36 |

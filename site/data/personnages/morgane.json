@@ -1,1 +1,48 @@
-{"nom": "Morgane", "image": "https://lh3.googleusercontent.com/d/12nJHG9SvL6l4Cl7qpN9LSbuDmJiDRo0J=w400-h400-p"}
+{
+  "nom": "Morgane",
+  "image": "https://cdn.tupperbox.app/pfp/558346805339750400/MTR5_tiEEGDf8uGO.webp",
+  "fiche_unodex": {
+    "ecole": "Vigilante",
+    "taille": "—",
+    "type": "Cure",
+    "capacite": "Life Steal",
+    "nature": "—",
+    "stats_par_niveau": [
+      {
+        "niveau": 6.3,
+        "Power": 6,
+        "Defense": 4,
+        "Recovery": 11,
+        "Trick": 5,
+        "Speed": 2
+      }
+    ]
+  },
+  "parcours": {
+    "titre": "Le visage sans masque de Vitalis",
+    "tag": "Westview · 2 m",
+    "resume": "Morgane est la jeune femme de 2 m derrière Vitalis : même fiche (Life Steal), même façon de récupérer en frappant. À la plage du 20 octobre, divisée par deux par l'atténuateur, elle encaisse face à Keito ; elle se soigne ensuite seule dans sa chambre de l'internat de Wellston, entre deux patrouilles, et apparaît le 3 novembre au quartier low-tier, niveau 6.4 dans son pseudo.",
+    "reperes": [
+      {
+        "date": "2026-10-20",
+        "type": "fight",
+        "texte": "Plage : encaisse et riposte face à Keito, sa guérison divisée par l'atténuateur."
+      },
+      {
+        "date": "2026-10-25",
+        "type": "evo",
+        "texte": "Chambre de Morgane : soigne seule les cicatrices de ses patrouilles et s'entraîne."
+      },
+      {
+        "date": "2026-11-03",
+        "type": "plot",
+        "texte": "Quartier low-tier, pseudo 6.4."
+      }
+    ]
+  },
+  "apres_attaque": {
+    "effet": "Niveau divisé, guérison ralentie",
+    "statut": "complète",
+    "recuperation": "Se soigne totalement le 25 oct. (onde curative) ; plus d'atténuateur le 23"
+  }
+}

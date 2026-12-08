@@ -10,6 +10,7 @@
 ## Partenaires de scène (messages échangés)
 
 - Irene : 22
+- Morgane : 14
 - John : 1
 
 ## Lieux (messages)
