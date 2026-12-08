@@ -277,6 +277,8 @@ function viewPerso(name) {
   const pe = c.pe || {}, peTot = pe.total || 0;
   const peParts = [["training", "Entraînement"], ["fight", "Combat"]].filter(([k]) => pe[k]);
   const sc = [...c.scenes].sort((x, y) => x[0] < y[0] ? 1 : -1);
+  const pm = {}; sc.forEach(([d, , , m, w]) => w.forEach(n => { if (n === name) return; const p = pm[n] || (pm[n] = [n, 0, 0, d, d]); p[1]++; p[2] += m; if (d < p[3]) p[3] = d; if (d > p[4]) p[4] = d; }));
+  const pa = Object.values(pm).sort((x, y) => y[1] - x[1] || y[2] - x[2] || x[0].localeCompare(y[0]));
   const weeks = {};
   if (name === "Arlequin") return arlequinPage({ c, a, f, journey, sc, full, markers });
   return `<p><a href="#/personnages">← Tous les personnages</a></p>
@@ -301,7 +303,9 @@ function viewPerso(name) {
    <div class="card"><h3>Lieux les plus fréquentés <span class="sub">(messages)</span></h3>${bars(c.places.slice(0, 8))}</div>
    <div class="card"><h3>Partenaires de scène</h3>${bars(c.partners.slice(0, 8), { href: n => CH[n] ? "#/perso/" + slug(n) : "", color: "var(--lien)" })}</div></div>
   <h2>Toutes les scènes (${sc.length})</h2>
-  <div class="card scroll"><details><summary>Afficher la liste complète</summary><table><thead><tr><th>Date</th><th>Lieu</th><th>Ville</th><th>Msgs</th><th>Avec</th></tr></thead><tbody>${sc.map(s => `<tr><td>${fd(s[0])}</td><td>${esc(s[1])}</td><td>${esc(s[2])}</td><td>${s[3]}</td><td>${s[4].map(n => esc(n)).join(", ")}</td></tr>`).join("")}</tbody></table></details></div>`;
+  <div class="card scroll"><details><summary>Afficher la liste complète</summary><table><thead><tr><th>Date</th><th>Lieu</th><th>Ville</th><th>Msgs</th><th>Avec</th></tr></thead><tbody>${sc.map(s => `<tr><td>${fd(s[0])}</td><td>${esc(s[1])}</td><td>${esc(s[2])}</td><td>${s[3]}</td><td>${s[4].map(n => esc(n)).join(", ")}</td></tr>`).join("")}</tbody></table></details></div>
+  <h2>Tous ses partenaires (${pa.length})</h2>
+  <div class="card scroll">${pa.length ? `<table><thead><tr><th>Personnage</th><th>Scènes ensemble</th><th>Msgs de ${esc(name)}</th><th>Première</th><th>Dernière</th></tr></thead><tbody>${pa.map(([n, k, m, d0, d1]) => `<tr><td>${CH[n] ? `<a href="#/perso/${slug(n)}">${esc(n)}</a>` : esc(n)}</td><td>${k}</td><td>${m}</td><td>${fd(d0)}</td><td>${fd(d1)}</td></tr>`).join("")}</tbody></table><p class="sub" style="margin:10px 0 0">Tous les personnages présents dans au moins une scène avec ${esc(name)}, tirés des logs Discord.</p>` : "<p class='sub'>Aucun partenaire de scène dans les logs.</p>"}</div>`;
 }
 // Arlequin est une identité partagée : la page sépare ce qui revient à Telemachus, à Isaure et ce que les logs ne tranchent pas.
 function arlequinPage({ c, a, f, journey, sc, full, markers }) {
