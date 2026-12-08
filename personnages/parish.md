@@ -14,6 +14,7 @@
 - Kuyo : 6
 - Cynthia : 4
 - Thomas : 3
+- Emric : 3
 - Silas : 2
 
 ## Lieux (messages)

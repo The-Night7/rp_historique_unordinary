@@ -39,6 +39,7 @@ Soren n'aime pas les foules mais explore : Wellston, Rowden, Agwin.
 - Julia : 32
 - Louis : 30
 - Silas : 28
+- Evi Masewood : 7
 - Laura : 6
 - Keito : 5
 - John : 3

@@ -40,11 +40,11 @@ Arlequin n'est pas un seul personnage : c'est un masque que Telemachus a voulu m
 ## Partenaires de scène (scènes en commun)
 
 - Raddix : 3
+- Mei : 2
 - Lennon : 2
 - Magalie : 2
 - Virginia : 2
 - Fice : 1
-- Rex : 1
 
 ## Lieux (scènes)
 

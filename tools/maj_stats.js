@@ -18,7 +18,7 @@ const NOT_CHAR = new Set(["Narrateur", "Informations", "Messagerie"]);
 // catégorie Discord → ville (comparaison sans tenir compte des majuscules)
 const TOWN = [["NEW BOSTIN", "New Bostin"], ["WELLSTON", "Wellston"], ["ROWDEN", "Rowden"], ["WESTVIEW", "Westview"], ["AGWIN", "Agwin"], ["AUTRES LIEUX", "Quartiers & zones"], ["Habitations", "Autres"]];
 // pseudos Discord → nom du personnage dans les stats
-const ALIAS = { "Wu Dao Sung": "Wu Dao", "Isaure Lazare": "Isaure", "Power Chisio": "Power", "Marc Marquez": "Marc", "Hizo": "Hizo Vertini", "Marie 1.0": "Marie" };
+const ALIAS = { "゙🌑 〢 Evi Masewood": "Evi Masewood", "Hécate Häyhä": "Hécate", "Wu Dao Sung": "Wu Dao", "Isaure Lazare": "Isaure", "Power Chisio": "Power", "Marc Marquez": "Marc", "Hizo": "Hizo Vertini", "Marie 1.0": "Marie" };
 
 const HEAD = /^\[(\d\d)\/(\d\d)\/(\d{4}) (\d\d:\d\d:\d\d)\] (.+?) : ?(.*)$/;
 const INVIS = /[\u115f\u1160\u17b4\u17b5\u180e\u200b-\u200f\u2060\ufeff]/g;

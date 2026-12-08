@@ -16,6 +16,7 @@
 - Axel : 33
 - Elina : 26
 - Ruby : 18
+- Yugo Kurosagi : 2
 
 ## Lieux (messages)
 

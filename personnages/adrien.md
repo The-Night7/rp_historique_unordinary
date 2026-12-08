@@ -29,6 +29,7 @@ Source : https://docs.google.com/document/d/1gPF-rW8nZ39wzODpDmCRE6eDqNFh3N8rtQq
 ## Partenaires de scène (messages échangés)
 
 - Valerie : 9
+- Kassandra : 2
 - Byron : 1
 - Arlo : 1
 

@@ -46,11 +46,11 @@ Leonie ne peut posséder que plus faible qu'elle. Elle rêve de progresser mais 
 - Julia : 37
 - Mitsu : 32
 - Kaïra : 22
+- Terrence : 8
 - Kael : 7
 - Hizo Vertini : 6
 - John : 6
 - Telemachus : 5
-- Terrence : 5
 
 ## Lieux (messages)
 

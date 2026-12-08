@@ -12,6 +12,7 @@
 - Wu Dao : 36
 - Orion : 18
 - Axel : 11
+- Yugo Kurosagi : 3
 
 ## Lieux (messages)
 

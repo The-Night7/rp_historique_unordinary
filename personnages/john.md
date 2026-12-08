@@ -56,11 +56,11 @@ John connaissait les masqués (ils avaient déjà tenté d'enlever Sera) et sait
 
 ## Partenaires de scène (messages échangés)
 
+- Terrence : 16
 - Mitsu : 13
 - Kaïra : 13
 - Kael : 10
 - Laura : 8
-- Terrence : 6
 - Leonie : 6
 - Soren : 4
 - Louis : 3

@@ -5,6 +5,8 @@
 ## Partenaires de scène (messages échangés)
 
 - Arlequin : 10
+- Casino : 7
+- Coca : 3
 
 ## Lieux (messages)
 

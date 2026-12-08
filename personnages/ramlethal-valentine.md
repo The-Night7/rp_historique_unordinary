@@ -34,10 +34,10 @@ Source : https://docs.google.com/document/d/1QV4m1LeM2aSghTOULf_ZJdHnEI-w07SO80T
 - Irene : 3
 - Telemachus : 3
 - Mitsu : 3
+- Joahness : 3
 - Lucian Hale : 2
 - Power : 1
 - Beta : 1
-- Kael : 1
 
 ## Lieux (messages)
 

@@ -32,8 +32,8 @@ Volcan vend les fioles, teste leurs effets sur les clients, puis les exécute po
 - Tobias : 15
 - Sibyl : 8
 - Arlequin : 8
+- Lighter : 5
 - Telemachus : 4
-- Tiago : 4
 
 ## Lieux (messages)
 

@@ -13,6 +13,7 @@
 - Adrien : 1
 - Valerie : 1
 - Arlo : 1
+- Kassandra : 1
 
 ## Lieux (messages)
 

@@ -14,6 +14,7 @@
 - Parish : 8
 - Arin : 6
 - Cynthia : 4
+- Ablaze : 4
 - Thomas : 3
 - Silas : 2
 

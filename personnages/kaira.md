@@ -53,8 +53,8 @@ Frappée, possédée, puis blessée au flanc dans l'attaque : Kaïra passe de 1.
 - Leonie : 22
 - Kael : 14
 - John : 13
+- Terrence : 12
 - Laura : 9
-- Power : 8
 
 ## Lieux (messages)
 

@@ -9,7 +9,11 @@
 ## Partenaires de scène (messages échangés)
 
 - Arlequin : 9
+- Raddix : 7
 - Magalie : 5
+- Hugo : 4
+- Lennon : 4
+- Mei : 2
 
 ## Lieux (messages)
 

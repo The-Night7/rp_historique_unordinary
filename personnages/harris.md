@@ -9,6 +9,7 @@
 ## Partenaires de scène (messages échangés)
 
 - Arlequin : 6
+- Rex : 5
 - Vitalis : 3
 - Cynthia : 3
 - Thomas : 3

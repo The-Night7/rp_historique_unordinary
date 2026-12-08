@@ -11,6 +11,7 @@
 - Adrien : 9
 - Byron : 1
 - Arlo : 1
+- Kassandra : 1
 
 ## Lieux (messages)
 

@@ -77,6 +77,29 @@ Un fichier lisible par personnage, généré à partir des données du site (`si
 | [Odran](odran.md) | 7 |
 | [Fenn](fenn.md) | 7 |
 | [Cassia](cassia.md) | 7 |
+| [Lighter](lighter.md) | 7 |
+| [Rex](rex.md) | 7 |
+| [Raddix](raddix.md) | 7 |
 | [Bastien](bastien.md) | 6 |
+| [Casino](casino.md) | 6 |
+| [Terrence](terrence.md) | 6 |
+| [Evi Masewood](evi-masewood.md) | 5 |
+| [Fice](fice.md) | 5 |
+| [Lance](lance.md) | 5 |
+| [Lennon](lennon.md) | 5 |
 | [Skaði](ska-i.md) | 4 |
+| [Keesh](keesh.md) | 4 |
+| [Coca](coca.md) | 4 |
+| [Ablaze](ablaze.md) | 4 |
+| [Hugo](hugo.md) | 4 |
 | [Brims](brims.md) | 3 |
+| [Emric](emric.md) | 3 |
+| [Mei](mei.md) | 3 |
+| [Glacia](glacia.md) | 3 |
+| [Bryce](bryce.md) | 2 |
+| [Joahness](joahness.md) | 2 |
+| [Yugo Kurosagi](yugo-kurosagi.md) | 2 |
+| [Hécate](hecate.md) | 2 |
+| [Kassandra](kassandra.md) | 1 |
+| [Koya](koya.md) | 1 |
+| [Solar](solar.md) | 1 |

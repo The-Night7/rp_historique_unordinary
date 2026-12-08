@@ -14,6 +14,7 @@
 - Wu Dao : 32
 - Ruby : 12
 - Elina : 8
+- Yugo Kurosagi : 5
 
 ## Lieux (messages)
 

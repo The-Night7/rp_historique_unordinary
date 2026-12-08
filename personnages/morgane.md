@@ -39,8 +39,8 @@ Morgane est la jeune femme de 2 m derrière Vitalis : même fiche (Life Steal), 
 - Telemachus : 16
 - Hizo Vertini : 6
 - Irene : 6
+- Lighter : 4
 - Lucina : 3
-- Lighter : 2
 - Issei : 2
 - Power : 2
 - Mitsu : 2

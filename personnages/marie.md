@@ -28,6 +28,7 @@ Source : https://marie-une.vercel.app/
 - Issei : 5
 - Mitsu : 5
 - Elias : 4
+- Hécate : 4
 - Telemachus : 1
 
 ## Lieux (messages)

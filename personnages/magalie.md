@@ -16,6 +16,7 @@
 - Cynthia : 5
 - Silas : 5
 - Fury : 5
+- Raddix : 5
 
 ## Lieux (messages)
 
