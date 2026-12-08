@@ -277,7 +277,7 @@ function viewPerso(name) {
   const pe = c.pe || {}, peTot = pe.total || 0;
   const peParts = [["training", "Entraînement"], ["fight", "Combat"]].filter(([k]) => pe[k]);
   const sc = [...c.scenes].sort((x, y) => x[0] < y[0] ? 1 : -1);
-  const pm = {}; sc.forEach(([d, , , m, w]) => w.forEach(n => { if (n === name) return; const p = pm[n] || (pm[n] = [n, 0, 0, d, d]); p[1]++; p[2] += m; if (d < p[3]) p[3] = d; if (d > p[4]) p[4] = d; }));
+  const pm = {}; sc.forEach(([d, , , m, w]) => w.forEach(n => { if (n === name || NOT_PERSO.has(n)) return; const p = pm[n] || (pm[n] = [n, 0, 0, d, d]); p[1]++; p[2] += m; if (d < p[3]) p[3] = d; if (d > p[4]) p[4] = d; }));
   const pa = Object.values(pm).sort((x, y) => y[1] - x[1] || y[2] - x[2] || x[0].localeCompare(y[0]));
   const weeks = {};
   if (name === "Arlequin") return arlequinPage({ c, a, f, journey, sc, full, markers });
@@ -304,8 +304,9 @@ function viewPerso(name) {
    <div class="card"><h3>Partenaires de scène</h3>${bars(c.partners.slice(0, 8), { href: n => CH[n] ? "#/perso/" + slug(n) : "", color: "var(--lien)" })}</div></div>
   <h2>Toutes les scènes (${sc.length})</h2>
   <div class="card scroll"><details><summary>Afficher la liste complète</summary><table><thead><tr><th>Date</th><th>Lieu</th><th>Ville</th><th>Msgs</th><th>Avec</th></tr></thead><tbody>${sc.map(s => `<tr><td>${fd(s[0])}</td><td>${esc(s[1])}</td><td>${esc(s[2])}</td><td>${s[3]}</td><td>${s[4].map(n => esc(n)).join(", ")}</td></tr>`).join("")}</tbody></table></details></div>
-  <h2>Tous ses partenaires (${pa.length})</h2>
-  <div class="card scroll">${pa.length ? `<table><thead><tr><th>Personnage</th><th>Scènes ensemble</th><th>Msgs de ${esc(name)}</th><th>Première</th><th>Dernière</th></tr></thead><tbody>${pa.map(([n, k, m, d0, d1]) => `<tr><td>${CH[n] ? `<a href="#/perso/${slug(n)}">${esc(n)}</a>` : esc(n)}</td><td>${k}</td><td>${m}</td><td>${fd(d0)}</td><td>${fd(d1)}</td></tr>`).join("")}</tbody></table><p class="sub" style="margin:10px 0 0">Tous les personnages présents dans au moins une scène avec ${esc(name)}, tirés des logs Discord.</p>` : "<p class='sub'>Aucun partenaire de scène dans les logs.</p>"}</div>`;
+  <h2>Ses liens (${pa.length})</h2><p class="sub" style="margin:0 0 10px">Tous les personnages présents dans au moins une scène avec ${esc(name)}, tirés des logs Discord. Les plus proches au centre ; cliquez une carte pour voir le détail.</p>
+  ${pa.length ? `<div id="liens">${bdHTML("bd-li", boardLiens(name, pa))}</div>
+  <div class="card scroll" style="margin-top:14px"><details><summary>Afficher le tableau détaillé</summary><table><thead><tr><th>Personnage</th><th>Scènes ensemble</th><th>Msgs de ${esc(name)}</th><th>Première</th><th>Dernière</th></tr></thead><tbody>${pa.map(([n, k, m, d0, d1]) => `<tr><td>${CH[n] ? `<a href="#/perso/${slug(n)}">${esc(n)}</a>` : esc(n)}</td><td>${k}</td><td>${m}</td><td>${fd(d0)}</td><td>${fd(d1)}</td></tr>`).join("")}</tbody></table></details></div>` : "<div class='card'><p class='sub'>Aucun partenaire de scène dans les logs.</p></div>"}`;
 }
 // Arlequin est une identité partagée : la page sépare ce qui revient à Telemachus, à Isaure et ce que les logs ne tranchent pas.
 function arlequinPage({ c, a, f, journey, sc, full, markers }) {
@@ -351,7 +352,7 @@ function arlequinPage({ c, a, f, journey, sc, full, markers }) {
 }
 
 function afterPerso(name) {
-  bdMount("bd-pe");
+  bdMount("bd-pe"); bdMount("bd-li");
   const f = FICHES[name]; if (!f || !f.rows.length) return;
   const sel = $("#rsel"); if (!sel) return;
   sel.querySelectorAll("button").forEach(b => b.onclick = () => {
@@ -574,6 +575,26 @@ function boardForPerso(name) {
     partners: c.partners.filter(x => CH[x[0]] && x[0] !== name).slice(0, 4),
     ms: MYST.filter(m => (m.pp || []).includes(name)).slice(0, 2),
     beats: A ? A.beats.filter(b => b[1] === "evo" || b[1] === "arc").slice(0, 3) : [] });
+}
+const NOT_PERSO = new Set(["Messagerie", "Isen tu dis ?"]); // artefacts des logs, pas des personnages
+// tableau de liège des liens : tous les partenaires de scène, les plus fréquents sur l'anneau intérieur
+function boardLiens(name, pa) {
+  const W = 1100, n = pa.length;
+  // anneaux elliptiques (rayons en px) ; le nombre de cartes par anneau suit son périmètre
+  const R = n <= 8 ? [[300, 270]] : n <= 18 ? [[250, 250], [470, 470]] : [[215, 255], [360, 460], [480, 660]];
+  const H = n <= 8 ? 800 : n <= 18 ? 1180 : 1560;
+  const first = R.length > 1 ? Math.min(n, R.length > 2 ? 7 : 8) : n, rest = n - first, per = R.slice(1).map(([a, b]) => a + b), tot = per.reduce((x, y) => x + y, 0);
+  const cnt = [first, ...per.map((v, i) => i === per.length - 1 ? rest - per.slice(0, -1).reduce((x, y, j) => x + Math.round(rest * per[j] / tot), 0) : Math.round(rest * v / tot))];
+  let o = 0; const rings = R.map(([rx, ry], i) => { const l = pa.slice(o, o + cnt[i]); o += cnt[i]; return [l, rx, ry]; });
+  const nodes = [personNode(name, { x: 50, y: 50, focus: true, s: pa.length + " partenaire" + (pa.length > 1 ? "s" : ""), d: `Les ${pa.length} personnages qui ont partagé au moins une scène avec ${name}.` })], edges = [];
+  rings.forEach(([list, rx, ry], ri) => list.forEach(([pn, k, m, d0, d1], i) => {
+    const ang = -Math.PI / 2 + (ri % 2 ? Math.PI / list.length : 0) + i * 2 * Math.PI / list.length;
+    const sc = k + " scène" + (k > 1 ? "s" : "");
+    nodes.push(personNode(pn, { x: +(50 + rx * Math.cos(ang) / W * 100).toFixed(1), y: +(50 + ry * Math.sin(ang) / H * 100).toFixed(1), s: sc,
+      d: `${sc} ensemble, ${m} message${m > 1 ? "s" : ""} de ${name} dans ces scènes, du ${fdl(d0)} au ${fdl(d1)}.` + (CH[pn] ? "" : " Personnage secondaire, sans page propre.") }));
+    edges.push(["p:" + name, "p:" + pn, sc]);
+  }));
+  return { nodes, edges, w: W, h: H, free: true };
 }
 // Arlequin : un tableau par porteur (Telemachus avant l'attaque, Isaure, porteur non précisé)
 const ARL_ATT = "2026-10-20", ARL_JOIN = "2026-10-24";
