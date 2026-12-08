@@ -33,6 +33,7 @@ Télépathe de haut niveau, Lucina perd presque tout dans l'attaque. Rechargée 
 - 21/10 : 0 % — Piquée par le téléporteur
 - 22/10 : 25 % — Un quart : peut lire les pensées, plus les contrôler
 - 28/10 : 10–25 % — « Affaiblie voire disparue »
+- 24/11 : 0 % — Recharge épuisée au bout d'une semaine
 
 ## Sa fiche RP
 

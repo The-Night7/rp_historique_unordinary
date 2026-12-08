@@ -119,6 +119,17 @@ function radar(v0, color) {
   return s + "</svg>";
 }
 
+// Niveau au fil du temps : pseudos Discord (hors « 1.0 », libellé du compte joueur) jusqu'à l'attaque,
+// puis niveau effectif = niveau de base × part de capacité disponible (recuperation_capacite) : drops et recharges.
+function levelSeries(name) {
+  const c = CH[name], deb = (CU.DEBLOCAGE || {})[name];
+  const ps = (c ? c.levels : []).filter(l => l[1] !== "1.0").map(l => [l[0], +l[1], "Pseudo Discord"]);
+  if (!deb || !deb.length) return ps;
+  const d0 = deb[0][0], before = ps.filter(p => p[0] < d0), f = FICHES[name];
+  const base = before.length ? before[before.length - 1][1] : f && f.rows.length ? Math.max(...f.rows.map(r => r[0])) : 0;
+  if (!base) return ps;
+  return [...before, ...deb.map(([d, mn, mx, t]) => { const pc = (mn + mx) / 2; return [d, Math.round(base * pc) / 100, `Capacité ${mn === mx ? mn : mn + "–" + mx} % de ${base.toFixed(1)} · ${t}`]; })];
+}
 function levelLines(list, h = 380) {
   const W = 1000, padL = 34, padR = 110, padT = 14, padB = 28;
   const t0 = T(START), t1 = T(END);
@@ -129,7 +140,7 @@ function levelLines(list, h = 380) {
   let s = `<svg viewBox="0 0 ${W} ${h}" role="img" aria-label="Évolution des niveaux">`;
   ACTS.forEach(a => s += `<rect x="${X(a.from)}" y="${padT}" width="${X(a.to) - X(a.from)}" height="${h - padB - padT}" fill="${a.color}" opacity=".07"/>`);
   for (let v = Math.ceil(lo); v <= hi; v++) s += `<line x1="${padL}" x2="${W - padR}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)"/><text x="${padL - 6}" y="${Y(v) + 4}" text-anchor="end">${v}</text>`;
-  for (let m = 0; m < 4; m++) { const d = new Date(Date.UTC(2026, 7 + m, 1)).toISOString().slice(0, 10); if (d >= START) s += `<text x="${X(d)}" y="${h - 8}">${MONTHS[(7 + m) % 12]}</text>`; }
+  for (let m = 0; m < 12; m++) { const d = new Date(Date.UTC(2026, 7 + m, 1)).toISOString().slice(0, 10); if (d > END) break; if (d >= START) s += `<text x="${X(d)}" y="${h - 8}">${MONTHS[(7 + m) % 12]}</text>`; }
   // label collision avoidance
   const ends = list.map(c => ({ c, y: Y(c.pts[c.pts.length - 1][1]) })).sort((a, b) => a.y - b.y);
   for (let i = 1; i < ends.length; i++) if (ends[i].y - ends[i - 1].y < 13) ends[i].y = ends[i - 1].y + 13;
@@ -138,7 +149,7 @@ function levelLines(list, h = 380) {
     c.pts.forEach(([d, v]) => { const x = X(d), y = Y(v); if (prev) pts.push([x, prev]); pts.push([x, y]); prev = y; });
     pts.push([X(END), prev]);
     s += `<polyline fill="none" stroke="${col}" stroke-width="2.4" stroke-linejoin="round" points="${pts.map(p => p.join(",")).join(" ")}"/>`;
-    c.pts.forEach(([d, v]) => s += `<circle cx="${X(d)}" cy="${Y(v)}" r="4.5" fill="${col}" stroke="var(--surface)" stroke-width="1.5" data-tip="${tp(c.name + " — " + v.toFixed(1), fd(d), tierOf(v))}"/>`);
+    c.pts.forEach(([d, v, note]) => s += `<circle cx="${X(d)}" cy="${Y(v)}" r="4.5" fill="${col}" stroke="var(--surface)" stroke-width="1.5" data-tip="${tp(c.name + " — " + v.toFixed(1), fd(d), tierOf(v) + (note ? " · " + note : ""))}"/>`);
     const e = ends.find(x => x.c === c);
     s += `<a href="#/perso/${slug(c.name)}"><text x="${W - padR + 8}" y="${e.y + 4}" style="fill:${col};font-weight:700">${esc(c.name)} ${c.pts[c.pts.length - 1][1].toFixed(1)}</text></a>`;
   });
@@ -271,8 +282,8 @@ function viewPerso(name) {
   for (let t = T(START); t <= T(END); t += DAY) { const d = new Date(t).toISOString().slice(0, 10); if (!have.has(d)) full.push([d, 0]); }
   full.sort((x, y) => x[0] < y[0] ? -1 : 1);
   const journey = [...beats.map(b => ({ d: b.d, k: b.kind, t: b.t, src: "arc" })), ...myEv.map(e => ({ d: e.d, e: e.e, k: e.k, t: e.t, s: e.s, p: e.p, src: "ev" }))].sort((x, y) => x.d < y.d ? -1 : 1);
-  const lv = c.levels;
-  const lvChart = lv.length > 1 ? levelLines([{ name, pts: lv.map(l => [l[0], +l[1]]) }], 230) : "";
+  const lv = levelSeries(name);
+  const lvChart = lv.length > 1 ? levelLines([{ name, pts: lv }], 230) : "";
   const rows = f ? f.rows : [];
   const pe = c.pe || {}, peTot = pe.total || 0;
   const peParts = [["training", "Entraînement"], ["fight", "Combat"]].filter(([k]) => pe[k]);
@@ -292,7 +303,7 @@ function viewPerso(name) {
   <h2>Activité & moments clés</h2>
   <div class="card">${activityChart({ series: full, markers, acts: true, h: 230, color: ccol(name) })}
   <div class="legend"><span><i style="background:var(--tournant)"></i>Tournant</span><span><i style="background:var(--fight)"></i>Combat</span><span><i style="background:var(--bond)"></i>Lien / rencontre</span><span><i style="background:var(--plot)"></i>Arc / intrigue</span><span><i style="background:var(--evo)"></i>Évolution</span></div></div>
-  ${lv.length > 1 ? `<h2>Niveau dans le temps</h2><div class="card">${lvChart}<p class="sub">Niveaux relevés dans les pseudos Discord du personnage (les libellés « 1.0 », qui désignent le compte joueur, sont ignorés).</p></div>` : ""}
+  ${lv.length > 1 ? `<h2>Niveau dans le temps</h2><div class="card">${lvChart}<p class="sub">Niveaux relevés dans les pseudos Discord du personnage (les libellés « 1.0 », qui désignent le compte joueur, sont ignorés). Après l\'attaque du 20 octobre, le niveau affiché est le niveau effectif : niveau de base × part de capacité disponible (voir « Récupération de la capacité »).</p></div>` : ""}
   ${CU.DEBLOCAGE && CU.DEBLOCAGE[name] ? `<h2>Récupération de la capacité</h2><div class="card">${debChart(CU.DEBLOCAGE[name])}<p class="sub">Part de capacité disponible après l'attaque du 20 octobre ; estimation tirée des logs et de la fiche du personnage.</p></div>` : ""}
   ${CU.FICHE_RP && CU.FICHE_RP[name] ? `<h2>Sa fiche RP</h2><div class="card">${CU.FICHE_RP[name].blocs.map(b => `<div class="beat"><time>${esc(b[0])}</time><div>${esc(b[1])}</div></div>`).join("")}<p class="sub" style="margin:10px 0 0">Source : <a href="${esc(CU.FICHE_RP[name].src)}" target="_blank" rel="noopener">sa fiche</a> (lien de l'unodex)</p></div>` : ""}
   ${CU.FICHE_CHRONO && CU.FICHE_CHRONO[name] ? `<h2>Chronologie de sa fiche</h2><div class="card">${CU.FICHE_CHRONO[name].map(c => `<div class="beat"><time>${esc(c[1])}</time><div><b>${esc(c[0])}</b><br>${esc(c[2])}</div></div>`).join("")}</div>` : ""}
@@ -362,13 +373,13 @@ function afterPerso(name) {
 }
 
 function viewEvo() {
-  const lines = Object.entries(CH).map(([n, c]) => ({ name: n, pts: c.levels.map(l => [l[0], +l[1]]) })).filter(x => x.pts.length >= 2);
+  const lines = Object.keys(CH).map(n => ({ name: n, pts: levelSeries(n) })).filter(x => x.pts.length >= 2 && new Set(x.pts.map(p => p[1])).size > 1);
   const peList = Object.entries(CH).filter(([, c]) => (c.pe.total || 0) > 0).sort((a, b) => b[1].pe.total - a[1].pe.total).slice(0, 18);
   const maxPE = peList[0][1].pe.total;
   const ladder = Object.entries(FICHES).filter(([n]) => n !== "Arlequin").map(([n, f]) => [n, f.rows.filter(r => r[0] > 1)]).filter(([, r]) => r.length > 1).map(([n, r]) => [n, r[0][0], r[r.length - 1][0]]).filter(r => r[2] > r[1]).sort((a, b) => (b[2] - b[1]) - (a[2] - a[1]));
   return `<h1>Évolutions & montées de niveau</h1><p class="lead">Les niveaux sont relevés dans les pseudos Discord datés, et les paliers dans l'unodex-rp. Les points d'évolution viennent des embeds du bot uru-chan.</p>
   <h2>Niveaux au fil du temps</h2>
-  <div class="card">${levelLines(lines)}<p class="sub">Seuls les personnages dont le niveau change au moins une fois dans les logs figurent ici. Bandes colorées : actes I à IV.</p></div>
+  <div class="card">${levelLines(lines)}<p class="sub">Seuls les personnages dont le niveau change au moins une fois figurent ici. Les chutes après l\'attaque du 20 octobre (atténuateur, seringues) et les recharges d\'Orrin donnent le niveau effectif : niveau de base × part de capacité disponible. Bandes colorées : actes I à IV.</p></div>
   <div class="grid g2" style="margin-top:14px">
    <div class="card"><h3>Paliers de fiche (unodex)</h3><div class="scroll"><table><thead><tr><th>Perso</th><th>1er palier</th><th>Actuel</th><th>Gain</th></tr></thead><tbody>${ladder.map(([n, a, b]) => `<tr><td><a href="#/perso/${slug(n)}">${esc(n)}</a></td><td>${a.toFixed(1)}</td><td>${b.toFixed(1)} <span class="sub">${tierOf(b)}</span></td><td>+${(b - a).toFixed(1)}</td></tr>`).join("")}</tbody></table></div></div>
    <div class="card"><h3>Points d'évolution gagnés</h3>${peList.map(([n, c]) => `<div class="bar"><a href="#/perso/${slug(n)}">${esc(n)}</a><div class="t" style="display:flex"><i style="width:${(c.pe.training || 0) / maxPE * 100}%;background:var(--lien);border-radius:999px 0 0 999px"></i><i style="width:${(c.pe.fight || 0) / maxPE * 100}%;background:var(--combat);border-radius:0 999px 999px 0"></i></div><span class="n">${c.pe.total}</span></div>`).join("")}<div class="legend"><span><i style="background:var(--lien)"></i>Entraînement</span><span><i style="background:var(--combat)"></i>Combat</span></div></div></div>`;

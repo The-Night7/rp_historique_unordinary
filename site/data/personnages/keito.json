@@ -46,5 +46,10 @@
     "effet": "Niveau divisé par deux pendant l'atténuateur (~1 h)",
     "statut": "complète",
     "recuperation": "Retrouve son 8.8 complet après l'événement"
-  }
+  },
+  "recuperation_capacite": [
+    {"date": "2026-10-19", "min": 100, "max": 100, "texte": "Pleine capacité"},
+    {"date": "2026-10-20", "min": 50, "max": 50, "texte": "Atténuateur : 8.8 ramené à 4.4"},
+    {"date": "2026-10-21", "min": 100, "max": 100, "texte": "Retrouve son 8.8 complet"}
+  ]
 }

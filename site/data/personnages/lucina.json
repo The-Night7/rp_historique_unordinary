@@ -109,6 +109,7 @@
     {"date": "2026-10-20", "min": 50, "max": 50, "texte": "L'atténuateur : n'arrive plus à manipuler"},
     {"date": "2026-10-21", "min": 0, "max": 0, "texte": "Piquée par le téléporteur"},
     {"date": "2026-10-22", "min": 25, "max": 25, "texte": "Un quart : peut lire les pensées, plus les contrôler"},
-    {"date": "2026-10-28", "min": 10, "max": 25, "texte": "« Affaiblie voire disparue »"}
+    {"date": "2026-10-28", "min": 10, "max": 25, "texte": "« Affaiblie voire disparue »"},
+    {"date": "2026-11-24", "min": 0, "max": 0, "texte": "Recharge épuisée au bout d'une semaine"}
   ]
 }

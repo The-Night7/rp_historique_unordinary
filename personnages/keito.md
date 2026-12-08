@@ -26,6 +26,12 @@ Statuts : terrorisme, association avec Spectre.
 - Capacité : **complète**
 - Récupération : Retrouve son 8.8 complet après l'événement
 
+## Récupération de la capacité (estimation)
+
+- 19/10 : 100 % — Pleine capacité
+- 20/10 : 50 % — Atténuateur : 8.8 ramené à 4.4
+- 21/10 : 100 % — Retrouve son 8.8 complet
+
 ## Repères de parcours
 
 - 27/08 · Intrigue : Sous le nom de Lighter, propose à Volcan de se faire passer pour un niveau 5.8 afin de contrôler les justiciers.

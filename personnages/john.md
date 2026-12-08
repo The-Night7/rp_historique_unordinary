@@ -24,6 +24,13 @@ John connaissait les masqués (ils avaient déjà tenté d'enlever Sera) et sait
 - Capacité : **perdue**
 - Récupération : Capacité inactivable le 22 oct. (« pour le mieux »)
 
+## Récupération de la capacité (estimation)
+
+- 19/10 : 100 % — Pleine capacité
+- 20/10 : 50 % — L'atténuateur divise par deux
+- 21/10 : 0 % — Piqué dans la rue
+- 22/10 : 0 % — Capacité inactivable
+
 ## Repères de parcours
 
 - 20/10 · Intrigue : Annonce que les niveaux sont divisés par deux et que Terrence est dans le coup.

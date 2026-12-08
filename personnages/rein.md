@@ -21,8 +21,15 @@ Rein, aux pattes d'araignée, attaque Keito dans le dos, est poignardée au cou,
 ## Après l'attaque de Spectre
 
 - Effet subi : Piquée à la nuque, enlevée, dominée par Orrin
-- Capacité : **perdue**
-- Récupération : Capacité inactivable le 21–22 oct. ; sort non documenté ensuite
+- Capacité : **partielle**
+- Récupération : Capacité inactivable au réveil le 22 oct. ; 25 % rendus par la machine d'Orrin le même jour, juste après Kael ; sort non documenté ensuite
+
+## Récupération de la capacité (estimation)
+
+- 19/10 : 100 % — Pleine capacité
+- 20/10 : 50 % — L'atténuateur divise par deux
+- 21/10 : 0 % — Piquée à la nuque, plus aucune capacité
+- 22/10 : 25 % — Orrin rend un quart
 
 ## Repères de parcours
 

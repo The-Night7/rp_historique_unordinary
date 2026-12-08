@@ -32,6 +32,7 @@ Nouveau au lycée de Wellston, Kael veut rester neutre. Pendant l'attaque, il es
 - 20/10 : 50 % — Lames plus petites
 - 21/10 : 0 % — Enlevé, injecté
 - 22/10 : 25 % — Revenue à 25 % après un sommeil
+- 24/11 : 0 % — Recharge épuisée au bout d'une semaine
 
 ## Repères de parcours
 

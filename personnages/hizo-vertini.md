@@ -28,6 +28,14 @@ Intangibilité totale limitée à 5 minutes ; désactivée dans un obstacle soli
 - Capacité : **perdue**
 - Récupération : Inactivable le 22 oct. ; Kaito cherche un remède ; toujours rien le 2 nov.
 
+## Récupération de la capacité (estimation)
+
+- 19/10 : 100 % — Pleine capacité
+- 20/10 : 50 % — L'atténuateur divise par deux
+- 21/10 : 0 % — Injecté par Liam
+- 22/10 : 0 % — Capacité inactivable
+- 2/11 : 0 % — Toujours rien
+
 ## Sa fiche RP
 
 - **Identité** : Hizo Vertini, 17 ans, élève d'Agwin, niveau 4.8, capacité Spectre, nom de justicier Void (« Le Fantôme des USA »).

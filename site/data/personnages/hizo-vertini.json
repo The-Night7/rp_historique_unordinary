@@ -69,5 +69,12 @@
     "effet": "Injecté par Liam, inconscient ~24 h",
     "statut": "perdue",
     "recuperation": "Inactivable le 22 oct. ; Kaito cherche un remède ; toujours rien le 2 nov."
-  }
+  },
+  "recuperation_capacite": [
+    {"date": "2026-10-19", "min": 100, "max": 100, "texte": "Pleine capacité"},
+    {"date": "2026-10-20", "min": 50, "max": 50, "texte": "L'atténuateur divise par deux"},
+    {"date": "2026-10-21", "min": 0, "max": 0, "texte": "Injecté par Liam"},
+    {"date": "2026-10-22", "min": 0, "max": 0, "texte": "Capacité inactivable"},
+    {"date": "2026-11-02", "min": 0, "max": 0, "texte": "Toujours rien"}
+  ]
 }

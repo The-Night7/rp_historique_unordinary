@@ -48,6 +48,7 @@
     {"date": "2026-10-19", "min": 100, "max": 100, "texte": "Pleine capacité"},
     {"date": "2026-10-20", "min": 50, "max": 50, "texte": "Lames plus petites"},
     {"date": "2026-10-21", "min": 0, "max": 0, "texte": "Enlevé, injecté"},
-    {"date": "2026-10-22", "min": 25, "max": 25, "texte": "Revenue à 25 % après un sommeil"}
+    {"date": "2026-10-22", "min": 25, "max": 25, "texte": "Revenue à 25 % après un sommeil"},
+    {"date": "2026-11-24", "min": 0, "max": 0, "texte": "Recharge épuisée au bout d'une semaine"}
   ]
 }

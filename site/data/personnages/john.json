@@ -38,5 +38,11 @@
     "effet": "Injecté dans la rue, inconscient ~24 h",
     "statut": "perdue",
     "recuperation": "Capacité inactivable le 22 oct. (« pour le mieux »)"
-  }
+  },
+  "recuperation_capacite": [
+    {"date": "2026-10-19", "min": 100, "max": 100, "texte": "Pleine capacité"},
+    {"date": "2026-10-20", "min": 50, "max": 50, "texte": "L'atténuateur divise par deux"},
+    {"date": "2026-10-21", "min": 0, "max": 0, "texte": "Piqué dans la rue"},
+    {"date": "2026-10-22", "min": 0, "max": 0, "texte": "Capacité inactivable"}
+  ]
 }
