@@ -12,7 +12,7 @@ Tout le contenu est dans **`site/data/`**, en fichiers JSON lisibles. Il n'y a p
 | Les mystères (« Qui est l'homme aux cheveux bleus ? »…) | `site/data/mysteres.json` |
 | Les frises « Fils rouges » (Ember, atténuateur) | `site/data/fils.json` |
 | Les tableaux d'enquête d'Ember / Spectre / Arlequin | `site/data/tableaux.json` |
-| Les statistiques tirées des logs Discord | `site/data/stats.json` (généré, **ne pas modifier à la main**) |
+| Les statistiques tirées des logs Discord | `site/data/stats.json` (généré par `tools/maj_stats.js`, **ne pas modifier à la main**) |
 
 Tout le reste (`site/app.js`, `site/style.css`, `site/loader.js`) est le code : inutile d'y toucher pour changer du contenu.
 
@@ -76,6 +76,19 @@ Dans `site/data/evenements.json`, ajoutez un bloc (l'ordre n'a pas d'importance,
    git push origin main
    ```
    Le push lance la validation puis le déploiement : le site est à jour en une minute environ. Si la validation échoue, rien n'est publié et l'onglet **Actions** de GitHub donne l'erreur.
+
+## Ajouter un nouvel export Discord
+
+```
+node tools/maj_stats.js "chemin/export_partie1.zip" "chemin/export_partie2.zip"
+```
+
+Le script compare les messages des zips donnés à ceux de tous les exports déjà rangés dans `historique_rp_zip/`, n'ajoute que les nouveaux à `site/data/stats.json` (messages, lieux, scènes, partenaires, niveaux des pseudos, points d'évolution du bot), puis copie les zips dans `historique_rp_zip/`. Il faut la commande `unzip` (macOS et Linux l'ont déjà).
+
+Ensuite : `node tools/valider.js`, `node tools/export_md.js`, puis les événements et fiches à la main.
+
+- Un pseudo qui ne correspond pas au nom du personnage (ex. « Wu Dao Sung » → « Wu Dao ») se corrige dans `ALIAS`, en haut du script. Les niveaux entre crochets et les lettres stylisées (𝓡𝓾𝓫𝔂 → Ruby) sont déjà gérés.
+- Une nouvelle catégorie Discord se rattache à sa ville dans `TOWN`.
 
 ## À savoir
 
