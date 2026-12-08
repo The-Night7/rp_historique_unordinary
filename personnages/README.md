@@ -16,7 +16,7 @@ Un fichier lisible par personnage, généré à partir des données du site (`si
 | [Julia](julia.md) | 134 |
 | [Hizo Vertini](hizo-vertini.md) | 113 |
 | [Irene](irene.md) | 106 |
-| [Leonie](leonie.md) | 99 |
+| [Leonie](leonie.md) | 102 |
 | [Arlequin](arlequin.md) | 93 |
 | [Byron](byron.md) | 91 |
 | [Soren](soren.md) | 80 |

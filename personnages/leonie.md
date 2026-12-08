@@ -1,6 +1,6 @@
 # Leonie
 
-99 messages · du 12/08 au 10/11 · 35 scènes
+102 messages · du 12/08 au 10/11 · 35 scènes
 
 **La possédée de 2.2** — Agwin · Possession 2.2 → 2.5
 
@@ -44,8 +44,8 @@ Leonie ne peut posséder que plus faible qu'elle. Elle rêve de progresser mais 
 ## Partenaires de scène (messages échangés)
 
 - Julia : 37
-- Mitsu : 32
-- Kaïra : 22
+- Mitsu : 34
+- Kaïra : 24
 - Terrence : 8
 - Kael : 7
 - Hizo Vertini : 6
@@ -55,7 +55,7 @@ Leonie ne peut posséder que plus faible qu'elle. Elle rêve de progresser mais 
 ## Lieux (messages)
 
 - rue : 49
-- parc : 25
+- parc : 27
 - centre-commercial : 6
 - Côté Gauche : 5
 - station-de-metro-d-agwin : 3

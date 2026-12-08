@@ -50,7 +50,7 @@ Frappée, possédée, puis blessée au flanc dans l'attaque : Kaïra passe de 1.
 - Louis : 108
 - Mitsu : 38
 - Telemachus : 25
-- Leonie : 22
+- Leonie : 24
 - Kael : 14
 - John : 13
 - Terrence : 12

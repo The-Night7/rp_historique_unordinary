@@ -62,7 +62,7 @@ Source : https://docs.google.com/document/d/14ocLUb2X5F3VQ1bhcpNlDGCgAOS88HEKp2x
 - Ice : 46
 - Kaïra : 38
 - Telemachus : 38
-- Leonie : 32
+- Leonie : 35
 - Hizo Vertini : 31
 - Louis : 29
 - Beta : 27
