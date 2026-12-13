@@ -1,6 +1,6 @@
 # John
 
-26 messages · du 20/10 au 7/12 · 9 scènes
+36 messages · du 20/10 au 13/12 · 15 scènes
 
 **Le copieur qui a vu venir** — Détection · Aura Manipulation 7.5
 
@@ -48,7 +48,8 @@ John connaissait les masqués (ils avaient déjà tenté d'enlever Sera) et sait
 - **20/11 → 25/11 · Orrin recharge les capacités** (Intrigue · Base Spectre de Wellston) : Le 20 novembre, Telemachus se réveille : sa capacité est presque absente (« il a voulu nous bloquer »). Il part en moto pour Wellston. John, Kael et Lucina sont appelés devant la salle de recharge. Le 24, une semaine après, leurs capacités ont cessé de fonctionner et Orrin ouvre enfin la porte. Les capacités ne sont pas éternelles, dit-il, et il propose, en échange de services, d'augmenter un peu leur puissance, sans remède miracle. Telemachus trouve que son comportement a fait un 180° et demande quels services ; Kael s'inquiète. Le 25, Lucina, arrivée en retard, rappelle qu'ils ont déjà accepté la dernière fois.
 - **29/11 · Soren croise John au parc** (Rencontre · Parc de Wellston) : Revenu d'Agwin par le métro, Soren, 4.9, se promène dans le parc de Wellston, un œil sur son téléphone. John, 1.0, y attend Seraphina, qui a encore repoussé ou annulé au dernier moment, comme à son habitude. Perdu dans ses pensées, Soren passe à côté de lui sans le voir.
 - **6/12 · Soren et John se recroisent** (Rencontre · Parc de Wellston) : De nouveau au parc de Wellston, Soren passe à côté de John sans vraiment le voir, perdu dans ses pensées. John reconnaît l'uniforme de Wellston, pas le garçon. Soren, lui, a l'impression de l'avoir déjà aperçu : il lève la tête, puis la rebaisse.
-- **7/12 · Recharge de Lucina, Kael et Rein** (Intrigue · Base Spectre de Wellston) : Telemachus rappelle les autres dans la salle de recharge. Lucina s'installe après lui, Kael attend son tour, et Rein, absente de la scène, passe aussi. Chacun leur tour, Orrin les branche ; une demi-heure plus tard, ils reprennent conscience, la capacité revenue à la moitié : Rein 4.9 ramenée à 2.5, Lucina 5.4 à 2.7, Kael 5.3 à 2.7. « Bien. Maintenant que ça c'est fait, je compte sur vous pour me ramener d'autres hauts niveaux. » Kael ne fait pas de vague, « oui m'sieur », et repart la tête dans les nuages. Lucina va vers Telemachus : « Ça va, Machus ? » Il lui sourit. Tout va bien, dit-il, et il acquiesce à Orrin.
+- **7/12 → 8/12 · Recharge de Lucina, Kael et Rein** (Intrigue · Base Spectre de Wellston) : Telemachus rappelle les autres dans la salle de recharge. Lucina s'installe après lui, Kael attend son tour, et Rein, absente de la scène, passe aussi. Chacun leur tour, Orrin les branche ; une demi-heure plus tard, ils reprennent conscience, la capacité revenue à la moitié : Rein 4.9 ramenée à 2.5, Lucina 5.4 à 2.7, Kael 5.3 à 2.7. « Bien. Maintenant que ça c'est fait, je compte sur vous pour me ramener d'autres hauts niveaux. » Kael ne fait pas de vague, « oui m'sieur », et repart la tête dans les nuages. Lucina va vers Telemachus : « Ça va, Machus ? » Il lui sourit. Tout va bien, dit-il, et il acquiesce à Orrin. Le lendemain, les yeux de Lucina se mettent à briller, et Telemachus entend sa voix dans sa tête : ça fait du bien de se sentir un peu plus proche de sa puissance, « même si on en reste loin ».
+- **8/12 → 13/12 · Blyke et John : la couronne de trop** (École · Cour arrière du lycée de Wellston) : Adossé au mur de la cour arrière, Blyke lit trois fois le même paragraphe, ses notes de défaite pliées en marque-page. John passe : il fait un combat de regard avec son livre ? Blyke cache la couverture. Il a la tête ailleurs : le titre, tout le monde qui attend qu'il sache déjà quoi faire. {Et c'est toi qui me l'as refilé.} John hausse les épaules : il n'était pas fait pour être roi, Blyke, Remi et Isen s'en sortiront mieux ; lui, sans sa capacité, devra faire profil bas. Blyke se lève, plus grand d'un coup : il n'a pas besoin de sa bénédiction, il fera mieux, et qu'il laisse Isen en dehors de ça. John ne voit pas où est l'attaque. « Je vais gérer. À ma façon. »
 
 ## Mystères liés
 
@@ -62,13 +63,14 @@ John connaissait les masqués (ils avaient déjà tenté d'enlever Sera) et sait
 - Kael : 10
 - Laura : 8
 - Leonie : 6
-- Soren : 4
+- Soren : 5
 - Louis : 3
 
 ## Lieux (messages)
 
 - rue : 17
+- cours-arriere : 7
+- salle-de-recharge : 4
 - hopital-de-westview : 3
-- salle-de-recharge : 3
 - parc : 2
 - entrée-du-lycée : 1

@@ -1,6 +1,6 @@
 # Laura
 
-67 messages · du 22/09 au 18/11 · 34 scènes
+73 messages · du 22/09 au 11/12 · 36 scènes
 
 **Eau et études** — Agwin · Liquids Manipulation 3.5 → 3.6
 
@@ -50,12 +50,13 @@ Source : https://docs.google.com/document/d/1poJ9DIJHwp6E4cqxgez8ErLyBKkEGN8Z7WO
 - **22/10 → 28/10 · Hôpital : John et Hizo ne retrouvent pas leur capacité** (Intrigue · Hôpital de Westview) : Vingt-quatre heures après l'attaque, quatre élèves sont portés disparus. John et Hizo, inconscients, se réveillent le 22 : vomissements, capacité impossible à activer. Kaito Vance prélève le sang d'Hizo, cherche un remède et remarque que plusieurs étudiants ont disparu avant d'être « retrouvés ». Hizo se demande s'il est lié à Void, qui n'est autre que lui sous le masque. Laura sort le 23, Mitsu le 24. Entre-temps, Louis, Julia, Mitsu et Kaïra s'y croisent et se lient.
 - **6/11 · Laura et Kael sur la plage** (Combat · Plage de Westview) : À 3.6, Laura s'entraîne contre Kael sur la plage. Elle pousse trop fort la pression de l'eau : Kael saigne du nez et refuse l'hôpital.
 - **8/11 → 18/11 · Laura s'entraîne les yeux bandés contre Kael** (Combat · Plage de Westview) : Laura veut trouver les faiblesses et les points forts de son pouvoir pour devenir plus forte. Kael suggère de l'éloigner d'une source d'eau, puis de lui bander les yeux : sans voir l'eau, sa maîtrise est moins efficace, moins sereine. Elle accepte, à condition qu'il y aille doucement. Le 12, il fonce sur elle avec sa dague sombre ; elle lance des jets d'eau au hasard, sans voir d'où vient l'attaque. Le 14, elle sent la lame, repousse Kael d'un grand jet réflexe, lève la main : « Stop… tu m'as eue. » Il l'aide à se relever (« et me prendre la prison ? Non merci »). Laura constate que Kael n'est pas un haut niveau, et trouve injuste qu'un haut niveau s'en sorte toujours, quoi qu'il fasse. Le 18, elle le remercie et dit devoir rentrer à Agwin.
+- **10/12 → 11/12 · Kaïra et Laura à la plage** (Rencontre · Plage de Westview) : Kaïra est venue à la plage pour changer d'habitude, en espérant n'y croiser personne. Laura, 3.6, y est déjà, assise face aux vagues, des livres de cours à côté d'elle. Kaïra l'ignore, par prudence ; Laura lui sourit pour la rassurer, et Kaïra finit par s'asseoir. Les présentations sont brèves : Laura vient d'Agwin, Kaïra de Westview. Voyant qu'elle reste mal à l'aise, Laura retourne à ses lectures.
 
 ## Partenaires de scène (messages échangés)
 
-- Kael : 34
+- Kael : 35
+- Kaïra : 15
 - Louis : 14
-- Kaïra : 9
 - Mitsu : 9
 - John : 8
 - Soren : 6
@@ -64,7 +65,7 @@ Source : https://docs.google.com/document/d/1poJ9DIJHwp6E4cqxgez8ErLyBKkEGN8Z7WO
 
 ## Lieux (messages)
 
-- plage : 27
+- plage : 33
 - centre-ville : 15
 - rue : 11
 - gare-rowden : 5
