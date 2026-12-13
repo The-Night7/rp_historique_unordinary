@@ -606,12 +606,12 @@
   },
   {
     "date": "2026-11-20",
-    "fin": "2026-11-29",
+    "fin": "2026-12-13",
     "titre": "Louis bouscule Skaði",
     "type": "rencontre",
     "lieu": "Hall du lycée de Rowden",
     "personnages": ["Louis","Skaði"],
-    "texte": "Distrait, Louis, 1.7, rentre dans Skaði, 3.1, qui range son casier. Il s'excuse en suant à grosses gouttes. Skaði trouve étrange qu'il s'excuse alors qu'on le croirait au moins mid-tier, puis lui demande s'il est souvent distrait, et s'il se rapetisse toujours ainsi. Louis répond qu'il n'a pas le choix : se faire tabasser pour un regard normal, ou parce qu'il est bas niveau. Il soutient son regard. Le 29, Skaði esquisse un sourire : ceux qui le tabassent, ce sont des mid ? Elle détourne vite les yeux, car soutenir un regard n'a jamais été son fort, puis lui conseille les arts martiaux, pour riposter ou au moins limiter les dégâts : apprendre à tomber vient en premier. Louis en connaît un peu, mais sa famille n'a pas les moyens de lui payer des cours. Alors, à force de tomber, il a appris à observer les gens pour les comprendre et trouver comment les battre."
+    "texte": "Distrait, Louis, 1.7, rentre dans Skaði, 3.1, qui range son casier. Il s'excuse en suant à grosses gouttes. Skaði trouve étrange qu'il s'excuse alors qu'on le croirait au moins mid-tier, puis lui demande s'il est souvent distrait, et s'il se rapetisse toujours ainsi. Louis répond qu'il n'a pas le choix : se faire tabasser pour un regard normal, ou parce qu'il est bas niveau. Il soutient son regard. Le 29, Skaði esquisse un sourire : ceux qui le tabassent, ce sont des mid ? Elle détourne vite les yeux, car soutenir un regard n'a jamais été son fort, puis lui conseille les arts martiaux, pour riposter ou au moins limiter les dégâts : apprendre à tomber vient en premier. Louis en connaît un peu, mais sa famille n'a pas les moyens de lui payer des cours. Alors, à force de tomber, il a appris à observer les gens pour les comprendre et trouver comment les battre. Le 8 décembre, elle insiste : s'il sait tenir tête à des mid, pourquoi se ratatine-t-il encore ? Les forts dominent, les faibles subissent, répond Louis, c'est comme jeter un pavé dans l'océan ; et si elle ne veut pas être vue avec lui, ils peuvent parler dehors. Skaði le toise de haut en bas : « Alors autant subir plutôt que de changer les choses à son échelle ? » Elle aime juste regarder partout, se défend-elle, fixer toujours la même chose l'ennuie. Le 13, Louis tranche : mieux vaut subir, puis revenir plus fort, avec une stratégie. Et il l'observe, cherchant à deviner son pouvoir."
   },
   {
     "date": "2026-11-26",
@@ -723,12 +723,12 @@
   },
   {
     "date": "2026-12-07",
-    "fin": "2026-12-07",
+    "fin": "2026-12-08",
     "titre": "Recharge de Lucina, Kael et Rein",
     "type": "plot",
     "lieu": "Base Spectre de Wellston",
     "personnages": ["Orrin","Lucina","Kael","Rein","Telemachus","John"],
-    "texte": "Telemachus rappelle les autres dans la salle de recharge. Lucina s'installe après lui, Kael attend son tour, et Rein, absente de la scène, passe aussi. Chacun leur tour, Orrin les branche ; une demi-heure plus tard, ils reprennent conscience, la capacité revenue à la moitié : Rein 4.9 ramenée à 2.5, Lucina 5.4 à 2.7, Kael 5.3 à 2.7. « Bien. Maintenant que ça c'est fait, je compte sur vous pour me ramener d'autres hauts niveaux. » Kael ne fait pas de vague, « oui m'sieur », et repart la tête dans les nuages. Lucina va vers Telemachus : « Ça va, Machus ? » Il lui sourit. Tout va bien, dit-il, et il acquiesce à Orrin."
+    "texte": "Telemachus rappelle les autres dans la salle de recharge. Lucina s'installe après lui, Kael attend son tour, et Rein, absente de la scène, passe aussi. Chacun leur tour, Orrin les branche ; une demi-heure plus tard, ils reprennent conscience, la capacité revenue à la moitié : Rein 4.9 ramenée à 2.5, Lucina 5.4 à 2.7, Kael 5.3 à 2.7. « Bien. Maintenant que ça c'est fait, je compte sur vous pour me ramener d'autres hauts niveaux. » Kael ne fait pas de vague, « oui m'sieur », et repart la tête dans les nuages. Lucina va vers Telemachus : « Ça va, Machus ? » Il lui sourit. Tout va bien, dit-il, et il acquiesce à Orrin. Le lendemain, les yeux de Lucina se mettent à briller, et Telemachus entend sa voix dans sa tête : ça fait du bien de se sentir un peu plus proche de sa puissance, « même si on en reste loin »."
   },
   {
     "date": "2026-12-08",
@@ -738,5 +738,68 @@
     "lieu": "Appartement d'Hizo",
     "personnages": ["Hizo Vertini"],
     "texte": "Hizo n'a pas donné signe de vie dans son appartement depuis si longtemps que plusieurs lettres se sont entassées devant la porte."
+  },
+  {
+    "date": "2026-12-08",
+    "fin": "2026-12-09",
+    "titre": "Wu Dao et Ruby : l'œil émeraude",
+    "type": "lien",
+    "lieu": "Salle de classe 1 du lycée de New Bostin",
+    "personnages": ["Wu Dao","Ruby","Elina"],
+    "texte": "Premier cours, premières présentations : Wu Dao Sung, venu de Chine apprendre la langue et la culture ; Ruby, qui garde sa nationalité pour elle. Ils prennent les deux tables près de la fenêtre. Ruby s'ennuie et lui pince la taille ; Wu Dao sursaute, le professeur l'envoie au tableau, et il résout l'exercice sans un pli. Pour son gage, il demande l'œil. Ruby prend un ton glacial (« je devrais t'exécuter après ça »), puis éclate de rire et soulève son cache : un œil d'émeraude sombre, et Wu Dao en reste muet. Quand cet œil est découvert, son pouvoir s'active. Le professeur les traite d'amoureux ; Ruby lui répond que sa matière l'ennuie et se fait renvoyer, sous les applaudissements des uns et le mépris des autres. Le lendemain, elle refuse d'aller en anglais, puis glisse à l'oreille de Wu Dao, une main sur son torse, qu'elle est Valet. Elina les surprend à vouloir sécher. Ruby s'enfuit sur le vent, perd son cache, revient trop vite et tombe ; Wu Dao la rattrape dans ses bras, son visage contre lui pour cacher l'œil vert : « Tu contrôles le vent. » Elina les laisse filer, pour cette fois. Elle vient d'apprendre par ses tests ADN qu'elle est née en Chine, d'une mère chinoise et d'un père coréen."
+  },
+  {
+    "date": "2026-12-09",
+    "fin": "2026-12-12",
+    "titre": "Elina s'effondre",
+    "type": "plot",
+    "lieu": "Couloirs et infirmerie du lycée de New Bostin",
+    "personnages": ["Elina","Wu Dao","Ruby"],
+    "texte": "À peine éloignée, Elina est prise d'une de ses crises de mémoire. Elle s'appuie contre un mur, tente de marcher vers le toit, et s'écroule dans le couloir. Au bruit sourd, Wu Dao et Ruby accourent et la trouvent évanouie, sans une blessure. Wu Dao porte la reine du lycée jusqu'à l'infirmerie ; l'infirmier parle de fatigue, sans y croire lui-même. Dans le couloir, Wu Dao rend à Ruby son cache-œil. Contrôler la météo, alors ? Ruby s'approche, ses deux yeux bicolores et un sourire inquiétant : et si elle le manipulait depuis le début ? Puis elle éclate de rire. Le cours du matin est perdu ; ils partent vers le toit, elle en courant, lui sur l'ombre d'un tigre de l'Oussouri, noir et violet. « Tricheur. » Au détour d'une fenêtre, Ruby s'envole."
+  },
+  {
+    "date": "2026-12-11",
+    "fin": "2026-12-13",
+    "titre": "Axel s'entraîne sur le toit",
+    "type": "rencontre",
+    "lieu": "Toit du lycée de New Bostin",
+    "personnages": ["Axel","Ruby","Wu Dao"],
+    "texte": "Les cours finis, Axel monte seul sur le toit. Shadow boxing : un crochet bloqué, une poussée de télékinésie pour faire reculer l'adversaire imaginaire, son sac qui décolle pour simuler une attaque dans l'angle mort, un coup de pied circulaire pour finir. Il cherche à fondre son pouvoir dans ses coups plutôt qu'à s'en servir comme d'un mur : « c'est pas encore suffisant ». Le 13, Ruby atterrit dans une bourrasque, essoufflée, et Wu Dao enfonce la porte sur son tigre d'ombre avant de le faire disparaître. Axel ne se dit pas dérangé : « Que fais-tu ici ? »"
+  },
+  {
+    "date": "2026-12-08",
+    "fin": "2026-12-09",
+    "titre": "Isaure visite New Bostin",
+    "type": "rencontre",
+    "lieu": "Salle de classe 3 du lycée de New Bostin",
+    "personnages": ["Isaure","Axel"],
+    "texte": "En uniforme de Rowden, son livre ouvert à la main, Isaure déchiffre les plaques des portes de New Bostin. Toujours pas de toilettes. Elle passe la tête dans une salle ; seul Axel la remarque. Il n'en sait pas plus qu'elle, mais il a une carte, et son professeur est en retard. Elle ne vient pas étudier ici, seulement voir de ses yeux : à Rowden, on ne dit pas grand-chose des autres écoles. Ici, personne ne s'est retourné pour vérifier qui elle était avant de lui répondre. « À Rowden, c'est la première chose qu'on fait. On s'y habitue, c'est ça le pire. » Devant la porte, elle note dans son livre : Axel, New Bostin, une carte, un guide. À rendre. Plus tard, par la vitre de la salle, elle voit qu'Axel est arrivé avant son professeur : un compte de moins à régler."
+  },
+  {
+    "date": "2026-12-08",
+    "fin": "2026-12-13",
+    "titre": "Blyke et John : la couronne de trop",
+    "type": "ecole",
+    "lieu": "Cour arrière du lycée de Wellston",
+    "personnages": ["Blyke","John"],
+    "texte": "Adossé au mur de la cour arrière, Blyke lit trois fois le même paragraphe, ses notes de défaite pliées en marque-page. John passe : il fait un combat de regard avec son livre ? Blyke cache la couverture. Il a la tête ailleurs : le titre, tout le monde qui attend qu'il sache déjà quoi faire. {Et c'est toi qui me l'as refilé.} John hausse les épaules : il n'était pas fait pour être roi, Blyke, Remi et Isen s'en sortiront mieux ; lui, sans sa capacité, devra faire profil bas. Blyke se lève, plus grand d'un coup : il n'a pas besoin de sa bénédiction, il fera mieux, et qu'il laisse Isen en dehors de ça. John ne voit pas où est l'attaque. « Je vais gérer. À ma façon. »"
+  },
+  {
+    "date": "2026-12-10",
+    "fin": "2026-12-11",
+    "titre": "Kaïra et Laura à la plage",
+    "type": "rencontre",
+    "lieu": "Plage de Westview",
+    "personnages": ["Kaïra","Laura"],
+    "texte": "Kaïra est venue à la plage pour changer d'habitude, en espérant n'y croiser personne. Laura, 3.6, y est déjà, assise face aux vagues, des livres de cours à côté d'elle. Kaïra l'ignore, par prudence ; Laura lui sourit pour la rassurer, et Kaïra finit par s'asseoir. Les présentations sont brèves : Laura vient d'Agwin, Kaïra de Westview. Voyant qu'elle reste mal à l'aise, Laura retourne à ses lectures."
+  },
+  {
+    "date": "2026-12-13",
+    "fin": "2026-12-13",
+    "titre": "Morgane croise Soren",
+    "type": "rencontre",
+    "lieu": "Couloir A du lycée de Wellston",
+    "personnages": ["Morgane","Soren"],
+    "texte": "Depuis sa rencontre avec Ember, Morgane a mis ses patrouilles de nuit en pause. Dans le couloir, elle passe devant Soren, 4.9. Sur le papier, il est plus fort qu'elle : officieusement, elle n'est qu'un 3.0. Mais elle mesure deux mètres. Soren lève à peine la tête : tant qu'elle le laisse tranquille, il s'en moque."
   }
 ]
