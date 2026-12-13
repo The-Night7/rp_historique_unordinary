@@ -1,6 +1,6 @@
 # Louis
 
-240 messages · du 5/09 au 13/12 · 44 scènes
+238 messages · du 5/09 au 7/12 · 42 scènes
 
 **L'observateur au calepin** — Rowden · Enhancement 1.5 → 1.7
 
@@ -39,7 +39,7 @@ Faible mais lucide, Louis note tout dans son calepin, craint le « bureau » et 
 - **22/10 → 28/10 · Hôpital : John et Hizo ne retrouvent pas leur capacité** (Intrigue · Hôpital de Westview) : Vingt-quatre heures après l'attaque, quatre élèves sont portés disparus. John et Hizo, inconscients, se réveillent le 22 : vomissements, capacité impossible à activer. Kaito Vance prélève le sang d'Hizo, cherche un remède et remarque que plusieurs étudiants ont disparu avant d'être « retrouvés ». Hizo se demande s'il est lié à Void, qui n'est autre que lui sous le masque. Laura sort le 23, Mitsu le 24. Entre-temps, Louis, Julia, Mitsu et Kaïra s'y croisent et se lient.
 - **5/11 · Louis dévoile son niveau** (Rencontre · Hôpital de Westview) : « Je suis 1.7 », dit Louis, crispé, comme s'il s'attendait à être maltraité. Mitsu répond 5.5, en espérant ne pas passer pour un de « ces hauts niveaux ».
 - **8/11 → 10/11 · Louis, Mitsu et Julia se quittent à l'hôpital** (Lien · Hôpital de Westview) : Le 8 novembre, Louis dit qu'il se fait tard et qu'il va préparer ses affaires pour le lendemain. Mitsu leur souhaite un bon rétablissement et s'en va. Julia reste silencieuse : elle ne sait pas quoi dire. Louis lui souhaite un bon retour, en espérant la revoir « dans de meilleures circonstances ». Le 9, il lui propose de l'aide pour ses bagages ; elle refuse, elle rentrera en transports en commun. Le 10, Julia sort vers la gare et le remercie.
-- **20/11 → 13/12 · Louis bouscule Skaði** (Rencontre · Hall du lycée de Rowden) : Distrait, Louis, 1.7, rentre dans Skaði, 3.1, qui range son casier. Il s'excuse en suant à grosses gouttes. Skaði trouve étrange qu'il s'excuse alors qu'on le croirait au moins mid-tier, puis lui demande s'il est souvent distrait, et s'il se rapetisse toujours ainsi. Louis répond qu'il n'a pas le choix : se faire tabasser pour un regard normal, ou parce qu'il est bas niveau. Il soutient son regard. Le 29, Skaði esquisse un sourire : ceux qui le tabassent, ce sont des mid ? Elle détourne vite les yeux, car soutenir un regard n'a jamais été son fort, puis lui conseille les arts martiaux, pour riposter ou au moins limiter les dégâts : apprendre à tomber vient en premier. Louis en connaît un peu, mais sa famille n'a pas les moyens de lui payer des cours. Alors, à force de tomber, il a appris à observer les gens pour les comprendre et trouver comment les battre. Le 8 décembre, elle insiste : s'il sait tenir tête à des mid, pourquoi se ratatine-t-il encore ? Les forts dominent, les faibles subissent, répond Louis, c'est comme jeter un pavé dans l'océan ; et si elle ne veut pas être vue avec lui, ils peuvent parler dehors. Skaði le toise de haut en bas : « Alors autant subir plutôt que de changer les choses à son échelle ? » Elle aime juste regarder partout, se défend-elle, fixer toujours la même chose l'ennuie. Le 13, Louis tranche : mieux vaut subir, puis revenir plus fort, avec une stratégie. Et il l'observe, cherchant à deviner son pouvoir.
+- **20/11 → 29/11 · Louis bouscule Skaði** (Rencontre · Hall du lycée de Rowden) : Distrait, Louis, 1.7, rentre dans Skaði, 3.1, qui range son casier. Il s'excuse en suant à grosses gouttes. Skaði trouve étrange qu'il s'excuse alors qu'on le croirait au moins mid-tier, puis lui demande s'il est souvent distrait, et s'il se rapetisse toujours ainsi. Louis répond qu'il n'a pas le choix : se faire tabasser pour un regard normal, ou parce qu'il est bas niveau. Il soutient son regard. Le 29, Skaði esquisse un sourire : ceux qui le tabassent, ce sont des mid ? Elle détourne vite les yeux, car soutenir un regard n'a jamais été son fort, puis lui conseille les arts martiaux, pour riposter ou au moins limiter les dégâts : apprendre à tomber vient en premier. Louis en connaît un peu, mais sa famille n'a pas les moyens de lui payer des cours. Alors, à force de tomber, il a appris à observer les gens pour les comprendre et trouver comment les battre.
 
 ## Partenaires de scène (messages échangés)
 
@@ -58,5 +58,5 @@ Faible mais lucide, Louis note tout dans son calepin, craint le « bureau » et 
 - hopital-de-westview : 54
 - colline-de-rowden : 32
 - plage : 24
-- hall-dentrée : 9
 - centre-ville : 8
+- hall-dentrée : 7

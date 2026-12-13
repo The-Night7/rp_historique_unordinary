@@ -2,7 +2,7 @@
 
 # Isaure
 
-227 messages · du 20/10 au 9/12 · 36 scènes
+221 messages · du 20/10 au 6/12 · 33 scènes
 
 **La fille de la dette** — Debt 6.7 · Status
 
@@ -68,7 +68,6 @@ Source : https://isaure-lazare.vercel.app/
 - **27/10 → 1/11 · Isaure et Beta : la colline de Rowden** (Lien · Appartement d'Isaure, colline de Rowden) : Épuisée, Beta soigne Isaure. Puis une balade jusqu'au coucher de soleil, une veste partagée, Isaure qui la porte jusque chez elle. Un dîner à deux, et le cauchemar de Beta.
 - **6/11 → 8/11 · ★ Beta et Isaure se déclarent** (Tournant · Parc de Westview) : Le 6 novembre, Isaure avoue enfin avoir compris sa propre attirance. Le 7, elle ose : « tu serais d'accord de sortir avec une potentielle criminelle ? ». Premier baiser. Le 8, c'est le « je t'aime », sous un pique-nique ravagé par les fourmis.
 - **10/11 → 24/11 · Beta et Isaure : la suite du pique-nique** (Lien · Parc de Rowden) : Le 10 novembre, Isaure dit qu'elle aurait dû garder les plats couverts jusqu'au repas. Beta répond qu'elle ne pouvait pas anticiper : c'est quand même sa faute. Le 13, Isaure propose de n'en blâmer personne et sort la nourriture ; Beta est d'accord. Le 19, elle lui tend sa part (« Bon appétit ! »), que Beta mange le 24.
-- **8/12 → 9/12 · Isaure visite New Bostin** (Rencontre · Salle de classe 3 du lycée de New Bostin) : En uniforme de Rowden, son livre ouvert à la main, Isaure déchiffre les plaques des portes de New Bostin. Toujours pas de toilettes. Elle passe la tête dans une salle ; seul Axel la remarque. Il n'en sait pas plus qu'elle, mais il a une carte, et son professeur est en retard. Elle ne vient pas étudier ici, seulement voir de ses yeux : à Rowden, on ne dit pas grand-chose des autres écoles. Ici, personne ne s'est retourné pour vérifier qui elle était avant de lui répondre. « À Rowden, c'est la première chose qu'on fait. On s'y habitue, c'est ça le pire. » Devant la porte, elle note dans son livre : Axel, New Bostin, une carte, un guide. À rendre. Plus tard, par la vitre de la salle, elle voit qu'Axel est arrivé avant son professeur : un compte de moins à régler.
 
 ## Mystères liés
 
@@ -78,7 +77,7 @@ Source : https://isaure-lazare.vercel.app/
 ## Partenaires de scène (messages échangés)
 
 - Beta : 180
-- Telemachus : 51
+- Telemachus : 50
 - Lucina : 24
 - Louis : 20
 - Keito : 19

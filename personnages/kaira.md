@@ -1,6 +1,6 @@
 # Kaïra
 
-190 messages · du 15/08 au 10/12 · 26 scènes
+185 messages · du 15/08 au 12/11 · 25 scènes
 
 **De souffre-douleur à 2.1** — Westview · Blade 1.8 → 2.1
 
@@ -44,7 +44,6 @@ Frappée, possédée, puis blessée au flanc dans l'attaque : Kaïra passe de 1.
 - **21/10 · Ville : John, Kael et Mitsu pris pour cibles** (Combat · Rue de Westview) : En ville, les lasers (environ niveau 6) visent John et Kael. Un tireur à frappe sismique martèle Kael, un « bastion » bloque la lame de Mitsu, qui reçoit trois tirs et perd l'usage de sa jambe droite. John comprend que Terrence est dans le coup : « traître ». Laura, blessée, rampe à couvert. À 21 h 04, une silhouette immobilise John et lui injecte une solution. Avant de s'évanouir, il copie quand même les capacités de Laura et de Mitsu.
 - **22/10 → 28/10 · Hôpital : John et Hizo ne retrouvent pas leur capacité** (Intrigue · Hôpital de Westview) : Vingt-quatre heures après l'attaque, quatre élèves sont portés disparus. John et Hizo, inconscients, se réveillent le 22 : vomissements, capacité impossible à activer. Kaito Vance prélève le sang d'Hizo, cherche un remède et remarque que plusieurs étudiants ont disparu avant d'être « retrouvés ». Hizo se demande s'il est lié à Void, qui n'est autre que lui sous le masque. Laura sort le 23, Mitsu le 24. Entre-temps, Louis, Julia, Mitsu et Kaïra s'y croisent et se lient.
 - **10/11 · Kaïra bouscule Leonie** (Rencontre · Rue de Westview) : Leonie reproche à Kaïra de l'avoir bousculée. Kaïra s'excuse et promet que ça ne se reproduira plus.
-- **10/12 → 11/12 · Kaïra et Laura à la plage** (Rencontre · Plage de Westview) : Kaïra est venue à la plage pour changer d'habitude, en espérant n'y croiser personne. Laura, 3.6, y est déjà, assise face aux vagues, des livres de cours à côté d'elle. Kaïra l'ignore, par prudence ; Laura lui sourit pour la rassurer, et Kaïra finit par s'asseoir. Les présentations sont brèves : Laura vient d'Agwin, Kaïra de Westview. Voyant qu'elle reste mal à l'aise, Laura retourne à ses lectures.
 
 ## Partenaires de scène (messages échangés)
 
@@ -52,10 +51,10 @@ Frappée, possédée, puis blessée au flanc dans l'attaque : Kaïra passe de 1.
 - Mitsu : 38
 - Telemachus : 25
 - Leonie : 24
-- Kael : 16
-- Laura : 14
+- Kael : 14
 - John : 13
 - Terrence : 12
+- Laura : 9
 
 ## Lieux (messages)
 
@@ -63,5 +62,5 @@ Frappée, possédée, puis blessée au flanc dans l'attaque : Kaïra passe de 1.
 - parc : 29
 - rue : 20
 - centre-ville : 19
-- plage : 6
 - gymnase : 4
+- hopital-de-westview : 3
