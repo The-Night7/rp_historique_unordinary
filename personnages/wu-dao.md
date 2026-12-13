@@ -1,6 +1,6 @@
 # Wu Dao
 
-76 messages · du 13/11 au 7/12 · 18 scènes
+118 messages · du 13/11 au 13/12 · 26 scènes
 
 ## Événements
 
@@ -9,18 +9,25 @@
 - **3/12 → 4/12 · Wu Dao avoue qu'il est nécromancien** (Lien · Couloir C du lycée de New Bostin) : En route vers les salles, Wu Dao demande son pouvoir à Axel. La télékinésie, répond-il, comme si de rien n'était. À son tour, Wu Dao détourne les yeux : « c'est un peu glauque ». Il est nécromancien : il absorbe l'âme d'un animal pour la réinvoquer plus tard, avec toute la force qu'il avait de son vivant, et il demande s'il lui fait peur. Axel en rit : tant qu'il ne lui envoie pas d'animal mort dessus, ils devraient bien s'entendre. Wu Dao détaille : deux invocations à la fois pour l'instant, des ombres auxquelles il donne des ordres plutôt qu'il ne les pilote, et trois chances, dans les minutes qui suivent la mort d'un être, de l'« absorber », d'autant plus maigres que sa cible le dépasse en niveau. Une progression « presque infinie », si la chance suit. Mais il esquive la question « juste les animaux ? » : son père lui a fait promettre de taire cette particularité, sauf urgence extrême. Axel s'en aperçoit, n'insiste pas, et le lui fait comprendre. Tous deux ont hâte de s'entraîner avec la reine, et Wu Dao lui demande ce qu'il sait des royaux.
 - **4/12 · Wu Dao, ancien Valet** (Lien · Couloir C du lycée de New Bostin) : Axel n'a jamais été royal, mais compte bien le devenir avant la fin du lycée. Wu Dao, lui, l'a déjà été, ou presque : Valet au collège, choisi pour sa polyvalence, ses notes et sa façon de se battre. Le souvenir n'a rien de doux. Avec son 2.0, les niveaux moyens refusaient de recevoir des ordres d'un plus faible que soi, et chaque fois, ils allaient trop loin et le forçaient à aller loin aussi. Il ne dit pas tout, mais il précise une chose : niveau 2.0 ou pas, il bat sans peine tout ce qui est sous 3.5, et au-dessus, ce n'est « pas impossible ». Il souhaite à Axel de réussir honnêtement : « si tu arrives à me battre, tu as toutes tes chances ».
 - **5/12 → 7/12 · Ruby rejoint les nouveaux** (Rencontre · Couloir C du lycée de New Bostin) : Ruby mâche, regarde partout sauf devant elle, et percute Axel de plein fouet. Elle s'excuse dix fois, rougit, avoue qu'elle est nouvelle et qu'elle visite au hasard. Les deux garçons l'adoptent sur-le-champ : Ruby Mahoni, 17 ans, en dernière année comme Wu Dao, alors qu'Axel Vaughn, 16 ans, est en deuxième. Un seul de ses yeux est visible, rouge, et elle s'amuse de voir les gens s'interroger : ses mystères, elle les garde. Elle ébouriffe Axel comme un petit frère, Wu Dao le déclare « notre protégé ». Puis Ruby lance une course jusqu'à la salle de maths, le perdant devra un gage. Chacun promet de ne pas utiliser son pouvoir. Wu Dao gagne d'une demi-seconde et la rattrape avant qu'elle ne heurte le mur, et reste là, contre elle, un peu plus longtemps que nécessaire, le cœur qui s'emballe sans qu'il sache pourquoi. Ruby rougit, sourit, et l'entraîne dans la classe.
+- **8/12 → 9/12 · Wu Dao et Ruby : l'œil émeraude** (Lien · Salle de classe 1 du lycée de New Bostin) : Premier cours, premières présentations : Wu Dao Sung, venu de Chine apprendre la langue et la culture ; Ruby, qui garde sa nationalité pour elle. Ils prennent les deux tables près de la fenêtre. Ruby s'ennuie et lui pince la taille ; Wu Dao sursaute, le professeur l'envoie au tableau, et il résout l'exercice sans un pli. Pour son gage, il demande l'œil. Ruby prend un ton glacial (« je devrais t'exécuter après ça »), puis éclate de rire et soulève son cache : un œil d'émeraude sombre, et Wu Dao en reste muet. Quand cet œil est découvert, son pouvoir s'active. Le professeur les traite d'amoureux ; Ruby lui répond que sa matière l'ennuie et se fait renvoyer, sous les applaudissements des uns et le mépris des autres. Le lendemain, elle refuse d'aller en anglais, puis glisse à l'oreille de Wu Dao, une main sur son torse, qu'elle est Valet. Elina les surprend à vouloir sécher. Ruby s'enfuit sur le vent, perd son cache, revient trop vite et tombe ; Wu Dao la rattrape dans ses bras, son visage contre lui pour cacher l'œil vert : « Tu contrôles le vent. » Elina les laisse filer, pour cette fois. Elle vient d'apprendre par ses tests ADN qu'elle est née en Chine, d'une mère chinoise et d'un père coréen.
+- **9/12 → 12/12 · Elina s'effondre** (Intrigue · Couloirs et infirmerie du lycée de New Bostin) : À peine éloignée, Elina est prise d'une de ses crises de mémoire. Elle s'appuie contre un mur, tente de marcher vers le toit, et s'écroule dans le couloir. Au bruit sourd, Wu Dao et Ruby accourent et la trouvent évanouie, sans une blessure. Wu Dao porte la reine du lycée jusqu'à l'infirmerie ; l'infirmier parle de fatigue, sans y croire lui-même. Dans le couloir, Wu Dao rend à Ruby son cache-œil. Contrôler la météo, alors ? Ruby s'approche, ses deux yeux bicolores et un sourire inquiétant : et si elle le manipulait depuis le début ? Puis elle éclate de rire. Le cours du matin est perdu ; ils partent vers le toit, elle en courant, lui sur l'ombre d'un tigre de l'Oussouri, noir et violet. « Tricheur. » Au détour d'une fenêtre, Ruby s'envole.
+- **11/12 → 13/12 · Axel s'entraîne sur le toit** (Rencontre · Toit du lycée de New Bostin) : Les cours finis, Axel monte seul sur le toit. Shadow boxing : un crochet bloqué, une poussée de télékinésie pour faire reculer l'adversaire imaginaire, son sac qui décolle pour simuler une attaque dans l'angle mort, un coup de pied circulaire pour finir. Il cherche à fondre son pouvoir dans ses coups plutôt qu'à s'en servir comme d'un mur : « c'est pas encore suffisant ». Le 13, Ruby atterrit dans une bourrasque, essoufflée, et Wu Dao enfonce la porte sur son tigre d'ombre avant de le faire disparaître. Axel ne se dit pas dérangé : « Que fais-tu ici ? »
 
 ## Partenaires de scène (messages échangés)
 
+- Ruby : 60
+- Elina : 39
+- Axel : 36
 - Orion : 33
-- Axel : 33
-- Elina : 26
-- Ruby : 18
 - Yugo Kurosagi : 2
+- John : 2
+- Issei : 1
 
 ## Lieux (messages)
 
 - parc : 36
+- salle-de-classe-1 : 26
 - couloir-c : 25
 - entrée : 8
+- infirmerie : 8
 - bureau-du-directeur : 7
