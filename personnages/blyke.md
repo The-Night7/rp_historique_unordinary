@@ -19,6 +19,9 @@ Statuts : vigilantisme, distribution de substances illégales.
 | Niveau | Power | Defense | Recovery | Trick | Speed |
 |---|---|---|---|---|---|
 | 5.0 | 8 | 4 | 4 | 5 | 4 |
+| 5.1 | 8.3 | 4.2 | 4.2 | 5.2 | 4.2 |
+| 5.2 | 8.5 | 4.3 | 5 | 5.5 | 4.3 |
+| 5.4 | 8.7 | 4.3 | 5.2 | 6 | 4 |
 
 ## Après l'attaque de Spectre
 

@@ -4,7 +4,7 @@
 
 227 messages · du 20/10 au 9/12 · 36 scènes
 
-**La fille de la dette** — Debt 6.7 · Status
+**La fille de la dette** — Debt 7.2 · Status
 
 Isaure se bat blessée à la jambe pendant l'attaque et en sort avec un « certain objet ». Elle découvre qui est Arlequin, rejoint le groupe et tombe amoureuse de Beta.
 
@@ -19,6 +19,8 @@ Isaure se bat blessée à la jambe pendant l'attaque et en sort avec un « certa
 | Niveau | Power | Defense | Recovery | Trick | Speed |
 |---|---|---|---|---|---|
 | 6.7 | 6 | 10 | 3 | 6 | 5 |
+| 6.8 | 6 | 10 | 3 | 6 | 5 |
+| 7.2 | 6 | 11 | 5 | 6 | 5 |
 
 ## Sa fiche RP
 

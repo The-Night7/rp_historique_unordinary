@@ -8,12 +8,14 @@
     "capacite": "Debt",
     "nature": "—",
     "stats_par_niveau": [
-      {"niveau": 6.7, "Power": 6, "Defense": 10, "Recovery": 3, "Trick": 6, "Speed": 5}
+      {"niveau": 6.7, "Power": 6, "Defense": 10, "Recovery": 3, "Trick": 6, "Speed": 5},
+      {"niveau": 6.8, "Power": 6, "Defense": 10, "Recovery": 3, "Trick": 6, "Speed": 5},
+      {"niveau": 7.2, "Power": 6, "Defense": 11, "Recovery": 5, "Trick": 6, "Speed": 5}
     ]
   },
   "parcours": {
     "titre": "La fille de la dette",
-    "tag": "Debt 6.7 · Status",
+    "tag": "Debt 7.2 · Status",
     "resume": "Isaure se bat blessée à la jambe pendant l'attaque et en sort avec un « certain objet ». Elle découvre qui est Arlequin, rejoint le groupe et tombe amoureuse de Beta.",
     "reperes": [
       {

@@ -9,7 +9,10 @@
     "nature": "Attaque",
     "note": "Statuts : vigilantisme, distribution de substances illégales.",
     "stats_par_niveau": [
-      {"niveau": 5, "Power": 8, "Defense": 4, "Recovery": 4, "Trick": 5, "Speed": 4}
+      {"niveau": 5, "Power": 8, "Defense": 4, "Recovery": 4, "Trick": 5, "Speed": 4},
+      {"niveau": 5.1, "Power": 8.3, "Defense": 4.2, "Recovery": 4.2, "Trick": 5.2, "Speed": 4.2},
+      {"niveau": 5.2, "Power": 8.5, "Defense": 4.3, "Recovery": 5, "Trick": 5.5, "Speed": 4.3},
+      {"niveau": 5.4, "Power": 8.7, "Defense": 4.3, "Recovery": 5.2, "Trick": 6, "Speed": 4}
     ]
   },
   "parcours": {
