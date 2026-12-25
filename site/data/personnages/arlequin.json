@@ -47,6 +47,16 @@
         "date": "2026-11-01",
         "type": "fight",
         "texte": "Impasse du quartier low-tier : se glisse derrière Marek, Odile, Sibyl et Tiago pendant que Vitalis les affronte."
+      },
+      {
+        "date": "2026-12-14",
+        "type": "fight",
+        "texte": "Zone sans surveillance : laisse les gamins de Vesna se défouler sur elle sans tomber ; Tobias promet qu'ils n'iront pas au dépôt."
+      },
+      {
+        "date": "2026-12-18",
+        "type": "fight",
+        "texte": "Quartier low-tier : met hors d'état les six de Kovac, qui voulaient la livrer à l'homme en manteau noir d'Ember."
       }
     ]
   }

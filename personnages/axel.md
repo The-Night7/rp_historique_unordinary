@@ -1,6 +1,6 @@
 # Axel
 
-42 messages · du 29/11 au 13/12 · 12 scènes
+79 messages · du 29/11 au 21/12 · 22 scènes
 
 ## Événements
 
@@ -10,12 +10,16 @@
 - **5/12 → 7/12 · Ruby rejoint les nouveaux** (Rencontre · Couloir C du lycée de New Bostin) : Ruby mâche, regarde partout sauf devant elle, et percute Axel de plein fouet. Elle s'excuse dix fois, rougit, avoue qu'elle est nouvelle et qu'elle visite au hasard. Les deux garçons l'adoptent sur-le-champ : Ruby Mahoni, 17 ans, en dernière année comme Wu Dao, alors qu'Axel Vaughn, 16 ans, est en deuxième. Un seul de ses yeux est visible, rouge, et elle s'amuse de voir les gens s'interroger : ses mystères, elle les garde. Elle ébouriffe Axel comme un petit frère, Wu Dao le déclare « notre protégé ». Puis Ruby lance une course jusqu'à la salle de maths, le perdant devra un gage. Chacun promet de ne pas utiliser son pouvoir. Wu Dao gagne d'une demi-seconde et la rattrape avant qu'elle ne heurte le mur, et reste là, contre elle, un peu plus longtemps que nécessaire, le cœur qui s'emballe sans qu'il sache pourquoi. Ruby rougit, sourit, et l'entraîne dans la classe.
 - **8/12 → 9/12 · Isaure visite New Bostin** (Rencontre · Salle de classe 3 du lycée de New Bostin) : En uniforme de Rowden, son livre ouvert à la main, Isaure déchiffre les plaques des portes de New Bostin. Toujours pas de toilettes. Elle passe la tête dans une salle ; seul Axel la remarque. Il n'en sait pas plus qu'elle, mais il a une carte, et son professeur est en retard. Elle ne vient pas étudier ici, seulement voir de ses yeux : à Rowden, on ne dit pas grand-chose des autres écoles. Ici, personne ne s'est retourné pour vérifier qui elle était avant de lui répondre. « À Rowden, c'est la première chose qu'on fait. On s'y habitue, c'est ça le pire. » Devant la porte, elle note dans son livre : Axel, New Bostin, une carte, un guide. À rendre. Plus tard, par la vitre de la salle, elle voit qu'Axel est arrivé avant son professeur : un compte de moins à régler.
 - **11/12 → 13/12 · Axel s'entraîne sur le toit** (Rencontre · Toit du lycée de New Bostin) : Les cours finis, Axel monte seul sur le toit. Shadow boxing : un crochet bloqué, une poussée de télékinésie pour faire reculer l'adversaire imaginaire, son sac qui décolle pour simuler une attaque dans l'angle mort, un coup de pied circulaire pour finir. Il cherche à fondre son pouvoir dans ses coups plutôt qu'à s'en servir comme d'un mur : « c'est pas encore suffisant ». Le 13, Ruby atterrit dans une bourrasque, essoufflée, et Wu Dao enfonce la porte sur son tigre d'ombre avant de le faire disparaître. Axel ne se dit pas dérangé : « Que fais-tu ici ? »
+- **14/12 → 21/12 · Sur le toit : le Valet et le roi de New Bostin** (Rencontre · Toit du lycée de New Bostin) : Wu Dao arrive sur le toit sur son tigre d'ombre et cherche Ruby, censée être passée par la fenêtre. Il glisse à Axel ce qu'il a appris : le Valet de New Bostin, c'est elle. Axel n'en revient pas, et lui conseille une routine d'entraînement comme celle que lui a transmise son oncle. Puis Ruby sort de sa cachette, elle a tout écouté, et défie Axel sur-le-champ. Un élève monte chercher le calme et trouve du monde : Sun, 5.7, quatrième année, roi de New Bostin. Wu Dao lui passe un bras autour des épaules, Sun le retire, et observe celle qui est donc le Valet. Elina, rétablie, s'installe dans un coin d'ombre pour regarder le ciel.
+- **15/12 → 16/12 · ★ Axel contre Ruby : l'orage du Valet** (Combat · Toit du lycée de New Bostin) : Une pièce lancée, et le combat commence au moment où elle touche le sol. Axel jette sa veste au visage de Ruby et fonce ; elle prend appui sur son bras pour lui grimper dessus, il la plaque au sol d'une poussée invisible, elle retourne la prise et lui tord le bras. Une feinte à la mâchoire, un vrai coup de pied dans les côtes. Axel répond en faisant voler sa veste dans son dos pour lui couvrir la tête, et enchaîne genou et coude. Mais plus il frappe, plus Ruby rit, et son aura grandit. Elle ôte son cache : l'œil d'émeraude, « on a la même couleur », dit Axel. La pluie tombe. Il lève les flaques en sphères, elle les plaque au sol d'un doigt et le cloue au toit sous les rafales. Il l'attire contre lui dans un champ de force ; elle le fauche d'une jambe, renonce à lui poser le pied sur la tête, puis s'élève dans le vent sous des nuages chargés d'éclairs : « moi sur cette terre, je prends mon pouvoir à cœur pour châtier… » Elle n'achève pas. Elle crache du sang et s'évanouit ; le vent la dépose devant Axel. Trop d'énergie, et trop de douleur ignorée, revenue d'un coup. Wu Dao va chercher Elina dans l'ombre, qui la soigne. Ruby se réveille, le haut blanc taché de rouge, le cache perdu dans le vide. Wu Dao, une larme sur la joue, la porte jusqu'à l'infirmerie sur un ours d'ombre, sa main dans la sienne, et demande qu'on signale l'accident aux professeurs. Ce n'est pas la faute d'Axel, dit-il.
+- **18/12 → 19/12 · Axel chez ses parents** (Lien · Villa des parents d'Axel) : Quatre séances par semaine : pompes, gainage, puis la télékinésie, des objets en suspension, des impulsions contre un matelas, un objet trop lourd tenu quelques secondes de plus. Au salon, ses parents l'interrogent. Il a rencontré Wu Dao et Ruby, l'ambiance est « un peu particulière ». Son père lui rappelle que devenir plus fort, ce n'est pas soulever plus lourd, c'est savoir quand et comment utiliser ce qu'on a. « Ouais… je commence à m'en rendre compte. »
 
 ## Partenaires de scène (messages échangés)
 
-- Wu Dao : 35
-- Ruby : 16
-- Elina : 8
+- Wu Dao : 49
+- Ruby : 34
+- Elina : 16
+- Sun : 12
 - Isaure : 8
 - Yugo Kurosagi : 5
 - Telemachus : 5
@@ -23,8 +27,9 @@
 
 ## Lieux (messages)
 
+- toit : 20
 - couloir-c : 17
+- Axel vs Ruby : 14
 - salle-de-classe-3 : 8
 - entrée : 7
-- bureau-du-directeur : 6
-- toit : 4
+- villa-des-parents-d-axel : 7

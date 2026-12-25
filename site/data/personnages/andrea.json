@@ -1,0 +1,29 @@
+{
+  "nom": "Andrea",
+  "fiche_unodex": {
+    "ecole": "Rowden",
+    "taille": "Inconnue",
+    "type": "Inconnu",
+    "capacite": "Alourdir et alléger des parties de son corps",
+    "nature": "Offensive",
+    "note": "4.3 à son arrivée. Allège son poing puis l'alourdit juste avant l'impact ; puissant mais peu polyvalent, épuisant pour les tendons, faible contre les adversaires rapides ou à distance.",
+    "stats_par_niveau": []
+  },
+  "parcours": {
+    "titre": "La nouvelle au van aménagé",
+    "tag": "Rowden · 4.3",
+    "resume": "Arrivée à Rowden mi-décembre, plus âgée que les autres, après deux ans d'hôpital et un dernier combat qui a mal tourné. Les mains couvertes de cicatrices, elle vit dans un utilitaire qu'elle a aménagé elle-même et se méfie de ceux qui la poussent à se battre pour le titre.",
+    "reperes": [
+      {
+        "date": "2026-12-16",
+        "type": "bond",
+        "texte": "Monte saluer « le roi » sur le toit et tombe sur Isaure ; sandwich partagé, puis fast-food."
+      },
+      {
+        "date": "2026-12-19",
+        "type": "evo",
+        "texte": "Deux heures au gymnase à alléger et alourdir son corps sans bouger."
+      }
+    ]
+  }
+}

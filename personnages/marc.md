@@ -1,6 +1,6 @@
 # Marc
 
-39 messages · du 17/08 au 20/10 · 17 scènes
+58 messages · du 17/08 au 21/12 · 20 scènes
 
 **Le chasseur de données** — Westview · Modes 8.6
 
@@ -41,9 +41,11 @@ Source : https://marcmarquez.vercel.app/
 - **23/08 → 26/08 · ★ Affrontement inter-écoles Agwin vs Westview** (Tournant · Zone Turf Wars) : Les deux écoles se font face à Zone Turf Wars, et la rentrée prend des allures de guerre. Hizo, roi d'Agwin, tient tête à Mitsu ; il quitte le terrain blessé, appuyé sur une canne artisanale, mais debout. Irene, elle, écrase Ice sous une sphère de pression, et Ice, malgré tout, refuse d'abandonner. Beta soigne sans relâche, jusqu'à s'effondrer d'épuisement. Le 26, l'item « FIN AFFRONTEMENT » est consommé : l'affrontement est terminé, mais les rangs ne seront plus les mêmes.
 - **8/09 · Marc défie Kael à la vieille maison** (Combat · Vieille maison, Wellston) : À la vieille maison de Wellston, Marc cherche des 1v1 pour étoffer ses « données ». Kael accepte à contrecœur. Marc note tout : invocation de lames d'ombres, défense basse.
 - **11/09 → 22/09 · ★ Rassemblement inter-écoles** (Tournant · Gymnase de Westview) : Pour la première fois, les quatre proviseurs réunissent tous les élèves sous le même toit, au gymnase de Westview. Trois zones d'entraînement s'ouvrent : combat, théorie, soutien, certains les yeux bandés. Le 17, on s'assoit pour le cours de théorie ; le 22, on passe aux exercices en binômes : Telemachus avec Marc, Lucina avec Ice. Issei, lui, termine la journée à l'infirmerie.
+- **20/12 → 21/12 · Marc et Lucina à la limite de la ville** (Rencontre · Plage et limite de la ville de Westview) : Sur la plage, Marc, 8.7, enchaîne ses formes, Vélocité, Défensif, Offensif, entre deux lignes tracées dans le sable, jusqu'à vider sa jauge. Un coup de vent emporte la page de ses notes. « …Évidemment. » Épuisé, il s'assied sur une pierre à la limite de la ville. Plus loin, Lucina lit les messages de Telemachus et sourit (« quel entêté ») ; sa capacité rechargée, dit-elle, perd en stabilité. Elle tente de contrôler un chat, qui lui résiste, et se tient la tête. Le Scanner de Marc lit sur elle une finesse très haute. Elle le prend pour un espion ; il lève les mains. « Tu serais déjà sous mon contrôle sans t'en rendre compte. » En elle-même, elle a eu peur : tant qu'on la croira Lucina la Manipulatrice, elle ne craint rien. Elle repart vers Wellston, d'un pas pressé.
 
 ## Partenaires de scène (messages échangés)
 
+- Lucina : 19
 - Kael : 18
 - Telemachus : 11
 - Mitsu : 11
@@ -51,13 +53,12 @@ Source : https://marcmarquez.vercel.app/
 - Hizo Vertini : 5
 - Irene : 4
 - Rein : 4
-- Lucina : 3
 
 ## Lieux (messages)
 
+- limite-de-la-ville : 16
 - vieille-maison : 14
-- plage : 6
+- plage : 9
 - mer : 5
 - rue : 5
 - zone-turf-wars : 3
-- Côté Droit : 2

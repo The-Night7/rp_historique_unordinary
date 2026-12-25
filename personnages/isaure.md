@@ -2,7 +2,7 @@
 
 # Isaure
 
-227 messages · du 20/10 au 9/12 · 36 scènes
+253 messages · du 20/10 au 18/12 · 43 scènes
 
 **La fille de la dette** — Debt 7.2 · Status
 
@@ -58,6 +58,7 @@ Source : https://isaure-lazare.vercel.app/
 - 6/11 · Arc : Avoue ses sentiments ; le 7 : « sortir avec une potentielle criminelle ? ».
 - 8/11 · Lien : « Je t'aime » dit à Beta.
 - 6/12 · Évolution : Entraînement d'endurance à la cave : « Aucune nouvelle dette. Rien de rendu. Une journée calme, pour une fois. »
+- 16/12 · Lien : Accueille Andrea, nouvelle de Rowden, sur le toit ; un burger, un trajet, et un nom de plus dans le livre.
 
 ## Événements
 
@@ -71,6 +72,10 @@ Source : https://isaure-lazare.vercel.app/
 - **6/11 → 8/11 · ★ Beta et Isaure se déclarent** (Tournant · Parc de Westview) : Le 6 novembre, Isaure avoue enfin avoir compris sa propre attirance. Le 7, elle ose : « tu serais d'accord de sortir avec une potentielle criminelle ? ». Premier baiser. Le 8, c'est le « je t'aime », sous un pique-nique ravagé par les fourmis.
 - **10/11 → 24/11 · Beta et Isaure : la suite du pique-nique** (Lien · Parc de Rowden) : Le 10 novembre, Isaure dit qu'elle aurait dû garder les plats couverts jusqu'au repas. Beta répond qu'elle ne pouvait pas anticiper : c'est quand même sa faute. Le 13, Isaure propose de n'en blâmer personne et sort la nourriture ; Beta est d'accord. Le 19, elle lui tend sa part (« Bon appétit ! »), que Beta mange le 24.
 - **8/12 → 9/12 · Isaure visite New Bostin** (Rencontre · Salle de classe 3 du lycée de New Bostin) : En uniforme de Rowden, son livre ouvert à la main, Isaure déchiffre les plaques des portes de New Bostin. Toujours pas de toilettes. Elle passe la tête dans une salle ; seul Axel la remarque. Il n'en sait pas plus qu'elle, mais il a une carte, et son professeur est en retard. Elle ne vient pas étudier ici, seulement voir de ses yeux : à Rowden, on ne dit pas grand-chose des autres écoles. Ici, personne ne s'est retourné pour vérifier qui elle était avant de lui répondre. « À Rowden, c'est la première chose qu'on fait. On s'y habitue, c'est ça le pire. » Devant la porte, elle note dans son livre : Axel, New Bostin, une carte, un guide. À rendre. Plus tard, par la vitre de la salle, elle voit qu'Axel est arrivé avant son professeur : un compte de moins à régler.
+- **14/12 · ★ Arlequin et les gamins de Vesna** (Justiciers · Zone sans surveillance) : Six silhouettes dans une ruelle, cinq qui ont pris quelque chose. Arlequin sort son ardoise magique : [RENTREZ CHEZ VOUS. SINON, ON FAIT LES COMPTES.] Jax crépite d'étincelles, Brann se fait peau de pierre, Vesna tend un fil d'aura à hauteur de gorge, Dorso fait trembler le sol, Nell aiguise des lames d'air ; seul Tobias, sans amplificateur, retient les autres. Arlequin ne lève pas les poings, pose deux barres de céréales sur une poubelle et leur laisse cinq minutes. Vesna lui souffle que le type au manteau noir revient demain soir avec une autre dose, et qu'il sait pour « le souci avec le masque ». Pas faim depuis ce matin : c'est le produit, écrit Arlequin, et un cadeau ne se facture pas après. Quand elle s'en va, la peur les reprend : lames, décharges, ondes, fils, charges. Elle encaisse tout sans reculer, rend à Brann exactement son coup, puis le reste d'un seul geste, et attend. Jax s'effondre en larmes (« dis-moi que ça fait mal »), Dorso n'a plus de bras. [REGARDE-MOI, DORSO. JE NE TOMBE PAS. VOUS N'AVEZ RIEN À PROUVER.] Elle laisse une bouteille d'eau à Vesna : [SI IL FAUT, REVENEZ ME VOIR. MÊME SANS RIEN.] Tobias promet que personne n'ira au dépôt demain.
+- **14/12 → 18/12 · Isaure, l'épaule bleue** (École · Appartement d'Isaure, salle de sport de Rowden) : Dimanche, tapis roulé, table poussée : Isaure enchaîne les pas chassés jusqu'à se prendre le pied dans le tapis. [Le tapis : 1, moi : 0.] La cicatrice de la jambe tire quand il fait froid. Le lendemain de la ruelle, l'épaule a viré au bleu sombre ; elle frappe un ballon lesté contre le mur et écrit dans son livre : « Ils ont tous été fatigués avant d'être méchants. » Elle barre la ligne à moitié, et la laisse. Le 18, elle paie une entrée à la salle de sport de Rowden, ralentit sur le tapis là où la balle était passée. « Séance payée, séance faite. »
+- **16/12 → 17/12 · Andrea arrive à Rowden** (Rencontre · Toit et escaliers du lycée de Rowden, fast-food de Rowden) : Emmitouflée jusqu'aux sourcils, une nouvelle monte sur le toit saluer « le roi » : Andrea, 4.3, arrivée dans la semaine après deux ans d'hôpital, les mains couvertes de cicatrices. Isaure, 7.1, n'a « ni la carrure ni la barbe », partage son sandwich et lui donne trois conseils : n'accepte pas de faveur dont tu ne connais pas le prix, ne te bats pas pour amuser la galerie, ne laisse personne croire que tu lui dois quelque chose. Ceux qui la poussent vers un combat pour le titre veulent du spectacle. Andrea alourdit et allège des parties de son corps : un poing léger, puis lourd à l'impact. Une canette de thé glacé plus tard, elles sont quittes. Andrea vit dans un utilitaire qu'elle a aménagé de ses mains, et s'excuse de le montrer ; Isaure, arrivée « avec une bourse et pas grand-chose d'autre », lui répond qu'elle n'a pas à le faire. En voiture vers un fast-food, Andrea retire son manteau, ses cicatrices à nu, pour voir si elle peut lui faire confiance. Elle parle d'une fille de Wellston qui manipulerait le temps ; Isaure s'arrête une demi-seconde, et ne confirme rien. Pourquoi ne pas devenir royale ? Un titre, c'est la promesse de ne rendre de comptes à personne, et Isaure préfère savoir ce qu'elle doit, et à qui. Au retour, la radio parle de « l'affaire du Joker » à Wellston. Le soir, dans le livre, au bas de la colonne : Andrea. « Pour une fois, la page est équilibrée. »
+- **18/12 · ★ Arlequin contre les six de Kovac** (Justiciers · Quartier low-tier) : Une ronde ordinaire, une supérette rackettée, et six hommes de main : Cass et ses chaînes d'aura, Mouche et sa fumée, Rooke aux bras gonflés, Selma et ses éclats de verre, Doyle à la peau de pierre, et Kovac, qui vide une fiole orangée : « Ce masque, Ember le cherche. Le type en manteau noir passe cette nuit derrière le dépôt. Prenez-la. Vivante. » Arlequin encaisse tout, et rend à chacun son dû : Rooke finit dans les palettes, Mouche le bras cassé puis la mâchoire, Kovac le nez brisé d'un coup de casque. Plaquée au mur, chaînes aux poignets, elle écrit : [MOUCHE A BESOIN D'UN MÉDECIN. ARRÊTEZ.] Kovac tente de lui arracher le casque ; Doyle l'arrête : si on la démasque, Ember voudra savoir qui c'est. Elle demande la permission d'écrire. Pourquoi ne pas les avoir tués ? [JE NE FRAPPE JAMAIS LA PREMIÈRE. ET JE N'AIME PAS LAISSER DES GENS PAR TERRE.] Des pas montent au bout de la rue. Pour qu'ils ne passent pas pour des lâches devant l'homme en noir, elle leur propose de les mettre KO : Cass tombe le premier, puis Kovac. Ce n'était personne. Elle repart par l'escalier de secours, l'ardoise fêlée sous le bras. « Ce qu'on dira à Ember, on verra. Mais personne n'a plus envie de t'attendre au coin d'une rue. »
 
 ## Mystères liés
 
@@ -80,7 +85,7 @@ Source : https://isaure-lazare.vercel.app/
 ## Partenaires de scène (messages échangés)
 
 - Beta : 180
-- Telemachus : 51
+- Telemachus : 53
 - Lucina : 24
 - Louis : 20
 - Keito : 19
@@ -90,19 +95,19 @@ Source : https://isaure-lazare.vercel.app/
 
 ## Lieux (messages)
 
-- appart-de-isaure : 72
+- appart-de-isaure : 76
 - colline-de-rowden : 39
 - parc : 38
 - centre-commercial : 27
+- rue : 27
 - plage : 20
-- rue : 16
 
 
 # Isaure sous le masque d'Arlequin
 
 - Image : fille (cdn.tupperbox.app/…/dg8EB-E7Elp31OOl.webp)
 - Capacité : Debt (niveau 6.7). Arlequin garçon (Telemachus) : voir telemachus.md et arlequin.md. Ici : ce qu'Isaure fait sous le masque, du 24 octobre au 3 novembre (Branish : « elle », dettes remboursées ; quartier low-tier : « elle souffle »).
-- 6 scènes, 23 messages
+- 8 scènes, 59 messages
 
 ## Fiche (unodex)
 
@@ -118,12 +123,16 @@ Source : https://isaure-lazare.vercel.app/
 
 - 24/10 · Intrigue : Isaure demande à rejoindre ; elle recevra « le nécessaire ».
 - 1/11 · Combat : Impasse du quartier low-tier : se glisse derrière Marek, Odile, Sibyl et Tiago pendant que Vitalis les affronte.
+- 14/12 · Combat : Zone sans surveillance : laisse les gamins de Vesna se défouler sur elle sans tomber ; Tobias promet qu'ils n'iront pas au dépôt.
+- 18/12 · Combat : Quartier low-tier : met hors d'état les six de Kovac, qui voulaient la livrer à l'homme en manteau noir d'Ember.
 
 ## Événements
 
 - **23/10 → 25/10 · Branish : Vitalis contre des amplifiés et Fury** (Justiciers · Branish) : Le 23 octobre, cinq amplifiés et un membre d'Ember : Vitalis, sans atténuateur cette fois, leur saute dessus. Le 24, elle en assomme ou fait se rendre quatre, et leur dit de détruire leurs amplificateurs. Fury, agent d'Ember aux griffes enflammées, lui entaille le dos et ralentit sa régénération. Vitalis la soupçonne, avec Ember, d'être derrière l'attaque de Westview : « qu'avez-vous fait de Kael et des autres ? » Le 25, c'est un duel de vitesse contre récupération, sous les yeux d'Arlequin.
 - **24/10 · ★ Isaure clone le téléphone de Telemachus et rejoint Arlequin** (Tournant · Messagerie privée) : Sur la plage, Isaure a pris le téléphone de Telemachus pour le sien. Elle l'a cloné, et elle a vu les photos. « Le roi des fées, c'est toi. Je veux in. » Il fait d'abord l'idiot. Puis il lui demande où elle habite. Il la prévient qu'elle recevra « le nécessaire », qu'elle ne devra jamais parler sous le casque, et qu'elle doit supprimer l'échange. « Les Arlequins venaient de devenir un peu plus qu'un mensonge. »
 - **1/11 → 3/11 · Quartier low-tier : Volcan (Ember) contre quatre boostés** (Combat · Quartier low-tier) : Vitalis bat quatre amplifiés : Tiago, Marek, Odile, Sibyl. Volcan, masquée, les exécute pour avoir acheté les amplificateurs : « ils vont en payer chaque gramme ». Vitalis reconnaît ses griffes de feu, « Ember encore », mais pas la même femme qu'avant. Brûlée et ralentie, elle encaisse. Arlequin intervient et dérape sur plusieurs mètres, la tenue noircie.
+- **14/12 · ★ Arlequin et les gamins de Vesna** (Justiciers · Zone sans surveillance) : Six silhouettes dans une ruelle, cinq qui ont pris quelque chose. Arlequin sort son ardoise magique : [RENTREZ CHEZ VOUS. SINON, ON FAIT LES COMPTES.] Jax crépite d'étincelles, Brann se fait peau de pierre, Vesna tend un fil d'aura à hauteur de gorge, Dorso fait trembler le sol, Nell aiguise des lames d'air ; seul Tobias, sans amplificateur, retient les autres. Arlequin ne lève pas les poings, pose deux barres de céréales sur une poubelle et leur laisse cinq minutes. Vesna lui souffle que le type au manteau noir revient demain soir avec une autre dose, et qu'il sait pour « le souci avec le masque ». Pas faim depuis ce matin : c'est le produit, écrit Arlequin, et un cadeau ne se facture pas après. Quand elle s'en va, la peur les reprend : lames, décharges, ondes, fils, charges. Elle encaisse tout sans reculer, rend à Brann exactement son coup, puis le reste d'un seul geste, et attend. Jax s'effondre en larmes (« dis-moi que ça fait mal »), Dorso n'a plus de bras. [REGARDE-MOI, DORSO. JE NE TOMBE PAS. VOUS N'AVEZ RIEN À PROUVER.] Elle laisse une bouteille d'eau à Vesna : [SI IL FAUT, REVENEZ ME VOIR. MÊME SANS RIEN.] Tobias promet que personne n'ira au dépôt demain.
+- **18/12 · ★ Arlequin contre les six de Kovac** (Justiciers · Quartier low-tier) : Une ronde ordinaire, une supérette rackettée, et six hommes de main : Cass et ses chaînes d'aura, Mouche et sa fumée, Rooke aux bras gonflés, Selma et ses éclats de verre, Doyle à la peau de pierre, et Kovac, qui vide une fiole orangée : « Ce masque, Ember le cherche. Le type en manteau noir passe cette nuit derrière le dépôt. Prenez-la. Vivante. » Arlequin encaisse tout, et rend à chacun son dû : Rooke finit dans les palettes, Mouche le bras cassé puis la mâchoire, Kovac le nez brisé d'un coup de casque. Plaquée au mur, chaînes aux poignets, elle écrit : [MOUCHE A BESOIN D'UN MÉDECIN. ARRÊTEZ.] Kovac tente de lui arracher le casque ; Doyle l'arrête : si on la démasque, Ember voudra savoir qui c'est. Elle demande la permission d'écrire. Pourquoi ne pas les avoir tués ? [JE NE FRAPPE JAMAIS LA PREMIÈRE. ET JE N'AIME PAS LAISSER DES GENS PAR TERRE.] Des pas montent au bout de la rue. Pour qu'ils ne passent pas pour des lâches devant l'homme en noir, elle leur propose de les mettre KO : Cass tombe le premier, puis Kovac. Ce n'était personne. Elle repart par l'escalier de secours, l'ardoise fêlée sous le bras. « Ce qu'on dira à Ember, on verra. Mais personne n'a plus envie de t'attendre au coin d'une rue. »
 
 ## Partenaires de scène (scènes en commun)
 
@@ -136,5 +145,6 @@ Source : https://isaure-lazare.vercel.app/
 
 ## Lieux (scènes)
 
-- quartier-low-tier : 4
+- quartier-low-tier : 5
 - branish : 2
+- zone-sans-surveillance : 1

@@ -1,6 +1,6 @@
 # John
 
-36 messages · du 20/10 au 13/12 · 15 scènes
+39 messages · du 20/10 au 21/12 · 17 scènes
 
 **Le copieur qui a vu venir** — Détection · Aura Manipulation 7.5
 
@@ -69,8 +69,8 @@ John connaissait les masqués (ils avaient déjà tenté d'enlever Sera) et sait
 ## Lieux (messages)
 
 - rue : 17
-- cours-arriere : 7
-- salle-de-recharge : 4
+- cours-arriere : 8
+- salle-de-recharge : 6
 - hopital-de-westview : 3
 - parc : 2
 - entrée-du-lycée : 1

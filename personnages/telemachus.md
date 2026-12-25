@@ -1,6 +1,6 @@
 # Telemachus
 
-382 messages · du 17/08 au 13/12 · 104 scènes
+397 messages · du 17/08 au 21/12 · 110 scènes
 
 **Le roi copieur, piqué par son frère** — Westview · Roi · Meta
 
@@ -82,6 +82,8 @@ Aura Deity (aura jaune). Niveau actuel 6.3 = (potentiel 9.5 × maîtrise 6.6) / 
 - 26/11 · Intrigue : Au bureau de Wellston, apprend qu'un homme à la voix calme a appelé pour savoir où vont les témoins de Westview.
 - 3/12 · Évolution : Passe le premier dans la machine d'Orrin : recharge réglée à 50 %, auxquels s'ajoutent les 10–20 % qu'il avait forcés seul (60–70 % au total).
 - 6/12 · Évolution : Médite seul chez lui pour apprendre à tenir son flux d'énergie sans qu'il lui échappe.
+- 14/12 · Évolution : Le bouchon laissé par l'aiguille est fissuré de partout ; il refuse encore de sauter le 18.
+- 20/12 · Intrigue : Assomme Aris d'un coup de casque, lui injecte un sédatif et le livre à Orrin, en prétendant que Lucina l'a aidé.
 
 ## Événements
 
@@ -109,6 +111,8 @@ Aura Deity (aura jaune). Niveau actuel 6.3 = (potentiel 9.5 × maîtrise 6.6) / 
 - **26/11 · Byron rassure Telemachus au bureau de Wellston** (Intrigue · Bureau de Wellston) : Byron apporte un café noir à Telemachus, propose de faire surveiller sa moto par l'agent de faction et lui confirme qu'il n'y a rien à son nom : ni plainte, ni signalement, ni fiche de disparition. Rien d'officiel, donc, mais il faut garder l'œil ouvert. Telemachus attend les premiers chiffres du docteur : le sang est rapide, le frottis part au laboratoire et ne reviendra pas aujourd'hui. Il note qu'il a senti une pression derrière lui, sans bruit de pas, juste avant la brûlure. La réceptionniste, interrogée, dit que personne n'a demandé après lui, mais qu'un homme à la voix calme a appelé la veille pour savoir si le bâtiment recevait des témoins de Westview sans rendez-vous, avant de raccrocher sans donner son nom. Telemachus laisse son numéro. Byron fait vérifier l'origine de la ligne ; la première lecture partielle des résultats lui sera remise le lendemain.
 - **30/11 → 3/12 · ★ Le prix d'Orrin : des hauts niveaux** (Intrigue · Base Spectre de Wellston) : Le 30 novembre, Orrin pose enfin son prix. Il lui faut des hauts niveaux pour un projet, « au moins un ou deux » avant la prochaine recharge ; qu'on les désactive en route, peu lui importe. Telemachus, le sourire immobile, résume : les ramener sans leurs capacités ? « C'est bien ça. » Lucina ne refuse pas, mais prévient qu'à son niveau actuel sa capacité ne vaut plus rien : affronter un haut niveau, ce serait du suicide. Kael, lui-même haut niveau avant l'attaque, commence à demander pourquoi, puis comprend tout seul, et ce qu'il comprend n'a rien de rassurant : avec ce qu'il réclame, Orrin pourrait se bâtir une armée de hauts niveaux à sa main. Le 3 décembre, Orrin programme la machine. Telemachus passe le premier, réglé à 50 % de sa capacité, deux fois le quart habituel. Il en ressort songeur, et remercie poliment.
 - **7/12 → 8/12 · Recharge de Lucina, Kael et Rein** (Intrigue · Base Spectre de Wellston) : Telemachus rappelle les autres dans la salle de recharge. Lucina s'installe après lui, Kael attend son tour, et Rein, absente de la scène, passe aussi. Chacun leur tour, Orrin les branche ; une demi-heure plus tard, ils reprennent conscience, la capacité revenue à la moitié : Rein 4.9 ramenée à 2.5, Lucina 5.4 à 2.7, Kael 5.3 à 2.7. « Bien. Maintenant que ça c'est fait, je compte sur vous pour me ramener d'autres hauts niveaux. » Kael ne fait pas de vague, « oui m'sieur », et repart la tête dans les nuages. Lucina va vers Telemachus : « Ça va, Machus ? » Il lui sourit. Tout va bien, dit-il, et il acquiesce à Orrin. Le lendemain, les yeux de Lucina se mettent à briller, et Telemachus entend sa voix dans sa tête : ça fait du bien de se sentir un peu plus proche de sa puissance, « même si on en reste loin ».
+- **14/12 → 18/12 · Telemachus et le bouchon fissuré** (Intrigue · Chez Telemachus) : Porte verrouillée, en tailleur, Telemachus cale ses pulsations sur son souffle et, toutes les trois expirations, en glisse une plus lourde dans la brèche. La douleur lui remonte dans les avant-bras ; la fêlure se ramifie et un filet d'aura plus épais passe de l'autre côté. Le bouchon tient, fissuré de partout « comme une vitre qui attend son dernier coup ». Le 18, il tente un flux continu : le bouchon grince et tient, une fissure minuscule de plus. « Une séance, peut-être deux, hein. Bravo, Mac. Prophète. »
+- **20/12 → 21/12 · ★ Telemachus livre Aris à Orrin** (Intrigue · Vieille maison de Wellston, base Spectre de Wellston) : Par message, Telemachus rassure Lucina : il a fait ce qu'il fallait pour Orrin, on récupérera sa capacité. Devant une vieille maison de Wellston, Aris, haut niveau d'après son dossier scolaire, attend quelqu'un, le pied posé sur une marque au sol. Telemachus fait mine d'ôter son casque de moto et l'en frappe à la tempe. Il lui lie poignets et chevilles, lui injecte un sédatif, photographie la marque sous deux angles, et l'emmène à moto comme un ami épuisé. Dans la salle de recharge, il le dépose devant Orrin : « La mission est terminée. Lucina m'a aidé, sans elle ça n'aurait pas été aussi propre. » C'est faux. Lucina arrive de Westview ; il la remercie « pour tout à l'heure », et pense : joue le jeu.
 
 ## Mystères liés
 
@@ -119,20 +123,20 @@ Aura Deity (aura jaune). Niveau actuel 6.3 = (potentiel 9.5 × maîtrise 6.6) / 
 
 ## Partenaires de scène (messages échangés)
 
-- Lucina : 86
+- Lucina : 92
 - Beta : 69
 - Isaure : 51
 - Keito : 43
 - Ice : 40
 - Mitsu : 38
-- Kael : 32
+- Kael : 33
 - Kaïra : 25
 
 ## Lieux (messages)
 
 - toit : 51
-- salle-de-recharge : 42
-- chez-telemachus : 34
+- salle-de-recharge : 44
+- chez-telemachus : 38
 - plage : 30
 - zone-turf-wars : 30
 - bureau-wellston : 29

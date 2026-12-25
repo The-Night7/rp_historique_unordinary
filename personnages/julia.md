@@ -1,6 +1,6 @@
 # Julia
 
-134 messages · du 12/08 au 10/11 · 39 scènes
+135 messages · du 12/08 au 21/12 · 40 scènes
 
 **Télépathe discrète** — Wellston · Mental · Telepathy 4.4 → 4.5
 
@@ -48,7 +48,7 @@ Julia protège plus qu'elle ne combat. Durant la randonnée, elle est presque no
 
 - Louis : 41
 - Leonie : 37
-- Soren : 32
+- Soren : 33
 - Mitsu : 26
 - Lucina : 17
 - Hizo Vertini : 15

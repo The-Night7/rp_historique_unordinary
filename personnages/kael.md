@@ -1,6 +1,6 @@
 # Kael
 
-152 messages · du 25/08 au 7/12 · 54 scènes
+153 messages · du 25/08 au 21/12 · 55 scènes
 
 **Le neutre aux lames sombres, enlevé** — Wellston · Creation · Dark Blades 5.2 → 5.3
 

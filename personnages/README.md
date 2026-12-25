@@ -4,57 +4,65 @@ Un fichier lisible par personnage, généré à partir des données du site (`si
 
 | Personnage | Messages |
 |---|---|
-| [Telemachus](telemachus.md) | 382 |
+| [Telemachus](telemachus.md) | 397 |
 | [Beta](beta.md) | 362 |
-| [Lucina](lucina.md) | 292 |
+| [Lucina](lucina.md) | 309 |
 | [Ice](ice.md) | 269 |
-| [Louis](louis.md) | 240 |
-| [Isaure](isaure.md) | 227 |
+| [Isaure](isaure.md) | 253 |
+| [Louis](louis.md) | 248 |
 | [Kaïra](kaira.md) | 190 |
 | [Mitsu](mitsu.md) | 165 |
-| [Kael](kael.md) | 152 |
-| [Julia](julia.md) | 134 |
-| [Wu Dao](wu-dao.md) | 118 |
+| [Kael](kael.md) | 153 |
+| [Julia](julia.md) | 135 |
+| [Arlequin](arlequin.md) | 129 |
+| [Wu Dao](wu-dao.md) | 128 |
 | [Hizo Vertini](hizo-vertini.md) | 113 |
 | [Irene](irene.md) | 106 |
 | [Leonie](leonie.md) | 102 |
-| [Arlequin](arlequin.md) | 93 |
 | [Byron](byron.md) | 91 |
 | [Soren](soren.md) | 82 |
+| [Axel](axel.md) | 79 |
 | [Laura](laura.md) | 73 |
+| [Ruby](ruby.md) | 65 |
+| [Blyke](blyke.md) | 60 |
 | [Marie](marie.md) | 59 |
 | [Volcan](volcan.md) | 59 |
 | [Vitalis](vitalis.md) | 59 |
-| [Blyke](blyke.md) | 58 |
+| [Marc](marc.md) | 58 |
 | [Keito](keito.md) | 56 |
 | [Power](power.md) | 54 |
-| [Ruby](ruby.md) | 54 |
 | [Marou](marou.md) | 47 |
-| [Axel](axel.md) | 42 |
 | [Kaito Vance](kaito-vance.md) | 41 |
 | [Morgane](morgane.md) | 40 |
-| [Marc](marc.md) | 39 |
+| [John](john.md) | 39 |
+| [Elina](elina.md) | 38 |
 | [Void](void.md) | 37 |
 | [Silvio](silvio.md) | 37 |
 | [Silas](silas.md) | 36 |
-| [John](john.md) | 36 |
-| [Elina](elina.md) | 35 |
 | [Orion](orion.md) | 33 |
 | [Rocco](rocco.md) | 27 |
+| [Orrin](orrin.md) | 27 |
 | [Issei](issei.md) | 26 |
 | [Le Pinceau](le-pinceau.md) | 26 |
 | [Isen](isen.md) | 26 |
-| [Orrin](orrin.md) | 26 |
 | [Elizabeth Shaw](elizabeth-shaw.md) | 25 |
 | [Ilya](ilya.md) | 25 |
 | [Mara](mara.md) | 25 |
+| [Rooke](rooke.md) | 25 |
+| [Selma](selma.md) | 25 |
+| [Doyle](doyle.md) | 25 |
+| [Kovac](kovac.md) | 25 |
 | [Rein](rein.md) | 24 |
 | [Elias](elias.md) | 24 |
+| [Cass](cass.md) | 23 |
+| [Andrea](andrea.md) | 22 |
+| [Mouche](mouche.md) | 20 |
 | [Garance](garance.md) | 19 |
 | [Ramlethal Valentine](ramlethal-valentine.md) | 16 |
 | [Arlo](arlo.md) | 15 |
 | [Tobias](tobias.md) | 15 |
 | [Sibyl](sibyl.md) | 15 |
+| [Skaði](ska-i.md) | 14 |
 | [Kuyo](kuyo.md) | 13 |
 | [Tiago](tiago.md) | 13 |
 | [Magalie](magalie.md) | 12 |
@@ -62,6 +70,7 @@ Un fichier lisible par personnage, généré à partir des données du site (`si
 | [Thomas](thomas.md) | 11 |
 | [Adrien](adrien.md) | 11 |
 | [Liam](liam.md) | 11 |
+| [Aris](aris.md) | 11 |
 | [Cynthia](cynthia.md) | 10 |
 | [Arin](arin.md) | 10 |
 | [Narta](narta.md) | 10 |
@@ -80,7 +89,6 @@ Un fichier lisible par personnage, généré à partir des données du site (`si
 | [Lighter](lighter.md) | 7 |
 | [Rex](rex.md) | 7 |
 | [Raddix](raddix.md) | 7 |
-| [Skaði](ska-i.md) | 6 |
 | [Bastien](bastien.md) | 6 |
 | [Casino](casino.md) | 6 |
 | [Terrence](terrence.md) | 6 |
@@ -88,6 +96,7 @@ Un fichier lisible par personnage, généré à partir des données du site (`si
 | [Fice](fice.md) | 5 |
 | [Lance](lance.md) | 5 |
 | [Lennon](lennon.md) | 5 |
+| [Sun](sun.md) | 5 |
 | [Keesh](keesh.md) | 4 |
 | [Coca](coca.md) | 4 |
 | [Ablaze](ablaze.md) | 4 |

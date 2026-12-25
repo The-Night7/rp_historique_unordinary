@@ -1,6 +1,6 @@
 # Ruby
 
-54 messages · du 4/12 au 13/12 · 14 scènes
+65 messages · du 4/12 au 20/12 · 19 scènes
 
 ## Événements
 
@@ -9,12 +9,15 @@
 - **8/12 → 9/12 · Wu Dao et Ruby : l'œil émeraude** (Lien · Salle de classe 1 du lycée de New Bostin) : Premier cours, premières présentations : Wu Dao Sung, venu de Chine apprendre la langue et la culture ; Ruby, qui garde sa nationalité pour elle. Ils prennent les deux tables près de la fenêtre. Ruby s'ennuie et lui pince la taille ; Wu Dao sursaute, le professeur l'envoie au tableau, et il résout l'exercice sans un pli. Pour son gage, il demande l'œil. Ruby prend un ton glacial (« je devrais t'exécuter après ça »), puis éclate de rire et soulève son cache : un œil d'émeraude sombre, et Wu Dao en reste muet. Quand cet œil est découvert, son pouvoir s'active. Le professeur les traite d'amoureux ; Ruby lui répond que sa matière l'ennuie et se fait renvoyer, sous les applaudissements des uns et le mépris des autres. Le lendemain, elle refuse d'aller en anglais, puis glisse à l'oreille de Wu Dao, une main sur son torse, qu'elle est Valet. Elina les surprend à vouloir sécher. Ruby s'enfuit sur le vent, perd son cache, revient trop vite et tombe ; Wu Dao la rattrape dans ses bras, son visage contre lui pour cacher l'œil vert : « Tu contrôles le vent. » Elina les laisse filer, pour cette fois. Elle vient d'apprendre par ses tests ADN qu'elle est née en Chine, d'une mère chinoise et d'un père coréen.
 - **9/12 → 12/12 · Elina s'effondre** (Intrigue · Couloirs et infirmerie du lycée de New Bostin) : À peine éloignée, Elina est prise d'une de ses crises de mémoire. Elle s'appuie contre un mur, tente de marcher vers le toit, et s'écroule dans le couloir. Au bruit sourd, Wu Dao et Ruby accourent et la trouvent évanouie, sans une blessure. Wu Dao porte la reine du lycée jusqu'à l'infirmerie ; l'infirmier parle de fatigue, sans y croire lui-même. Dans le couloir, Wu Dao rend à Ruby son cache-œil. Contrôler la météo, alors ? Ruby s'approche, ses deux yeux bicolores et un sourire inquiétant : et si elle le manipulait depuis le début ? Puis elle éclate de rire. Le cours du matin est perdu ; ils partent vers le toit, elle en courant, lui sur l'ombre d'un tigre de l'Oussouri, noir et violet. « Tricheur. » Au détour d'une fenêtre, Ruby s'envole.
 - **11/12 → 13/12 · Axel s'entraîne sur le toit** (Rencontre · Toit du lycée de New Bostin) : Les cours finis, Axel monte seul sur le toit. Shadow boxing : un crochet bloqué, une poussée de télékinésie pour faire reculer l'adversaire imaginaire, son sac qui décolle pour simuler une attaque dans l'angle mort, un coup de pied circulaire pour finir. Il cherche à fondre son pouvoir dans ses coups plutôt qu'à s'en servir comme d'un mur : « c'est pas encore suffisant ». Le 13, Ruby atterrit dans une bourrasque, essoufflée, et Wu Dao enfonce la porte sur son tigre d'ombre avant de le faire disparaître. Axel ne se dit pas dérangé : « Que fais-tu ici ? »
+- **14/12 → 21/12 · Sur le toit : le Valet et le roi de New Bostin** (Rencontre · Toit du lycée de New Bostin) : Wu Dao arrive sur le toit sur son tigre d'ombre et cherche Ruby, censée être passée par la fenêtre. Il glisse à Axel ce qu'il a appris : le Valet de New Bostin, c'est elle. Axel n'en revient pas, et lui conseille une routine d'entraînement comme celle que lui a transmise son oncle. Puis Ruby sort de sa cachette, elle a tout écouté, et défie Axel sur-le-champ. Un élève monte chercher le calme et trouve du monde : Sun, 5.7, quatrième année, roi de New Bostin. Wu Dao lui passe un bras autour des épaules, Sun le retire, et observe celle qui est donc le Valet. Elina, rétablie, s'installe dans un coin d'ombre pour regarder le ciel.
+- **15/12 → 16/12 · ★ Axel contre Ruby : l'orage du Valet** (Combat · Toit du lycée de New Bostin) : Une pièce lancée, et le combat commence au moment où elle touche le sol. Axel jette sa veste au visage de Ruby et fonce ; elle prend appui sur son bras pour lui grimper dessus, il la plaque au sol d'une poussée invisible, elle retourne la prise et lui tord le bras. Une feinte à la mâchoire, un vrai coup de pied dans les côtes. Axel répond en faisant voler sa veste dans son dos pour lui couvrir la tête, et enchaîne genou et coude. Mais plus il frappe, plus Ruby rit, et son aura grandit. Elle ôte son cache : l'œil d'émeraude, « on a la même couleur », dit Axel. La pluie tombe. Il lève les flaques en sphères, elle les plaque au sol d'un doigt et le cloue au toit sous les rafales. Il l'attire contre lui dans un champ de force ; elle le fauche d'une jambe, renonce à lui poser le pied sur la tête, puis s'élève dans le vent sous des nuages chargés d'éclairs : « moi sur cette terre, je prends mon pouvoir à cœur pour châtier… » Elle n'achève pas. Elle crache du sang et s'évanouit ; le vent la dépose devant Axel. Trop d'énergie, et trop de douleur ignorée, revenue d'un coup. Wu Dao va chercher Elina dans l'ombre, qui la soigne. Ruby se réveille, le haut blanc taché de rouge, le cache perdu dans le vide. Wu Dao, une larme sur la joue, la porte jusqu'à l'infirmerie sur un ours d'ombre, sa main dans la sienne, et demande qu'on signale l'accident aux professeurs. Ce n'est pas la faute d'Axel, dit-il.
 
 ## Partenaires de scène (messages échangés)
 
-- Wu Dao : 53
-- Axel : 17
-- Elina : 11
+- Wu Dao : 58
+- Axel : 28
+- Elina : 12
+- Sun : 4
 - John : 2
 - Issei : 1
 
@@ -22,7 +25,7 @@
 
 - salle-de-classe-1 : 25
 - couloir-c : 17
+- toit : 7
 - infirmerie : 6
+- Axel vs Ruby : 6
 - couloir-b : 3
-- toit : 2
-- entrée : 1

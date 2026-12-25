@@ -1,6 +1,6 @@
 # Blyke
 
-58 messages · du 20/10 au 13/12 · 11 scènes
+60 messages · du 20/10 au 18/12 · 12 scènes
 
 **Le roi qui veut apprendre le contrôle** — Wellston · Roi
 
@@ -46,6 +46,7 @@ Statuts : vigilantisme, distribution de substances illégales.
 - **5/12 → 8/12 · Blyke, le cahier des défaites** (École · Chambre d'Isen et Blyke, internat de Wellston) : Avant Lovun, Blyke s'entraînait déjà au contrôle dans sa chambre, en prenant soin de ne pas toucher au côté d'Isen : huit lueurs au bout des doigts, tenues sans grossir, parce qu'« un roi qui sait seulement frapper fort, Wellston en a déjà eu un ». Après Brims, le mollet brûlé, il ressort un vieux cahier et y écrit ce que l'autre a lu en lui : j'ouvre toujours à distance, j'esquive toujours du même côté, je m'énerve, vite. Il souligne la dernière ligne au lieu de la rayer, et range le cahier sous le sweat roussi. Les soirs suivants, il travaille ses défauts un par un : esquiver du mauvais côté avec des boulettes de papier, avancer au lieu de tirer face à un oreiller. Une boulette de trop le fait exploser contre l'armoire ; il ajoute une quatrième ligne, « respirer avant de tirer », et cache l'éraflure sous une affiche. La colère, il le sait, ne se travaillera pas seul dans une chambre : « il faudra un vrai adversaire pour ça ».
 - **6/12 · ★ Brims : l'homme d'Ember réclame ses fioles** (Combat · Lovun (toits)) : Trois toits plus au sud, un arc électrique s'abat là où Nobody allait se poser. Combinaison noire, capuche, masque strié d'orange, gants noirs, emblème de flamme sur la veste : Brims, 6.0, un « + » à côté de chaque chiffre. Ces fioles, dit-il, c'est eux qui les avaient confiées au vendeur, et il veut un nom et une école. Ses mains crachent de l'électricité, puis s'allongent en griffes de feu. Deux capacités, pense Blyke, c'est quoi ce délire. Les griffes roussissent sa manche ; une salve rouge lui déchire le flanc, et la peau se referme sous ses yeux. « De l'énergie pure, qui frappe au lieu de brûler. T'as pas un pouvoir de gamin de quartier. » Plus rapide, plus solide, et il guérit : Nobody comprend qu'il ne fait pas le poids. Les griffes lui lacèrent le mollet ; il se sert d'une explosion à bout portant pour basculer dans la rue plutôt que vers le ciel, et s'enfuit en boitant. Brims ne le suit pas. Il glisse dans sa poche un lambeau de sweat gris roussi, taché de sang. « Cours, petit. Soigne ta jambe. On se reverra, et ce jour-là, tu me rembourseras les trois fioles. » Au loin, une sirène commence enfin à monter.
 - **8/12 → 13/12 · Blyke et John : la couronne de trop** (École · Cour arrière du lycée de Wellston) : Adossé au mur de la cour arrière, Blyke lit trois fois le même paragraphe, ses notes de défaite pliées en marque-page. John passe : il fait un combat de regard avec son livre ? Blyke cache la couverture. Il a la tête ailleurs : le titre, tout le monde qui attend qu'il sache déjà quoi faire. {Et c'est toi qui me l'as refilé.} John hausse les épaules : il n'était pas fait pour être roi, Blyke, Remi et Isen s'en sortiront mieux ; lui, sans sa capacité, devra faire profil bas. Blyke se lève, plus grand d'un coup : il n'a pas besoin de sa bénédiction, il fera mieux, et qu'il laisse Isen en dehors de ça. John ne voit pas où est l'attaque. « Je vais gérer. À ma façon. »
+- **18/12 · Blyke, le roi transpire** (École · Salle de sport de Wellston) : Les élèves se figent quand Blyke entre. « Faites comme si j'étais pas là. » Tractions, mâchoire serrée : roi ou pas, s'il se ramollit, le premier qui le défiera le remettra à sa place. En partant : « Rangez les haltères. C'est pas parce qu'y a un nouveau roi que le ménage se fait tout seul. »
 
 ## Partenaires de scène (messages échangés)
 
@@ -65,3 +66,4 @@ Statuts : vigilantisme, distribution de substances illégales.
 - centre-ville : 9
 - cours-arriere : 7
 - plage : 2
+- salle-de-sport : 2
