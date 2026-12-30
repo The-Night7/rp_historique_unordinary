@@ -49,5 +49,9 @@
     "effet": "Niveau divisé, blessée par lasers",
     "statut": "complète",
     "recuperation": "Non désactivée : capacité retrouvée ; sort de l'hôpital le 23 oct."
-  }
+  },
+  "niveaux_dates": [
+    {"date": "2026-10-22", "niveau": 3.5},
+    {"date": "2026-12-24", "niveau": 3.7}
+  ]
 }

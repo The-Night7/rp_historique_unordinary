@@ -19,6 +19,11 @@ Soren n'aime pas les foules mais explore : Wellston, Rowden, Agwin.
 | 4.8 | 5 | 3 | 2 | 7 | 5 |
 | 4.9 | 5 | 3 | 2 | 7 | 5 |
 
+## Level up datés
+
+- 6/09 : 4.9
+- 24/12 : 5.0
+
 ## Repères de parcours
 
 - 18/08 · Lien : Premier jour avec Julia.

@@ -18,6 +18,10 @@ Reine d'Agwin, niveau divin 7.4, Irene domine physiquement et diplomatiquement. 
 |---|---|---|---|---|---|
 | 7.4 | 7 | 12 | 4 | 9 | 3 |
 
+## Level up datés
+
+- 28/12 : 7.5
+
 ## Repères de parcours
 
 - 23/08 · Combat : Écrase Ice dans l'affrontement inter-écoles.

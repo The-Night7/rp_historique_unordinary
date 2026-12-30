@@ -141,5 +141,9 @@
       "quand": "une nuit, quartier low-tier",
       "texte": "Marek, Odile, Sibyl et Tiago occupent une ruelle. Sur un autre toit, Arlequin attend, « prête à descendre au premier mouvement ». Vitalis leur propose de se rendre ; Arlequin atterrit derrière le groupe. Le combat ne fait que commencer."
     }
+  ],
+  "niveaux_dates": [
+    {"date": "2026-11-03", "niveau": 6.8},
+    {"date": "2026-12-24", "niveau": 7.6}
   ]
 }

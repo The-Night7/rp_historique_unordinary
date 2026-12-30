@@ -15,6 +15,11 @@
 | 1.4 | 1 | 1 | 1 | 2 | 1 |
 | 1.6 | 1 | 1 | 1 | 2 | 1 |
 
+## Level up datés
+
+- 30/09 : 1.5
+- 2/10 : 1.6
+
 ## Sa fiche RP
 
 - **Identité** : Ramlethal Valentine, 16 ans, Agwin. Niveau 1.4 (Low Tier), potentiel 5.7, aura vert jade.

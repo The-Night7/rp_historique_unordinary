@@ -27,6 +27,12 @@ Frappée, possédée, puis blessée au flanc dans l'attaque : Kaïra passe de 1.
 - Capacité : **complète**
 - Récupération : « Peu de puissance revenir » à 21:29 le 21 oct.
 
+## Level up datés
+
+- 27/08 : 1.9
+- 2/10 : 2.0
+- 21/10 : 2.1
+
 ## Repères de parcours
 
 - 16/08 · Combat : Battue par Power.

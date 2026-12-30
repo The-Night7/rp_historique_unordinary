@@ -29,5 +29,8 @@
       {"date": "2026-12-30", "type": "evo", "texte": "Entraîne sa télépathie sur Blyke, volontaire, dans un couloir de Wellston."}
     ]
   },
-  "apres_attaque": {"effet": "Niveau divisé", "statut": "complète", "recuperation": "Non désactivée : capacité retrouvée"}
+  "apres_attaque": {"effet": "Niveau divisé", "statut": "complète", "recuperation": "Non désactivée : capacité retrouvée"},
+  "niveaux_dates": [
+    {"date": "2026-09-30", "niveau": 4.5}
+  ]
 }

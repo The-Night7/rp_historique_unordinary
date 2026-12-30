@@ -22,6 +22,11 @@ Isaure se bat blessée à la jambe pendant l'attaque et en sort avec un « certa
 | 6.8 | 6 | 10 | 3 | 6 | 5 |
 | 7.2 | 6 | 11 | 5 | 6 | 5 |
 
+## Level up datés
+
+- 3/11 : 6.8
+- 24/12 : 7.6
+
 ## Sa fiche RP
 
 - **Identité** : Isaure Lazare, 17 ans, Rowden, God Tier 6.7, potentiel Exo-god 9.9. Devise : « Elle rend toujours ce qu'on lui donne. »

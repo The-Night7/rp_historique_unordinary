@@ -19,6 +19,10 @@ Ice crée glace et pics. Son arc est celui d'une combattante qui perd — contre
 | 5.5 | 5 | 7 | 6 | 4 | 3 |
 | 5.6 | 5 | 7 | 6 | 4 | 3 |
 
+## Level up datés
+
+- 2/10 : 5.6
+
 ## Repères de parcours
 
 - 22/08 · Combat : Plante un pic de glace dans l'épaule de Mitsu.

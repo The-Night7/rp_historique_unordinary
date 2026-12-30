@@ -45,5 +45,9 @@
         "texte": "Lignée High Tier : père CEO God Tier (6.6), mère maîtresse d'un pouvoir de destruction (5.8). Enfance rythmée par des duels organisés par ses parents contre d'autres enfants de la haute société. Cette pression et les humiliations des échecs font naître sa rage et son mépris des plus faibles. À Westview, elle reproduit la hiérarchie familiale."
       }
     ]
-  }
+  },
+  "niveaux_dates": [
+    {"date": "2026-10-02", "niveau": 4.9},
+    {"date": "2026-12-02", "niveau": 5.0}
+  ]
 }

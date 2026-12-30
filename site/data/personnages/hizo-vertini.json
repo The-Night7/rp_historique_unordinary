@@ -76,5 +76,8 @@
     {"date": "2026-10-21", "min": 0, "max": 0, "texte": "Injecté par Liam"},
     {"date": "2026-10-22", "min": 0, "max": 0, "texte": "Capacité inactivable"},
     {"date": "2026-11-02", "min": 0, "max": 0, "texte": "Toujours rien"}
+  ],
+  "niveaux_dates": [
+    {"date": "2026-08-27", "niveau": 4.9}
   ]
 }

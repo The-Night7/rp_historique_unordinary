@@ -32,5 +32,8 @@
       {"date": "2026-10-18", "type": "evo", "texte": "Passe 5.6 après avoir digéré sa défaite sur le toit."},
       {"date": "2026-10-30", "type": "bond", "texte": "Complicité totale avec Lucina."}
     ]
-  }
+  },
+  "niveaux_dates": [
+    {"date": "2026-10-02", "niveau": 5.6}
+  ]
 }

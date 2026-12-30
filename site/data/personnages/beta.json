@@ -66,5 +66,10 @@
     "effet": "Niveau divisé (3.3)",
     "statut": "complète",
     "recuperation": "Revient vers 21:30 le 21 ; « récupéré » le 22 oct."
-  }
+  },
+  "niveaux_dates": [
+    {"date": "2026-10-02", "niveau": 3.3},
+    {"date": "2026-10-21", "niveau": 3.4},
+    {"date": "2026-12-25", "niveau": 3.5}
+  ]
 }

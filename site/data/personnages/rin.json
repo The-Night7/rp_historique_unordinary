@@ -18,5 +18,8 @@
         "texte": "Amie d'enfance de Beta, avec qui elle a fait le collège. Elle l'a sauvée de l'attaque terroriste, et fait partie des rares personnes capables de la calmer pendant ses crises."
       }
     ]
-  }
+  },
+  "niveaux_dates": [
+    {"date": "2026-10-02", "niveau": 5.0}
+  ]
 }

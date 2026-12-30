@@ -2,6 +2,11 @@
 
 105 messages · du 29/11 au 30/12 · 30 scènes
 
+## Level up datés
+
+- 24/12 : 3.3
+- 24/12 : 3.4
+
 ## Événements
 
 - **29/11 → 3/12 · Axel et Wu Dao : premier jour à New Bostin** (Rencontre · Lycée de New Bostin) : La matinée est déjà bien entamée quand Axel, 3.2, franchit les portes du lycée de New Bostin, le sac sur une épaule et le plan des salles en poche. Il s'arrête dans le hall pour mémoriser son emploi du temps, et c'est là que Wu Dao, 2.0, l'aborde avec une politesse presque insouciante : c'est son premier jour, il n'a pas d'emploi du temps et ne sait pas où aller. Axel, nouveau lui aussi, propose de chercher ensemble. Wu Dao l'appelle « Alex », se fait reprendre, et se frappe le front de honte devant la porte du directeur. C'est Elina qui leur ouvre : la reine du lycée venait faire son rapport et proposer des séances d'entraînement pour ceux qui veulent progresser. Wu Dao la présente comme une amie récente ; Axel, qui compte bien devenir royal avant la fin de son cursus, la jauge sans se laisser impressionner. D'un regard noir, Elina somme le directeur de refaire ses emplois du temps, puis leur offre des séances de défense, que les deux garçons acceptent. Le 2 décembre, Wu Dao ressort enfin avec son emploi du temps, un sourire triomphant aux lèvres : il sera en classe 2.

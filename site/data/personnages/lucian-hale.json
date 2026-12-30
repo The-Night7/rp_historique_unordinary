@@ -32,5 +32,8 @@
         "texte": "Né dans une famille de haut rang dont il a rejeté les idéaux. Il joue d'abord la hiérarchie à Westview avant d'en voir la corruption. Quand un ami faible est hospitalisé pour avoir défié un High Tier, il jure de ne plus se taire et fonde un petit groupe de justiciers clandestins. Derrière l'arrogance : un cœur brisé par la trahison et la culpabilité."
       }
     ]
-  }
+  },
+  "niveaux_dates": [
+    {"date": "2026-09-07", "niveau": 4.7}
+  ]
 }

@@ -25,6 +25,10 @@ Julia protège plus qu'elle ne combat. Durant la randonnée, elle est presque no
 - Capacité : **complète**
 - Récupération : Non désactivée : capacité retrouvée
 
+## Level up datés
+
+- 30/09 : 4.5
+
 ## Repères de parcours
 
 - 12/08 · Lien : Sauve Leonie.

@@ -25,6 +25,11 @@ Laura, 3.5-3.6, est blessée par des lasers lors de l'attaque, car elle n'avait 
 - Capacité : **complète**
 - Récupération : Non désactivée : capacité retrouvée ; sort de l'hôpital le 23 oct.
 
+## Level up datés
+
+- 22/10 : 3.5
+- 24/12 : 3.7
+
 ## Sa fiche RP
 
 - **Identité** : Laura Arsaut, 16 ans, 1 m 60, Agwin. Niveau 3.5, potentiel 9.5, aura de la couleur bleue de ses yeux.

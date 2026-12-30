@@ -23,5 +23,11 @@
       {"date": "2026-10-20", "type": "evo", "texte": "Passe 2.4 puis 2.5."}
     ]
   },
-  "apres_attaque": {"effet": "Possession impossible", "statut": "complète", "recuperation": "Non désactivée : capacité retrouvée"}
+  "apres_attaque": {"effet": "Possession impossible", "statut": "complète", "recuperation": "Non désactivée : capacité retrouvée"},
+  "niveaux_dates": [
+    {"date": "2026-08-30", "niveau": 2.3},
+    {"date": "2026-09-30", "niveau": 2.4},
+    {"date": "2026-10-21", "niveau": 2.5},
+    {"date": "2026-12-13", "niveau": 2.7}
+  ]
 }

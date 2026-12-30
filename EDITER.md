@@ -42,6 +42,8 @@ Tout le reste (`site/app.js`, `site/style.css`, `site/loader.js`) est le code : 
 }
 ```
 
+Level up datés (courbe « Niveau dans le temps ») : `"niveaux_dates": [{"date": "2026-10-12", "niveau": 6.2}]`, avec un `"texte"` facultatif. Ils passent avant les pseudos Discord.
+
 Types de `reperes` : `arc`, `evo` (évolution), `fight`, `bond`, `plot`.
 
 **Nouveau personnage** : créez `site/data/personnages/<nom>.json` avec au moins `"nom"`, puis lancez `node tools/valider.js` (il ajoute le fichier à la liste que lit le site). Sa page n'existe que s'il a des messages dans `stats.json`.

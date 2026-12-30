@@ -15,6 +15,10 @@
 | 4.6 | 6 | 3 | 5 | 7 | 1 |
 | 4.7 | 6 | 3 | 5 | 7 | 1 |
 
+## Level up datés
+
+- 7/09 : 4.7
+
 ## Sa fiche RP
 
 - **Identité** : Lucian Hale, alias Red Hood, 18 ans, Westview. Niveau 4.6, potentiel 5.8, aura d'or incandescent.

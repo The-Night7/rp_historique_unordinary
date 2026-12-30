@@ -48,6 +48,7 @@ for(const [name,c] of Object.entries(S.chars).sort((a,b)=>b[1].msgs-a[1].msgs)){
     L.push('');}
   const tr=(C.TRACKER||[]).find(t=>t.n.trim()===name);
   if(tr)L.push('## Après l\'attaque de Spectre','',`- Effet subi : ${tr.eff}`,`- Capacité : **${tr.st}**`,`- Récupération : ${tr.rec}`,'');
+  if(C.NIVEAUX&&C.NIVEAUX[name]){L.push('## Level up datés','');C.NIVEAUX[name].forEach(p=>L.push(`- ${fd(p[0])} : ${p[1].toFixed(1)}${p[2]==='Level up'?'':' — '+p[2]}`));L.push('');}
   if(C.DEBLOCAGE&&C.DEBLOCAGE[name]){L.push('## Récupération de la capacité (estimation)','');C.DEBLOCAGE[name].forEach(p=>L.push(`- ${fd(p[0])} : ${p[1]===p[2]?p[1]+' %':p[1]+'–'+p[2]+' %'} — ${p[3]}`));L.push('');}
   if(C.FICHE_RP&&C.FICHE_RP[name]){L.push('## Sa fiche RP','');C.FICHE_RP[name].blocs.forEach(b=>L.push(`- **${b[0]}** : ${b[1]}`));L.push('',`Source : ${C.FICHE_RP[name].src}`,'');}
   if(C.FICHE_CHRONO&&C.FICHE_CHRONO[name]){L.push('## Chronologie de sa fiche','');C.FICHE_CHRONO[name].forEach(x=>L.push(`- **${x[0]}** (${x[1]}) : ${x[2]}`));L.push('');}

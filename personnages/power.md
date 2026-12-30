@@ -19,6 +19,11 @@ Elle frappe tout ce qui est sous 4.5. Son arc : de la brute à une élève qui �
 | 4.8 | 6 | 5 | 2 | 7 | 3 |
 | 4.9 | 6 | 5 | 2 | 7 | 3 |
 
+## Level up datés
+
+- 2/10 : 4.9
+- 2/12 : 5.0
+
 ## Sa fiche RP
 
 - **Identité** : Power Chisio, 16 ans, Westview, niveau 4.8, potentiel 10.0 (Exo God Tier), aura jaune dorée.

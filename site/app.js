@@ -119,17 +119,30 @@ function radar(v0, color) {
   return s + "</svg>";
 }
 
-// Niveau au fil du temps : pseudos Discord (hors « 1.0 », libellé du compte joueur) jusqu'à l'attaque,
-// puis niveau effectif = niveau de base × part de capacité disponible (recuperation_capacite) : drops et recharges.
-// Plancher à 1.0 : sans capacité, le personnage est Cripple (ses pseudos passent alors à « [1.0] »).
+// Niveau de base au fil du temps : level up datés (niveaux_dates), complétés par les pseudos Discord quand ils
+// ne les contredisent pas (un pseudo est souvent mis à jour en retard), et par le palier de fiche juste avant le premier level up.
+// « 1.0 » est le libellé du compte joueur : ignoré.
+function baseLevels(name) {
+  const c = CH[name], up = (CU.NIVEAUX || {})[name] || [], deb = (CU.DEBLOCAGE || {})[name], f = FICHES[name];
+  // après l'attaque, le pseudo d'un personnage privé de capacité donne son niveau effectif, pas son niveau de base
+  const ps = (c ? c.levels : []).filter(l => l[1] !== "1.0" && !(deb && deb.length && l[0] >= deb[0][0])).map(l => [l[0], +l[1], "Pseudo Discord"]);
+  if (!up.length) return ps;
+  const out = [...up];
+  ps.forEach(p => { if (out.every(u => u[0] <= p[0] ? u[1] < p[1] : u[1] > p[1])) out.push(p); });
+  out.sort((a, b) => a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : a[1] - b[1]);
+  const prev = f ? f.rows.map(r => r[0]).filter(v => v < out[0][1] && out[0][1] - v < .11) : [];
+  if (c && prev.length && c.first < out[0][0]) out.unshift([c.first, Math.max(...prev), "Palier de sa fiche avant le premier level up daté"]);
+  return out;
+}
+// Après l'attaque : niveau effectif = niveau de base à cette date × part de capacité disponible (recuperation_capacite).
+// Plancher à 1.0 : sans capacité, le personnage est Cripple.
 function levelSeries(name) {
-  const c = CH[name], deb = (CU.DEBLOCAGE || {})[name];
-  const ps = (c ? c.levels : []).filter(l => l[1] !== "1.0").map(l => [l[0], +l[1], "Pseudo Discord"]);
-  if (!deb || !deb.length) return ps;
-  const d0 = deb[0][0], before = ps.filter(p => p[0] < d0), f = FICHES[name];
-  const base = before.length ? before[before.length - 1][1] : f && f.rows.length ? Math.max(...f.rows.map(r => r[0])) : 0;
-  if (!base) return ps;
-  return [...before, ...deb.map(([d, mn, mx, t]) => { const pc = (mn + mx) / 2; return [d, Math.max(1, Math.round(base * pc) / 100), `Capacité ${mn === mx ? mn : mn + "–" + mx} % de ${base.toFixed(1)} · ${t}`]; })];
+  const deb = (CU.DEBLOCAGE || {})[name], bl = baseLevels(name), f = FICHES[name];
+  if (!deb || !deb.length) return bl;
+  const before = bl.filter(p => p[0] < deb[0][0]);
+  const baseAt = d => { const l = bl.filter(p => p[0] <= d); return l.length ? l[l.length - 1][1] : f && f.rows.length ? Math.max(...f.rows.map(r => r[0])) : 0; };
+  if (!baseAt(deb[0][0])) return bl;
+  return [...before, ...deb.map(([d, mn, mx, t]) => { const base = baseAt(d), pc = (mn + mx) / 2; return [d, Math.max(1, Math.round(base * pc) / 100), `Capacité ${mn === mx ? mn : mn + "–" + mx} % de ${base.toFixed(1)} · ${t}`]; })];
 }
 function levelLines(list, h = 380) {
   const W = 1000, padL = 34, padR = 110, padT = 14, padB = 28;
@@ -304,7 +317,7 @@ function viewPerso(name) {
   <h2>Activité & moments clés</h2>
   <div class="card">${activityChart({ series: full, markers, acts: true, h: 230, color: ccol(name) })}
   <div class="legend"><span><i style="background:var(--tournant)"></i>Tournant</span><span><i style="background:var(--fight)"></i>Combat</span><span><i style="background:var(--bond)"></i>Lien / rencontre</span><span><i style="background:var(--plot)"></i>Arc / intrigue</span><span><i style="background:var(--evo)"></i>Évolution</span></div></div>
-  ${lv.length > 1 ? `<h2>Niveau dans le temps</h2><div class="card">${lvChart}<p class="sub">Niveaux relevés dans les pseudos Discord du personnage (les libellés « 1.0 », qui désignent le compte joueur, sont ignorés). Après l\'attaque du 20 octobre, le niveau affiché est le niveau effectif : niveau de base × part de capacité disponible (voir « Récupération de la capacité »), jamais sous 1.0 : sans capacité, le personnage est Cripple.</p></div>` : ""}
+  ${lv.length > 1 ? `<h2>Niveau dans le temps</h2><div class="card">${lvChart}<p class="sub">Level up datés du serveur, complétés par les pseudos Discord et la fiche.${CU.DEBLOCAGE && CU.DEBLOCAGE[name] ? ` Après l'attaque du 20 octobre, le niveau affiché est le niveau effectif : niveau de base × part de capacité disponible (voir « Récupération de la capacité »), jamais sous 1.0 : sans capacité, le personnage est Cripple.` : ""}</p></div>` : ""}
   ${CU.DEBLOCAGE && CU.DEBLOCAGE[name] ? `<h2>Récupération de la capacité</h2><div class="card">${debChart(CU.DEBLOCAGE[name])}<p class="sub">Part de capacité disponible après l'attaque du 20 octobre ; estimation tirée des logs et de la fiche du personnage.</p></div>` : ""}
   ${CU.FICHE_RP && CU.FICHE_RP[name] ? `<h2>Sa fiche RP</h2><div class="card">${CU.FICHE_RP[name].blocs.map(b => `<div class="beat"><time>${esc(b[0])}</time><div>${esc(b[1])}</div></div>`).join("")}<p class="sub" style="margin:10px 0 0">Source : <a href="${esc(CU.FICHE_RP[name].src)}" target="_blank" rel="noopener">sa fiche</a> (lien de l'unodex)</p></div>` : ""}
   ${CU.FICHE_CHRONO && CU.FICHE_CHRONO[name] ? `<h2>Chronologie de sa fiche</h2><div class="card">${CU.FICHE_CHRONO[name].map(c => `<div class="beat"><time>${esc(c[1])}</time><div><b>${esc(c[0])}</b><br>${esc(c[2])}</div></div>`).join("")}</div>` : ""}
@@ -378,7 +391,7 @@ function viewEvo() {
   const peList = Object.entries(CH).filter(([, c]) => (c.pe.total || 0) > 0).sort((a, b) => b[1].pe.total - a[1].pe.total).slice(0, 18);
   const maxPE = peList[0][1].pe.total;
   const ladder = Object.entries(FICHES).filter(([n]) => n !== "Arlequin").map(([n, f]) => [n, f.rows.filter(r => r[0] > 1)]).filter(([, r]) => r.length > 1).map(([n, r]) => [n, r[0][0], r[r.length - 1][0]]).filter(r => r[2] > r[1]).sort((a, b) => (b[2] - b[1]) - (a[2] - a[1]));
-  return `<h1>Évolutions & montées de niveau</h1><p class="lead">Les niveaux sont relevés dans les pseudos Discord datés, et les paliers dans l'unodex-rp. Les points d'évolution viennent des embeds du bot uru-chan.</p>
+  return `<h1>Évolutions & montées de niveau</h1><p class="lead">Les niveaux viennent des level up datés du serveur, complétés par les pseudos Discord, et les paliers dans l'unodex-rp. Les points d'évolution viennent des embeds du bot uru-chan.</p>
   <h2>Niveaux au fil du temps</h2>
   <div class="card">${levelLines(lines)}<p class="sub">Seuls les personnages dont le niveau change au moins une fois figurent ici. Les chutes après l\'attaque du 20 octobre (atténuateur, seringues) et les recharges d\'Orrin donnent le niveau effectif : niveau de base × part de capacité disponible, jamais sous 1.0 (sans capacité, le personnage est Cripple). Bandes colorées : actes I à IV.</p></div>
   <div class="grid g2" style="margin-top:14px">

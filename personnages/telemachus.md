@@ -30,7 +30,15 @@ Aura Deity (aura jaune). Niveau actuel 6.3 = (potentiel 9.5 × maîtrise 6.6) / 
 
 - Effet subi : Injecté par Keito, enlevé
 - Capacité : **partielle**
-- Récupération : Injecté le 21 oct. ; 25 % rendus par Orrin le 22 (sous le niveau 2) ; fissure du « bouchon » le 25, puis 10–20 % de plus forcés vers le 28 (estimation du personnage) ; recharge hebdomadaire à renouveler à la base ; presque plus rien le 20 nov., puis recharge réglée à 50 % le 3 déc., soit 60–70 % avec ses 10–20 % forcés ; recharge augmentée le 27 déc. (5.4 affiché, pour 6.3 à pleine puissance).
+- Récupération : Injecté le 21 oct. ; 25 % rendus par Orrin le 22 (sous le niveau 2) ; fissure du « bouchon » le 25, puis 10–20 % de plus forcés vers le 28 (estimation du personnage) ; recharge hebdomadaire à renouveler à la base ; presque plus rien le 20 nov., puis recharge réglée à 50 % le 3 déc., soit 60–70 % avec ses 10–20 % forcés ; recharge épuisée le 20 déc. (1.3 affiché) ; recharge augmentée le 27 déc. (5.4 affiché, pour 6.3 à pleine puissance).
+
+## Level up datés
+
+- 28/08 : 5.9
+- 1/09 : 6.0
+- 7/09 : 6.1
+- 12/10 : 6.2
+- 17/10 : 6.3 — Date approximative : peu avant l'incident de la plage (annonce oubliée)
 
 ## Récupération de la capacité (estimation)
 
@@ -43,6 +51,7 @@ Aura Deity (aura jaune). Niveau actuel 6.3 = (potentiel 9.5 × maîtrise 6.6) / 
 - 31/10 : 35–45 % — Bouchon toujours là, plus fragile
 - 20/11 : 10–20 % — Recharge épuisée : il ne reste que ses 10–20 % forcés
 - 3/12 : 60–70 % — Recharge d'Orrin réglée à 50 %, plus ses 10–20 % forcés
+- 20/12 : 20 % — La recharge lâche : 1.3 affiché, il ne reste que ses 10–20 % forcés
 - 27/12 : 85 % — Recharge augmentée par Orrin : 5.4 affiché sur 6.3
 
 ## Chronologie de sa fiche

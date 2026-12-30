@@ -25,6 +25,13 @@ Leonie ne peut posséder que plus faible qu'elle. Elle rêve de progresser mais 
 - Capacité : **complète**
 - Récupération : Non désactivée : capacité retrouvée
 
+## Level up datés
+
+- 30/08 : 2.3
+- 30/09 : 2.4
+- 21/10 : 2.5
+- 13/12 : 2.7
+
 ## Repères de parcours
 
 - 12/08 · Lien : Est sauvée par Julia à Wellston.

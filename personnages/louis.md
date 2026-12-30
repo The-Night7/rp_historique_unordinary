@@ -20,6 +20,12 @@ Faible mais lucide, Louis note tout dans son calepin, craint le « bureau » et 
 | 1.6 | 2 | 1 | 1 | 1 | 1 |
 | 1.7 | 2 | 1 | 1 | 1 | 1 |
 
+## Level up datés
+
+- 2/10 : 1.6
+- 21/10 : 1.7
+- 24/12 : 1.8
+
 ## Repères de parcours
 
 - 5/09 · Lien : Rencontre Soren et Silas sur la colline de Rowden, prend des notes en cachette.

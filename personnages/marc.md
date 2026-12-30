@@ -20,6 +20,10 @@ Cinq modes : Atk [12,3,3,14,8], Def [3,12,8,14,3], Spd [3,3,3,14,14], Dst [14,3,
 |---|---|---|---|---|---|
 | 8.6 | 8 | 8 | 8 | 14 | 8 |
 
+## Level up datés
+
+- 31/10 : 8.7
+
 ## Sa fiche RP
 
 - **Identité** : Marc Marquez, 17 ans, Westview, niveau 8.6, potentiel 10.0, aura blanche. Capacité : Phase_Shift (modes Équilibré, Offensif, Défensif, Vélocité, Destructeur). Passif Scanner : détecte les deux meilleures statistiques d'une cible.

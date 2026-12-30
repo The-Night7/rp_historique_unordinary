@@ -26,6 +26,10 @@ Nouveau au lycée de Wellston, Kael veut rester neutre. Pendant l'attaque, il es
 - Capacité : **partielle**
 - Récupération : Capacité revenue après un petit sommeil et ~10 min (25 %) ; recharges hebdomadaires à la base, épuisée le 24 nov. ; recharge à 50 % le 7 déc. (5.3 ramené à 2.7)
 
+## Level up datés
+
+- 2/10 : 5.3
+
 ## Récupération de la capacité (estimation)
 
 - 19/10 : 100 % — Pleine capacité

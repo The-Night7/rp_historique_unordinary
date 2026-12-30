@@ -28,6 +28,10 @@ Intangibilité totale limitée à 5 minutes ; désactivée dans un obstacle soli
 - Capacité : **perdue**
 - Récupération : Inactivable le 22 oct. ; Kaito cherche un remède ; toujours rien le 2 nov.
 
+## Level up datés
+
+- 27/08 : 4.9
+
 ## Récupération de la capacité (estimation)
 
 - 19/10 : 100 % — Pleine capacité

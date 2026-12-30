@@ -25,6 +25,11 @@ Mitsu protège les plus faibles. Dans l'attaque, sa faux perd de l'aura et trois
 - Capacité : **complète**
 - Récupération : Non désactivée : capacité retrouvée ; sort de l'hôpital le 24 oct.
 
+## Level up datés
+
+- 30/09 : 5.4
+- 31/10 : 5.5
+
 ## Sa fiche RP
 
 - **Identité** : Mitsu, 15 ans, Westview (1re année). Niveau 5.5, potentiel 7.0, aura d'un blanc presque pur avec une fumée spectrale.

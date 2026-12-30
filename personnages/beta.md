@@ -29,6 +29,12 @@ Trois modes : Heal [2,3,4,3,3], Hurt [4,2,2,3,4], Balance [3,3,3,3,4]. Taux d'ef
 - Capacité : **complète**
 - Récupération : Revient vers 21:30 le 21 ; « récupéré » le 22 oct.
 
+## Level up datés
+
+- 2/10 : 3.3
+- 21/10 : 3.4
+- 25/12 : 3.5
+
 ## Sa fiche RP
 
 - **Identité** : Beta, 16 ans et 7 mois, Westview. Niveau 3.1 (Mid), potentiel 5.8, aura bleu violet.

@@ -26,6 +26,11 @@ Télépathe de haut niveau, Lucina perd presque tout dans l'attaque. Rechargée 
 - Capacité : **partielle**
 - Récupération : Recharge de ~10 min, partielle et temporaire ; « quasiment rien » le 22, « affaiblie voire disparue » le 28 ; épuisée le 24 nov. ; recharge à 50 % le 7 déc. (5.4 ramené à 2.7) ; recharge augmentée le 27 déc. (4.1)
 
+## Level up datés
+
+- 7/09 : 5.3
+- 7/12 : 5.4 — Date approximative : 5.4 vu pour la première fois lors de la recharge
+
 ## Récupération de la capacité (estimation)
 
 - 19/10 : 100 % — Pleine capacité

@@ -18,7 +18,7 @@
   const ren = (o, m) => { const r = {}; for (const k of Object.keys(o)) r[m[k] || k] = o[k]; return r; };
 
   function assemble(D) {
-    const C = { ACTS: [], EVENTS: [], ARCS: {}, FICHES: {}, FICHE_RP: {}, FICHE_CHRONO: {}, TRACKER: [], DEBLOCAGE: {}, THREADS: [], MYSTERIES: [], BOARDS: [], IMAGES: {} };
+    const C = { ACTS: [], EVENTS: [], ARCS: {}, FICHES: {}, FICHE_RP: {}, FICHE_CHRONO: {}, TRACKER: [], DEBLOCAGE: {}, NIVEAUX: {}, THREADS: [], MYSTERIES: [], BOARDS: [], IMAGES: {} };
     C.ACTS = D.actes.map(a => ren(a, inv(M.act)));
     C.EVENTS = D.evenements.map(e => ren(e, inv(M.ev))).sort((a, b) => a.d < b.d ? -1 : a.d > b.d ? 1 : (a.e || a.d) < (b.e || b.d) ? -1 : 1);
     C.MYSTERIES = D.mysteres.map(m => ren(m, inv(M.myst)));
@@ -37,6 +37,7 @@
       if (P.fiche_rp) C.FICHE_RP[n] = { src: P.fiche_rp.source, blocs: P.fiche_rp.blocs.map(b => [b.titre, b.texte]) };
       if (P.chronologie_fiche) C.FICHE_CHRONO[n] = P.chronologie_fiche.map(c => [c.titre, c.quand, c.texte]);
       if (P.apres_attaque) C.TRACKER.push({ n, eff: P.apres_attaque.effet, st: P.apres_attaque.statut, rec: P.apres_attaque.recuperation });
+      if (P.niveaux_dates) C.NIVEAUX[n] = P.niveaux_dates.map(r => [r.date, r.niveau, r.texte || "Level up"]).sort((a, b) => a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : a[1] - b[1]);
       if (P.recuperation_capacite) C.DEBLOCAGE[n] = P.recuperation_capacite.map(r => [r.date, r.min, r.max, r.texte]);
     }
     const ord = { perdue: 0, partielle: 1, "complète": 2, inconnue: 3 };
@@ -51,7 +52,7 @@
     D.mysteres = C.MYSTERIES.map(m => ren(m, M.myst));
     D.fils = C.THREADS.map(t => ({ id: t.id, titre: t.t, couleur: t.c, intro: t.intro, etapes: t.steps.map(([date, texte]) => ({ date, texte })) }));
     D.tableaux = C.BOARDS.map(b => ({ id: b.id, titre: b.t, intro: b.intro, cartes: b.nodes.map(n => ren(n, M.node)), fils: b.edges.map(([de, vers, texte, h]) => { const o = { de, vers, texte }; if (h) o.hypothese = true; return o; }) }));
-    const names = new Set([...Object.keys(C.FICHES), ...Object.keys(C.ARCS), ...Object.keys(C.FICHE_RP), ...Object.keys(C.FICHE_CHRONO || {}), ...C.TRACKER.map(t => t.n.trim()), ...Object.keys(C.DEBLOCAGE || {}), ...Object.keys(C.IMAGES).filter(k => !/\(/.test(k))]);
+    const names = new Set([...Object.keys(C.FICHES), ...Object.keys(C.ARCS), ...Object.keys(C.FICHE_RP), ...Object.keys(C.FICHE_CHRONO || {}), ...C.TRACKER.map(t => t.n.trim()), ...Object.keys(C.DEBLOCAGE || {}), ...Object.keys(C.NIVEAUX || {}), ...Object.keys(C.IMAGES).filter(k => !/\(/.test(k))]);
     for (const n of [...names].sort()) {
       const o = { nom: n };
       if (C.IMAGES[n]) o.image = C.IMAGES[n];
@@ -63,6 +64,7 @@
       if ((C.FICHE_CHRONO || {})[n]) o.chronologie_fiche = C.FICHE_CHRONO[n].map(([titre, quand, texte]) => ({ titre, quand, texte }));
       const t = C.TRACKER.find(x => x.n.trim() === n); if (t) o.apres_attaque = { effet: t.eff, statut: t.st, recuperation: t.rec };
       if ((C.DEBLOCAGE || {})[n]) o.recuperation_capacite = C.DEBLOCAGE[n].map(([date, min, max, texte]) => ({ date, min, max, texte }));
+      if ((C.NIVEAUX || {})[n]) o.niveaux_dates = C.NIVEAUX[n].map(([date, niveau, texte]) => texte === "Level up" ? { date, niveau } : { date, niveau, texte });
       D.personnages.push(o);
     }
     return D;

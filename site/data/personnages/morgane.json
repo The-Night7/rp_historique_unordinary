@@ -45,5 +45,8 @@
     "effet": "Niveau divisé, guérison ralentie",
     "statut": "complète",
     "recuperation": "Se soigne totalement le 25 oct. (onde curative) ; plus d'atténuateur le 23"
-  }
+  },
+  "niveaux_dates": [
+    {"date": "2026-11-02", "niveau": 6.4, "texte": "Date approximative : 6.4 vu pour la première fois dans son pseudo"}
+  ]
 }

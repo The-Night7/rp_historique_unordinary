@@ -24,6 +24,10 @@ Morgane est la jeune femme de 2 m derrière Vitalis : même fiche (Life Steal), 
 - Capacité : **complète**
 - Récupération : Se soigne totalement le 25 oct. (onde curative) ; plus d'atténuateur le 23
 
+## Level up datés
+
+- 2/11 : 6.4 — Date approximative : 6.4 vu pour la première fois dans son pseudo
+
 ## Repères de parcours
 
 - 20/10 · Combat : Plage : encaisse et riposte face à Keito, sa guérison divisée par l'atténuateur.

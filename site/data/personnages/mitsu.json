@@ -53,5 +53,9 @@
     "effet": "Faux affaiblie, jambe transpercée",
     "statut": "complète",
     "recuperation": "Non désactivée : capacité retrouvée ; sort de l'hôpital le 24 oct."
-  }
+  },
+  "niveaux_dates": [
+    {"date": "2026-09-30", "niveau": 5.4},
+    {"date": "2026-10-31", "niveau": 5.5}
+  ]
 }

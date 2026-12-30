@@ -42,6 +42,7 @@ for (const [nom, { f, p }] of Object.entries(persos)) {
   const w = `personnages/${f}`;
   if (p.parcours) (p.parcours.reperes || []).forEach((b, i) => { if (!isDate(b.date)) err(`${w} : repère n°${i + 1}, date invalide (${b.date})`); if (!BEAT.includes(b.type)) err(`${w} : repère n°${i + 1}, type "${b.type}" inconnu (${BEAT.join(", ")})`); });
   if (p.fiche_unodex) (p.fiche_unodex.stats_par_niveau || []).forEach((r, i) => { for (const s of ["niveau", "Power", "Defense", "Recovery", "Trick", "Speed"]) if (typeof r[s] !== "number") err(`${w} : stats_par_niveau n°${i + 1}, "${s}" doit être un nombre`); });
+  (p.niveaux_dates || []).forEach((r, i) => { if (!isDate(r.date)) err(`${w} : niveaux_dates n°${i + 1}, date invalide (${r.date})`); if (typeof r.niveau !== "number") err(`${w} : niveaux_dates n°${i + 1}, "niveau" doit être un nombre`); });
   if (p.apres_attaque && !["perdue", "partielle", "complète", "inconnue"].includes(p.apres_attaque.statut)) err(`${w} : apres_attaque.statut doit être perdue, partielle, complète ou inconnue`);
   if (!(stats && stats.chars[nom])) warn(`${w} : "${nom}" n'a pas de messages dans les logs (pas de page personnage, sa fiche n'est utilisée que dans les tableaux)`);
 }

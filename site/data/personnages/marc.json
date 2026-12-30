@@ -42,5 +42,8 @@
         "texte": "Éveil à 7 ans (un drone recyclé qui l'aurait percuté), il découvre à 9 ans que ses modes sont une interface paramétrable, installe un labo clandestin au sous-sol de Westview, survit à un effondrement de plafond en enchaînant quatre modes en moins de 3 secondes, et travaille à un langage de programmation personnel pour coder de nouvelles formes sans crash. Carnet #15 : le métal liquide stocke 65 % de son aura."
       }
     ]
-  }
+  },
+  "niveaux_dates": [
+    {"date": "2026-10-31", "niveau": 8.7}
+  ]
 }

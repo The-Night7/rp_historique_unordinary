@@ -27,5 +27,8 @@
       {"date": "2026-11-03", "type": "fight", "texte": "Teste la pression sur Marou."},
       {"date": "2026-12-28", "type": "fight", "texte": "En l'absence du roi, met KO six élèves qui se battaient dans un couloir d'Agwin."}
     ]
-  }
+  },
+  "niveaux_dates": [
+    {"date": "2026-12-28", "niveau": 7.5}
+  ]
 }

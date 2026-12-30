@@ -32,5 +32,9 @@
         "texte": "Dernière d'une fratrie de Mid Tiers, bloquée à 1.4, rabaissée par ses parents et harcelée par ses frères et sœurs. À Agwin, elle passe son temps à l'infirmerie, où le médecin utilise son Scanner."
       }
     ]
-  }
+  },
+  "niveaux_dates": [
+    {"date": "2026-09-30", "niveau": 1.5},
+    {"date": "2026-10-02", "niveau": 1.6}
+  ]
 }
