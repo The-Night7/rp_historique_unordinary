@@ -2,7 +2,7 @@
 
 # Isaure
 
-253 messages · du 20/10 au 18/12 · 43 scènes
+255 messages · du 20/10 au 28/12 · 44 scènes
 
 **La fille de la dette** — Debt 7.6 · Status
 
@@ -60,6 +60,8 @@ Source : https://isaure-lazare.vercel.app/
 - 6/12 · Évolution : Entraînement d'endurance à la cave : « Aucune nouvelle dette. Rien de rendu. Une journée calme, pour une fois. »
 - 16/12 · Lien : Accueille Andrea, nouvelle de Rowden, sur le toit ; un burger, un trajet, et un nom de plus dans le livre.
 - 24/12 · Évolution : Passe au niveau 7.6.
+- 28/12 · Évolution : Une heure sur le toit de Rowden à travailler l'encaissement.
+- 30/12 · Combat : Sous le casque d'Arlequin, met Volcan à terre à Branish.
 
 ## Événements
 
@@ -77,6 +79,8 @@ Source : https://isaure-lazare.vercel.app/
 - **14/12 → 18/12 · Isaure, l'épaule bleue** (École · Appartement d'Isaure, salle de sport de Rowden) : Dimanche, tapis roulé, table poussée : Isaure enchaîne les pas chassés jusqu'à se prendre le pied dans le tapis. [Le tapis : 1, moi : 0.] La cicatrice de la jambe tire quand il fait froid. Le lendemain de la ruelle, l'épaule a viré au bleu sombre ; elle frappe un ballon lesté contre le mur et écrit dans son livre : « Ils ont tous été fatigués avant d'être méchants. » Elle barre la ligne à moitié, et la laisse. Le 18, elle paie une entrée à la salle de sport de Rowden, ralentit sur le tapis là où la balle était passée. « Séance payée, séance faite. »
 - **16/12 → 17/12 · Andrea arrive à Rowden** (Rencontre · Toit et escaliers du lycée de Rowden, fast-food de Rowden) : Emmitouflée jusqu'aux sourcils, une nouvelle monte sur le toit saluer « le roi » : Andrea, 4.3, arrivée dans la semaine après deux ans d'hôpital, les mains couvertes de cicatrices. Isaure, 7.1, n'a « ni la carrure ni la barbe », partage son sandwich et lui donne trois conseils : n'accepte pas de faveur dont tu ne connais pas le prix, ne te bats pas pour amuser la galerie, ne laisse personne croire que tu lui dois quelque chose. Ceux qui la poussent vers un combat pour le titre veulent du spectacle. Andrea alourdit et allège des parties de son corps : un poing léger, puis lourd à l'impact. Une canette de thé glacé plus tard, elles sont quittes. Andrea vit dans un utilitaire qu'elle a aménagé de ses mains, et s'excuse de le montrer ; Isaure, arrivée « avec une bourse et pas grand-chose d'autre », lui répond qu'elle n'a pas à le faire. En voiture vers un fast-food, Andrea retire son manteau, ses cicatrices à nu, pour voir si elle peut lui faire confiance. Elle parle d'une fille de Wellston qui manipulerait le temps ; Isaure s'arrête une demi-seconde, et ne confirme rien. Pourquoi ne pas devenir royale ? Un titre, c'est la promesse de ne rendre de comptes à personne, et Isaure préfère savoir ce qu'elle doit, et à qui. Au retour, la radio parle de « l'affaire du Joker » à Wellston. Le soir, dans le livre, au bas de la colonne : Andrea. « Pour une fois, la page est équilibrée. »
 - **18/12 · ★ Arlequin contre les six de Kovac** (Justiciers · Quartier low-tier) : Une ronde ordinaire, une supérette rackettée, et six hommes de main : Cass et ses chaînes d'aura, Mouche et sa fumée, Rooke aux bras gonflés, Selma et ses éclats de verre, Doyle à la peau de pierre, et Kovac, qui vide une fiole orangée : « Ce masque, Ember le cherche. Le type en manteau noir passe cette nuit derrière le dépôt. Prenez-la. Vivante. » Arlequin encaisse tout, et rend à chacun son dû : Rooke finit dans les palettes, Mouche le bras cassé puis la mâchoire, Kovac le nez brisé d'un coup de casque. Plaquée au mur, chaînes aux poignets, elle écrit : [MOUCHE A BESOIN D'UN MÉDECIN. ARRÊTEZ.] Kovac tente de lui arracher le casque ; Doyle l'arrête : si on la démasque, Ember voudra savoir qui c'est. Elle demande la permission d'écrire. Pourquoi ne pas les avoir tués ? [JE NE FRAPPE JAMAIS LA PREMIÈRE. ET JE N'AIME PAS LAISSER DES GENS PAR TERRE.] Des pas montent au bout de la rue. Pour qu'ils ne passent pas pour des lâches devant l'homme en noir, elle leur propose de les mettre KO : Cass tombe le premier, puis Kovac. Ce n'était personne. Elle repart par l'escalier de secours, l'ardoise fêlée sous le bras. « Ce qu'on dira à Ember, on verra. Mais personne n'a plus envie de t'attendre au coin d'une rue. »
+- **28/12 · Isaure sur le toit de Rowden** (École · Toit du lycée de Rowden) : Seule sur le toit dans le vent de décembre, le livre lesté d'une brique, Isaure bande ses poings. Au sixième pas de fente, la vieille blessure tire. Pompes sur le béton glacé, coups dans le vide, l'épaule toujours en retard. {Encaisser, c'est ce qui me manque. Courir, je ne le ferai jamais.} Elle tient face au vent, une serviette roulée contre le ventre, jusqu'à ce que ses cuisses tremblent. Dans le livre : [Toit du lycée. Trois séries. Appui à travailler.]
+- **29/12 → 30/12 · ★ Arlequin fait tomber Volcan** (Combat · Branish (toits)) : Sur un toit de Branish, six amplifiés attendent Arlequin : Rooke, Rocco, Hugo, Mara, Garance et Casino. « Ember a payé pour ce masque. » Près du château d'eau, une femme en manteau sombre referme une mallette du pied : Volcan. « Quarante minutes. Ne les gaspillez pas sur un gamin avec une ardoise. » Les fils de Garance aux chevilles, Arlequin encaisse et rend, un par un : Mara, Hugo, Rooke, Rocco s'écroulent. Volcan sort de l'ombre, « je n'aime pas qu'on abîme ma clientèle », et abat ses griffes de flammes de l'épaule à la hanche. Elles claquent comme sur de l'acier. « Tu ne saignes même pas. Qu'est-ce que tu es ? » Arlequin lui saisit le poignet et lui rend tout d'un seul coup de poing, Power 29,5. Les griffes s'éteignent, le chapeau roule sur le gravier. Casino saute du toit, Garance finit contre la cheminée. Un éclair : Brims, doigts crépitants, prend Volcan dans ses bras. « Elle est tombée à qui ? Pas aujourd'hui. » Quand la lumière retombe, il ne reste que la mallette. Arlequin vérifie le pouls de Garance, la tourne sur le côté, et disparaît dans Branish, la mallette sous le bras.
 
 ## Mystères liés
 
@@ -108,7 +112,7 @@ Source : https://isaure-lazare.vercel.app/
 
 - Image : fille (cdn.tupperbox.app/…/dg8EB-E7Elp31OOl.webp)
 - Capacité : Debt (niveau 6.7). Arlequin garçon (Telemachus) : voir telemachus.md et arlequin.md. Ici : ce qu'Isaure fait sous le masque, du 24 octobre au 3 novembre (Branish : « elle », dettes remboursées ; quartier low-tier : « elle souffle »).
-- 8 scènes, 59 messages
+- 10 scènes, 69 messages
 
 ## Fiche (unodex)
 
@@ -126,6 +130,7 @@ Source : https://isaure-lazare.vercel.app/
 - 1/11 · Combat : Impasse du quartier low-tier : se glisse derrière Marek, Odile, Sibyl et Tiago pendant que Vitalis les affronte.
 - 14/12 · Combat : Zone sans surveillance : laisse les gamins de Vesna se défouler sur elle sans tomber ; Tobias promet qu'ils n'iront pas au dépôt.
 - 18/12 · Combat : Quartier low-tier : met hors d'état les six de Kovac, qui voulaient la livrer à l'homme en manteau noir d'Ember.
+- 30/12 · Combat : Branish : tient face à six amplifiés, rend à Volcan ses griffes de flammes (Power 29,5) et repart avec la mallette.
 
 ## Événements
 
@@ -134,18 +139,19 @@ Source : https://isaure-lazare.vercel.app/
 - **1/11 → 3/11 · Quartier low-tier : Volcan (Ember) contre quatre boostés** (Combat · Quartier low-tier) : Vitalis bat quatre amplifiés : Tiago, Marek, Odile, Sibyl. Volcan, masquée, les exécute pour avoir acheté les amplificateurs : « ils vont en payer chaque gramme ». Vitalis reconnaît ses griffes de feu, « Ember encore », mais pas la même femme qu'avant. Brûlée et ralentie, elle encaisse. Arlequin intervient et dérape sur plusieurs mètres, la tenue noircie.
 - **14/12 · ★ Arlequin et les gamins de Vesna** (Justiciers · Zone sans surveillance) : Six silhouettes dans une ruelle, cinq qui ont pris quelque chose. Arlequin sort son ardoise magique : [RENTREZ CHEZ VOUS. SINON, ON FAIT LES COMPTES.] Jax crépite d'étincelles, Brann se fait peau de pierre, Vesna tend un fil d'aura à hauteur de gorge, Dorso fait trembler le sol, Nell aiguise des lames d'air ; seul Tobias, sans amplificateur, retient les autres. Arlequin ne lève pas les poings, pose deux barres de céréales sur une poubelle et leur laisse cinq minutes. Vesna lui souffle que le type au manteau noir revient demain soir avec une autre dose, et qu'il sait pour « le souci avec le masque ». Pas faim depuis ce matin : c'est le produit, écrit Arlequin, et un cadeau ne se facture pas après. Quand elle s'en va, la peur les reprend : lames, décharges, ondes, fils, charges. Elle encaisse tout sans reculer, rend à Brann exactement son coup, puis le reste d'un seul geste, et attend. Jax s'effondre en larmes (« dis-moi que ça fait mal »), Dorso n'a plus de bras. [REGARDE-MOI, DORSO. JE NE TOMBE PAS. VOUS N'AVEZ RIEN À PROUVER.] Elle laisse une bouteille d'eau à Vesna : [SI IL FAUT, REVENEZ ME VOIR. MÊME SANS RIEN.] Tobias promet que personne n'ira au dépôt demain.
 - **18/12 · ★ Arlequin contre les six de Kovac** (Justiciers · Quartier low-tier) : Une ronde ordinaire, une supérette rackettée, et six hommes de main : Cass et ses chaînes d'aura, Mouche et sa fumée, Rooke aux bras gonflés, Selma et ses éclats de verre, Doyle à la peau de pierre, et Kovac, qui vide une fiole orangée : « Ce masque, Ember le cherche. Le type en manteau noir passe cette nuit derrière le dépôt. Prenez-la. Vivante. » Arlequin encaisse tout, et rend à chacun son dû : Rooke finit dans les palettes, Mouche le bras cassé puis la mâchoire, Kovac le nez brisé d'un coup de casque. Plaquée au mur, chaînes aux poignets, elle écrit : [MOUCHE A BESOIN D'UN MÉDECIN. ARRÊTEZ.] Kovac tente de lui arracher le casque ; Doyle l'arrête : si on la démasque, Ember voudra savoir qui c'est. Elle demande la permission d'écrire. Pourquoi ne pas les avoir tués ? [JE NE FRAPPE JAMAIS LA PREMIÈRE. ET JE N'AIME PAS LAISSER DES GENS PAR TERRE.] Des pas montent au bout de la rue. Pour qu'ils ne passent pas pour des lâches devant l'homme en noir, elle leur propose de les mettre KO : Cass tombe le premier, puis Kovac. Ce n'était personne. Elle repart par l'escalier de secours, l'ardoise fêlée sous le bras. « Ce qu'on dira à Ember, on verra. Mais personne n'a plus envie de t'attendre au coin d'une rue. »
+- **29/12 → 30/12 · ★ Arlequin fait tomber Volcan** (Combat · Branish (toits)) : Sur un toit de Branish, six amplifiés attendent Arlequin : Rooke, Rocco, Hugo, Mara, Garance et Casino. « Ember a payé pour ce masque. » Près du château d'eau, une femme en manteau sombre referme une mallette du pied : Volcan. « Quarante minutes. Ne les gaspillez pas sur un gamin avec une ardoise. » Les fils de Garance aux chevilles, Arlequin encaisse et rend, un par un : Mara, Hugo, Rooke, Rocco s'écroulent. Volcan sort de l'ombre, « je n'aime pas qu'on abîme ma clientèle », et abat ses griffes de flammes de l'épaule à la hanche. Elles claquent comme sur de l'acier. « Tu ne saignes même pas. Qu'est-ce que tu es ? » Arlequin lui saisit le poignet et lui rend tout d'un seul coup de poing, Power 29,5. Les griffes s'éteignent, le chapeau roule sur le gravier. Casino saute du toit, Garance finit contre la cheminée. Un éclair : Brims, doigts crépitants, prend Volcan dans ses bras. « Elle est tombée à qui ? Pas aujourd'hui. » Quand la lumière retombe, il ne reste que la mallette. Arlequin vérifie le pouls de Garance, la tourne sur le côté, et disparaît dans Branish, la mallette sous le bras.
 
 ## Partenaires de scène (scènes en commun)
 
 - Vitalis : 5
 - Sibyl : 4
+- Volcan : 4
 - Marek : 3
 - Tiago : 3
-- Fury : 2
-- Odile : 2
+- Rooke : 3
 
 ## Lieux (scènes)
 
 - quartier-low-tier : 5
-- branish : 2
+- branish : 4
 - zone-sans-surveillance : 1

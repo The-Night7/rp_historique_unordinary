@@ -18,7 +18,8 @@
         "date": "2026-12-06",
         "type": "fight",
         "texte": "Bat Nobody sur les toits de Lovun et lui promet de se faire rembourser les trois fioles."
-      }
+      },
+      {"date": "2026-12-30", "type": "plot", "texte": "Surgit dans un éclair à Branish et emporte Volcan, sans affronter Arlequin."}
     ]
   }
 }

@@ -57,7 +57,8 @@
         "date": "2026-12-18",
         "type": "fight",
         "texte": "Quartier low-tier : met hors d'état les six de Kovac, qui voulaient la livrer à l'homme en manteau noir d'Ember."
-      }
+      },
+      {"date": "2026-12-30", "type": "fight", "texte": "Branish : tient face à six amplifiés, rend à Volcan ses griffes de flammes (Power 29,5) et repart avec la mallette."}
     ]
   }
 }

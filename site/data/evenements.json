@@ -822,12 +822,12 @@
   },
   {
     "date": "2026-12-14",
-    "fin": "2026-12-17",
+    "fin": "2026-12-23",
     "titre": "Skaði et Louis : la jungle de Rowden",
     "type": "rencontre",
     "lieu": "Hall d'entrée du lycée de Rowden",
     "personnages": ["Skaði","Louis"],
-    "texte": "Louis note dans son carnet tout ce qu'il sait des autres. À Rowden, dit-il, il est « dans la tranche des victimes » : il apprend les styles de combat en se faisant tabasser. Skaði, 3.1, mèches bleutées et yeux presque blancs, le pousse du doigt sur le front : se faire frapper puis revenir, ce n'est pas s'adapter. L'important n'est pas de gagner, c'est d'en ressortir entier. Il tente de deviner son aura et tombe juste, la glace ; elle perd son sourire. Ils parlent de l'ancien roi, ce brasier aujourd'hui recherché par les autorités, et du trône vide : Louis s'attend à des injustices en cascade."
+    "texte": "Louis note dans son carnet tout ce qu'il sait des autres. À Rowden, dit-il, il est « dans la tranche des victimes » : il apprend les styles de combat en se faisant tabasser. Skaði, 3.1, mèches bleutées et yeux presque blancs, le pousse du doigt sur le front : se faire frapper puis revenir, ce n'est pas s'adapter. L'important n'est pas de gagner, c'est d'en ressortir entier. Il tente de deviner son aura et tombe juste, la glace ; elle perd son sourire. Ils parlent de l'ancien roi, ce brasier aujourd'hui recherché par les autorités, et du trône vide : Louis s'attend à des injustices en cascade. Ça ne plaît pas à Skaði ; elle lui souhaite bonne chance, une tape sur l'épaule, et file à l'entraînement. Louis repart en se faisant tout petit."
   },
   {
     "date": "2026-12-14",
@@ -918,5 +918,113 @@
     "lieu": "Vieille maison de Wellston, base Spectre de Wellston",
     "personnages": ["Telemachus","Aris","Lucina","Orrin"],
     "texte": "Par message, Telemachus rassure Lucina : il a fait ce qu'il fallait pour Orrin, on récupérera sa capacité. Devant une vieille maison de Wellston, Aris, haut niveau d'après son dossier scolaire, attend quelqu'un, le pied posé sur une marque au sol. Telemachus fait mine d'ôter son casque de moto et l'en frappe à la tempe. Il lui lie poignets et chevilles, lui injecte un sédatif, photographie la marque sous deux angles, et l'emmène à moto comme un ami épuisé. Dans la salle de recharge, il le dépose devant Orrin : « La mission est terminée. Lucina m'a aidé, sans elle ça n'aurait pas été aussi propre. » C'est faux. Lucina arrive de Westview ; il la remercie « pour tout à l'heure », et pense : joue le jeu. Isaure, qui suit sa localisation en direct depuis qu'elle a cloné son téléphone, peut voir où il est allé ce soir-là."
+  },
+  {
+    "date": "2026-12-21",
+    "fin": "2026-12-28",
+    "titre": "★ Orrin veut Hizo et John",
+    "type": "plot",
+    "lieu": "Base Spectre de Wellston",
+    "personnages": ["Orrin","Telemachus","Lucina","Aris"],
+    "texte": "Aris est toujours inconscient contre le mur. Orrin constate qu'ils ne sont que deux : les autres ne tiennent sans doute pas à récupérer leur capacité. Lucina lance que nul ne peut faire face à la sienne ; Orrin active la sienne, et son corps refuse de lui obéir. Telemachus se fige, {s'il voit que ça me touche, il s'en servira}, puis demande qu'il la libère, s'il vous plaît. La leçon passée, Orrin augmente un peu le pourcentage pour les récompenser, mais il lui faut une dernière mission avant de leur rendre leur puissance de base : ramener les deux qui n'ont pas été capturés la première fois. Hizo, le roi d'Agwin, et John, l'ancien roi de Wellston. Telemachus objecte que Hizo n'a jamais été haut niveau ; Orrin le traite de stalker, Lucina rappelle qu'un roi connaît ses voisins. « Ramenez-les-moi tous les deux, je ne veux pas d'histoire. » Après la recharge, Telemachus affiche 5.4 et Lucina 4.1. Elle propose de commencer par John, à Wellston, en manipulant les esprits pour passer inaperçus. Ils quittent la base."
+  },
+  {
+    "date": "2026-12-21",
+    "fin": "2026-12-30",
+    "titre": "Ruby à l'infirmerie, Dao tient parole",
+    "type": "lien",
+    "lieu": "Infirmerie du lycée de New Bostin",
+    "personnages": ["Ruby","Wu Dao"],
+    "texte": "L'infirmier est formel : Elina a fait du bon travail, il ne faut plus que du repos. Qui est Wu Dao pour elle ? « Actuellement, on est amis », répond-il en rougissant, et l'infirmier note le « actuellement ». Dao retrouve le cache-œil dans un couloir, le lave, et revient à midi avec deux sandwichs. Ruby porte des lunettes de soleil sur son œil vert, boite, lui réclame son pull et se relève sans cesse pour le faire tourner en bourrique. Il lui promet de revenir après les cours, un baiser sur le front, et il revient. Elle a fui ses parents et vit seule dans un appartement à quarante-cinq minutes à pied ; on lui a toujours dit qu'elle était bizarre, et elle le raconte en souriant. Elle se sent seule : c'est lui qui viendra dormir chez elle, goûter ses plats et son « petit élixir secret ». Dao hésite, accepte, et part prévenir la direction et sa famille. Mais il reste un cours, et Ruby est déjà en route."
+  },
+  {
+    "date": "2026-12-21",
+    "fin": "2026-12-29",
+    "titre": "★ Kael et John au parc : « On m'a forcé »",
+    "type": "tournant",
+    "lieu": "Parc de Wellston",
+    "personnages": ["Kael","John"],
+    "texte": "Kael joue sur un banc avec un couteau d'ombre, l'air perturbé. Quand John arrive, il le fait disparaître et ment, mal : lui non plus n'a rien récupéré. Il avoue seulement qu'il voulait être justicier ; John lui prédit qu'Ember l'aurait mis « entre quatre planches ». Quatre racketteurs les encerclent. Deux d'entre eux plaquent John au sol ; Kael arrache un panneau du parc, prend un laser au flanc gauche, puis rend le panneau tranchant en faisant mine que sa capacité vient de revenir. Dans un effort presque surhumain, celle de John semble s'activer à son tour : il se libère et met les plus fragiles à terre d'un coup au plexus. Les deux derniers s'enfuient. John ne lâche pas : Sera a mis des mois à retrouver sa capacité, et lui, déjà ? « On m'a forcé. » À voix basse, Kael raconte qu'on lui a rendu 50 % pour ramener un haut niveau, et qu'on peut le tuer s'il échoue ou s'il parle. Il ne nomme ni Orrin ni Spectre. « Si je pouvais, je leur éclaterais bien la gueule », dit John, sans savoir qu'Orrin vient justement de le réclamer."
+  },
+  {
+    "date": "2026-12-22",
+    "fin": "2026-12-22",
+    "titre": "Axel et Sun au bord de l'étang",
+    "type": "rencontre",
+    "lieu": "Parc de New Bostin",
+    "personnages": ["Axel","Sun"],
+    "texte": "Sorti prendre l'air, Axel croise Sun, le roi du lycée, et s'étonne qu'il connaisse son nom. Être roi, c'est pareil, dit Sun, avec quelques choses en plus à gérer. Axel lui parle des rumeurs sur VOID, un tueur sans capacité qui rendrait les gens fous avec une drogue avant de les abattre. Sun serre les poings : les gens n'ont-ils que ça à faire ? Que feraient-ils face à lui ? Sun n'en a aucune idée. Axel mettrait la victime à l'abri, ou chercherait de l'aide ; « mais sans doute que la peur me garderait totalement paralysé »."
+  },
+  {
+    "date": "2026-12-22",
+    "fin": "2026-12-29",
+    "titre": "Axel : la barrière, puis la compression",
+    "type": "ecole",
+    "lieu": "Villa des parents d'Axel",
+    "personnages": ["Axel"],
+    "texte": "Son combat contre Ruby l'a poussé plus loin que d'habitude : Axel est passé à 3.4. Il déplace plusieurs objets à la fois, dose ses impulsions contre un coussin, puis s'attaque à la barrière improvisée ce jour-là : un demi-cercle d'abord, une sphère complète au bout de plusieurs heures. Vient la compression, pousser un objet dans deux directions contraires en même temps. Son esprit n'y arrive pas. Alors il prend deux craies et écrit la même chose des deux mains au tableau noir, pendant deux heures."
+  },
+  {
+    "date": "2026-12-27",
+    "fin": "2026-12-28",
+    "titre": "Irene, l'As, fait le ménage à Agwin",
+    "type": "ecole",
+    "lieu": "Toit et couloir du lycée d'Agwin",
+    "personnages": ["Irene"],
+    "texte": "Le roi d'Agwin ne donne plus signe de vie. Si on défie l'école, ce sera à elle de le remplacer : Irene s'entraîne chaque jour sur le toit et rêve de battre Wellston. On vient la chercher : six élèves se battent dans un couloir. Elle attend cinq minutes, le silence se fait autour d'elle, puis une sphère disperse le groupe. Ils recommencent à s'insulter. Deux petites sphères plus tard, tous les six sont encastrés dans le mur, KO. « Si vous voulez vous battre, faites ça dehors dans la cour. »"
+  },
+  {
+    "date": "2026-12-27",
+    "fin": "2026-12-29",
+    "titre": "Morgane et Louis : un combat pour le carnet",
+    "type": "rencontre",
+    "lieu": "Rue de Wellston",
+    "personnages": ["Morgane","Louis"],
+    "texte": "Louis rase les murs de Wellston quand il voit Morgane mettre en fuite des niveaux moyens qui s'en prenaient à plus faible. « Personne ne choisit d'être faible. » Il sort son carnet : il note les capacités pour survivre, en espérant pouvoir le brûler un jour. Elle lui propose un combat amical pour remplir la page. Il frappe au foie, elle sent à peine le coup ; elle l'envoie au sol en se retenant ; une feinte au visage, et il la touche au ventre. « Pas mal, jolie feinte. » D'une onde de choc, elle le repousse et se soigne. Il l'invite à s'entraîner avec ses partenaires, dont Julia la télépathe, et ils échangent leurs numéros. À Louis, Morgane confie son vrai niveau, 6.3 à la dernière mesure, et lui demande de ne pas le crier sur les toits. « Tu es… monstrueuse. Enfin, dans le bon sens du terme. »"
+  },
+  {
+    "date": "2026-12-28",
+    "fin": "2026-12-29",
+    "titre": "Telemachus force le bouchon",
+    "type": "plot",
+    "lieu": "Chez Telemachus, messagerie privée",
+    "personnages": ["Telemachus","Lucina"],
+    "texte": "Fini les pulsations timides : par vagues, jusqu'à ce que ça casse. Un flux long, trois impulsions sèches, et on recommence. La fissure se ramifie, un filet d'aura un peu plus épais passe, puis la brèche se resserre. À la quatrième série, sa vision se trouble et il s'écroule sur le tapis. Le bouchon est toujours là, craquelé de partout. « Têtu, lui aussi. » Peu après minuit, il écrit à Lucina : [Comment on s'organise pour choper les deux poulets ?]"
+  },
+  {
+    "date": "2026-12-28",
+    "fin": "2026-12-28",
+    "titre": "Isaure sur le toit de Rowden",
+    "type": "ecole",
+    "lieu": "Toit du lycée de Rowden",
+    "personnages": ["Isaure"],
+    "texte": "Seule sur le toit dans le vent de décembre, le livre lesté d'une brique, Isaure bande ses poings. Au sixième pas de fente, la vieille blessure tire. Pompes sur le béton glacé, coups dans le vide, l'épaule toujours en retard. {Encaisser, c'est ce qui me manque. Courir, je ne le ferai jamais.} Elle tient face au vent, une serviette roulée contre le ventre, jusqu'à ce que ses cuisses tremblent. Dans le livre : [Toit du lycée. Trois séries. Appui à travailler.]"
+  },
+  {
+    "date": "2026-12-29",
+    "fin": "2026-12-30",
+    "titre": "★ Arlequin fait tomber Volcan",
+    "type": "combat",
+    "lieu": "Branish (toits)",
+    "personnages": ["Arlequin","Isaure","Volcan","Brims","Rooke","Rocco","Hugo","Mara","Garance","Casino"],
+    "texte": "Sur un toit de Branish, six amplifiés attendent Arlequin : Rooke, Rocco, Hugo, Mara, Garance et Casino. « Ember a payé pour ce masque. » Près du château d'eau, une femme en manteau sombre referme une mallette du pied : Volcan. « Quarante minutes. Ne les gaspillez pas sur un gamin avec une ardoise. » Les fils de Garance aux chevilles, Arlequin encaisse et rend, un par un : Mara, Hugo, Rooke, Rocco s'écroulent. Volcan sort de l'ombre, « je n'aime pas qu'on abîme ma clientèle », et abat ses griffes de flammes de l'épaule à la hanche. Elles claquent comme sur de l'acier. « Tu ne saignes même pas. Qu'est-ce que tu es ? » Arlequin lui saisit le poignet et lui rend tout d'un seul coup de poing, Power 29,5. Les griffes s'éteignent, le chapeau roule sur le gravier. Casino saute du toit, Garance finit contre la cheminée. Un éclair : Brims, doigts crépitants, prend Volcan dans ses bras. « Elle est tombée à qui ? Pas aujourd'hui. » Quand la lumière retombe, il ne reste que la mallette. Arlequin vérifie le pouls de Garance, la tourne sur le côté, et disparaît dans Branish, la mallette sous le bras."
+  },
+  {
+    "date": "2026-12-29",
+    "fin": "2026-12-30",
+    "titre": "Julia cherche un cobaye, Blyke se propose",
+    "type": "ecole",
+    "lieu": "Couloir A du lycée de Wellston",
+    "personnages": ["Julia","Blyke"],
+    "texte": "Julia traîne dans le couloir, sans cours et sans idée : comment entraîner la télépathie sans embêter tout le monde ? Blyke s'adosse au mur et se propose, à deux conditions : elle le prévient avant, et elle s'arrête s'il dit stop. Elle ne lit pas les pensées, explique-t-elle directement dans sa tête, mais elle peut parler ainsi et entendre la réponse. Il sursaute, puis sourit. {Bon. Si tu m'entends, dis-le-moi.}"
+  },
+  {
+    "date": "2026-12-30",
+    "fin": "2026-12-30",
+    "titre": "Le cours d'autodéfense d'Elina",
+    "type": "ecole",
+    "lieu": "Salle de sport du lycée de New Bostin",
+    "personnages": ["Elina","Axel","Ruby","Wu Dao"],
+    "texte": "Lassée de voir des élèves en embêter d'autres, la reine de New Bostin ouvre un cours d'autodéfense. Axel arrive le premier et espère qu'elle ne se souvient pas de lui ; Ruby, lunettes de soleil sur le nez, le présente comme « le seul mec à m'avoir “battue” ». Elina avait tout vu, et lui souhaite la bienvenue. Axel a appris à se battre avec son oncle depuis ses dix ans ; Ruby, avec son grand frère, dans le froid et la neige de son pays natal. Elina, elle, préfère ne pas parler de son passé : et si on commençait ? Premier exercice, frapper dans le vide. Wu Dao entre, essoufflé d'avoir couru, et soupire de soulagement en voyant Ruby entière. Axel remarque qu'elle a la tête lourde, à la poser sur toutes les épaules : elle le mord, essuie d'un coup de manche, et repose la tête."
   }
 ]

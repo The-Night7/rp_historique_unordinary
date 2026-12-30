@@ -73,7 +73,7 @@
         "date": "10 oct. → 1 nov.",
         "x": 56,
         "y": 44,
-        "detail": "Agent exécutif d'Ember : vend douze fioles à Grasshill, exécute les acheteurs du quartier low-tier (« ils vont en payer chaque gramme »)."
+        "detail": "Agent exécutif d'Ember : vend douze fioles à Grasshill, exécute les acheteurs du quartier low-tier (« ils vont en payer chaque gramme »). Le 30 décembre à Branish, Arlequin la met à terre ; Brims l'emporte et sa mallette reste."
       },
       {
         "id": "ablaze",
@@ -107,7 +107,7 @@
         "date": "24–25 oct.",
         "x": 9,
         "y": 90,
-        "detail": "Isaure sous le masque (« elle », Debt) : à Branish elle observe le duel Vitalis–Fury, accumule des dettes et les rembourse sur Fury ; elle est aussi au quartier low-tier."
+        "detail": "Isaure sous le masque (« elle », Debt) : à Branish elle observe le duel Vitalis–Fury, accumule des dettes et les rembourse sur Fury ; elle est aussi au quartier low-tier. Le 30 décembre, toujours à Branish, elle fait tomber Volcan et repart avec la mallette."
       },
       {
         "id": "vitalis",
@@ -240,7 +240,7 @@
         "sous_titre": "Chef de Spectre",
         "x": 43,
         "y": 13,
-        "detail": "Dirige Spectre. Sa machine rend 25 % de la capacité par recharge d'environ une semaine ; il impose le marché aux prisonniers."
+        "detail": "Dirige Spectre. Sa machine rend 25 % de la capacité par recharge d'environ une semaine ; il impose le marché aux prisonniers. En décembre, il recharge à 50 % puis davantage, contre des hauts niveaux : Aris, puis Hizo et John."
       },
       {
         "id": "marche",
@@ -378,7 +378,7 @@
         "date": "21 oct.",
         "x": 74,
         "y": 70,
-        "detail": "Injecté par une silhouette dans la rue, inconscient environ 24 h. Se réveille à l'hôpital sans capacité."
+        "detail": "Injecté par une silhouette dans la rue, inconscient environ 24 h. Se réveille à l'hôpital sans capacité. Le 28 décembre, elle semble s'activer un instant au parc ; Orrin vient de réclamer sa capture."
       },
       {
         "id": "hizo",
@@ -389,7 +389,7 @@
         "date": "21 oct.",
         "x": 91,
         "y": 70,
-        "detail": "Inconscient environ 24 h, se réveille à l'hôpital sans capacité. Toujours rien le 2 novembre."
+        "detail": "Inconscient environ 24 h, se réveille à l'hôpital sans capacité. Toujours rien le 2 novembre. Fin décembre, Orrin réclame sa capture."
       },
       {
         "id": "debloc",

@@ -41,7 +41,10 @@
         "texte": "Confie à Ice sa capacité « affaiblie voire disparue » ; ressent ce que vivent les plus faibles."
       },
       {"date": "2026-12-02", "type": "arc", "texte": "Prévient Orrin : à son niveau actuel, affronter un haut niveau serait du suicide."},
-      {"date": "2026-12-07", "type": "evo", "texte": "Recharge d'Orrin à 50 % : 5.4 ramené à 2.7. « Ça va, Machus ? »"}
+      {"date": "2026-12-07", "type": "evo", "texte": "Recharge d'Orrin à 50 % : 5.4 ramené à 2.7. « Ça va, Machus ? »"},
+      {"date": "2026-12-23", "type": "arc", "texte": "Se vante devant Orrin, qui la paralyse d'une pensée ; elle reste calme."},
+      {"date": "2026-12-27", "type": "evo", "texte": "Recharge augmentée : sa fiche affiche 4.1."},
+      {"date": "2026-12-28", "type": "plot", "texte": "Propose de commencer par John, en manipulant les esprits pour passer inaperçus."}
     ]
   },
   "fiche_rp": {
@@ -103,7 +106,7 @@
   "apres_attaque": {
     "effet": "Injectée par un téléporteur, enlevée",
     "statut": "partielle",
-    "recuperation": "Recharge de ~10 min, partielle et temporaire ; « quasiment rien » le 22, « affaiblie voire disparue » le 28 ; épuisée le 24 nov. ; recharge à 50 % le 7 déc. (5.4 ramené à 2.7)"
+    "recuperation": "Recharge de ~10 min, partielle et temporaire ; « quasiment rien » le 22, « affaiblie voire disparue » le 28 ; épuisée le 24 nov. ; recharge à 50 % le 7 déc. (5.4 ramené à 2.7) ; recharge augmentée le 27 déc. (4.1)"
   },
   "recuperation_capacite": [
     {"date": "2026-10-19", "min": 100, "max": 100, "texte": "Pleine capacité"},
@@ -112,6 +115,7 @@
     {"date": "2026-10-22", "min": 25, "max": 25, "texte": "Un quart : peut lire les pensées, plus les contrôler"},
     {"date": "2026-10-28", "min": 10, "max": 25, "texte": "« Affaiblie voire disparue »"},
     {"date": "2026-11-24", "min": 0, "max": 0, "texte": "Recharge épuisée au bout d'une semaine"},
-    {"date": "2026-12-07", "min": 50, "max": 50, "texte": "Recharge d'Orrin : 5.4 ramené à 2.7"}
+    {"date": "2026-12-07", "min": 50, "max": 50, "texte": "Recharge d'Orrin : 5.4 ramené à 2.7"},
+    {"date": "2026-12-27", "min": 75, "max": 75, "texte": "Recharge augmentée par Orrin : 4.1 affiché sur 5.4"}
   ]
 }

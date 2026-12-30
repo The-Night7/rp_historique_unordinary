@@ -50,7 +50,8 @@
         "texte": "Quartier low-tier : Vitalis bat quatre amplifiés, Volcan les exécute (« ils vont en payer chaque gramme »)."
       },
       {"date": "2026-12-05", "texte": "Lovun : Nobody (Blyke) détruit trois fioles à deux cents la dose ; le vendeur, Bastien, bondit à huit mètres sous l'effet de la sienne."},
-      {"date": "2026-12-06", "texte": "Brims, masque strié d'orange et emblème de flamme, réclame les fioles : « c'est nous qui les avions confiées à ce vendeur ». Électricité, griffes de feu, régénération ; il garde un lambeau du sweat de Nobody."}
+      {"date": "2026-12-06", "texte": "Brims, masque strié d'orange et emblème de flamme, réclame les fioles : « c'est nous qui les avions confiées à ce vendeur ». Électricité, griffes de feu, régénération ; il garde un lambeau du sweat de Nobody."},
+      {"date": "2026-12-30", "texte": "Branish : six amplifiés payés par Ember pour prendre le masque d'Arlequin. Volcan intervient et tombe ; Brims l'emporte dans un éclair, mais la mallette reste aux mains d'Arlequin (contenu non montré)."}
     ]
   },
   {
@@ -90,7 +91,9 @@
         "texte": "Au parc, Keito explique le but : ramener tous les High Tier et au-dessus au niveau des Low Tier par la technologie, sur ordre d'Orrin."
       },
       {"date": "2026-11-30", "texte": "Orrin exige un ou deux hauts niveaux « pour un projet », désactivés si besoin, avant la prochaine recharge."},
-      {"date": "2026-12-03", "texte": "Nouvelle recharge : Telemachus passe le premier, réglé à 50 % de sa capacité, 60–70 % avec les 10–20 % qu'il avait forcés."}
+      {"date": "2026-12-03", "texte": "Nouvelle recharge : Telemachus passe le premier, réglé à 50 % de sa capacité, 60–70 % avec les 10–20 % qu'il avait forcés."},
+      {"date": "2026-12-25", "texte": "Contre Aris, Orrin augmente la recharge de Telemachus (5.4) et de Lucina (4.1), et exige une dernière mission : lui ramener Hizo et John."},
+      {"date": "2026-12-28", "texte": "Au parc de Wellston, la capacité de John semble s'activer d'elle-même, sans machine, le temps d'un combat. Kael lui avoue son marché à 50 %."}
     ]
   }
 ]

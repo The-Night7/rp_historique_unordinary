@@ -31,13 +31,15 @@
         "date": "2026-10-22",
         "type": "arc",
         "texte": "Se réveille, vomit, capacité inactivable : « c'est pour le mieux, je suppose »."
-      }
+      },
+      {"date": "2026-12-28", "type": "evo", "texte": "Plaqué au sol au parc, sa capacité semble s'activer un instant ; sa fiche affiche « ??? »."},
+      {"date": "2026-12-28", "type": "plot", "texte": "Fait parler Kael, sans savoir qu'Orrin vient de réclamer sa capture."}
     ]
   },
   "apres_attaque": {
     "effet": "Injecté dans la rue, inconscient ~24 h",
-    "statut": "perdue",
-    "recuperation": "Capacité inactivable le 22 oct. (« pour le mieux »)"
+    "statut": "partielle",
+    "recuperation": "Capacité inactivable le 22 oct. (« pour le mieux ») ; elle semble se réveiller le 28 déc., le temps d'un combat, niveau inconnu"
   },
   "recuperation_capacite": [
     {"date": "2026-10-19", "min": 100, "max": 100, "texte": "Pleine capacité"},

@@ -1,6 +1,6 @@
 # Julia
 
-135 messages · du 12/08 au 21/12 · 40 scènes
+140 messages · du 12/08 au 30/12 · 43 scènes
 
 **Télépathe discrète** — Wellston · Mental · Telepathy 4.4 → 4.5
 
@@ -32,6 +32,7 @@ Julia protège plus qu'elle ne combat. Durant la randonnée, elle est presque no
 - 20/10 · Arc : Piégée dans une bulle d'eau, appelle à l'aide par télépathie ; Isen l'aide à sortir : « Bordel je ne sers à rien… ».
 - 24/10 · Intrigue : À l'hôpital : « Notre niveau a été divisé par deux. »
 - 2/11 · Lien : Échange son numéro avec Louis.
+- 30/12 · Évolution : Entraîne sa télépathie sur Blyke, volontaire, dans un couloir de Wellston.
 
 ## Événements
 
@@ -43,23 +44,24 @@ Julia protège plus qu'elle ne combat. Durant la randonnée, elle est presque no
 - **22/10 → 28/10 · Hôpital : John et Hizo ne retrouvent pas leur capacité** (Intrigue · Hôpital de Westview) : Vingt-quatre heures après l'attaque, quatre élèves sont portés disparus. John et Hizo, inconscients, se réveillent le 22 : vomissements, capacité impossible à activer. Kaito Vance prélève le sang d'Hizo, cherche un remède et remarque que plusieurs étudiants ont disparu avant d'être « retrouvés ». Hizo se demande s'il est lié à Void, qui n'est autre que lui sous le masque. Laura sort le 23, Mitsu le 24. Entre-temps, Louis, Julia, Mitsu et Kaïra s'y croisent et se lient.
 - **5/11 · Louis dévoile son niveau** (Rencontre · Hôpital de Westview) : « Je suis 1.7 », dit Louis, crispé, comme s'il s'attendait à être maltraité. Mitsu répond 5.5, en espérant ne pas passer pour un de « ces hauts niveaux ».
 - **8/11 → 10/11 · Louis, Mitsu et Julia se quittent à l'hôpital** (Lien · Hôpital de Westview) : Le 8 novembre, Louis dit qu'il se fait tard et qu'il va préparer ses affaires pour le lendemain. Mitsu leur souhaite un bon rétablissement et s'en va. Julia reste silencieuse : elle ne sait pas quoi dire. Louis lui souhaite un bon retour, en espérant la revoir « dans de meilleures circonstances ». Le 9, il lui propose de l'aide pour ses bagages ; elle refuse, elle rentrera en transports en commun. Le 10, Julia sort vers la gare et le remercie.
+- **29/12 → 30/12 · Julia cherche un cobaye, Blyke se propose** (École · Couloir A du lycée de Wellston) : Julia traîne dans le couloir, sans cours et sans idée : comment entraîner la télépathie sans embêter tout le monde ? Blyke s'adosse au mur et se propose, à deux conditions : elle le prévient avant, et elle s'arrête s'il dit stop. Elle ne lit pas les pensées, explique-t-elle directement dans sa tête, mais elle peut parler ainsi et entendre la réponse. Il sursaute, puis sourit. {Bon. Si tu m'entends, dis-le-moi.}
 
 ## Partenaires de scène (messages échangés)
 
 - Louis : 41
 - Leonie : 37
-- Soren : 33
+- Soren : 35
 - Mitsu : 26
 - Lucina : 17
 - Hizo Vertini : 15
+- Blyke : 14
 - Beta : 13
-- Blyke : 10
 
 ## Lieux (messages)
 
 - rue : 41
 - hopital-de-westview : 40
-- couloir-a : 14
+- couloir-a : 18
 - entrée-du-lycée : 12
 - limite-de-la-ville : 9
 - hall : 7

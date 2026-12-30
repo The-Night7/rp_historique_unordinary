@@ -37,7 +37,8 @@
         "date": "2026-11-03",
         "type": "plot",
         "texte": "Quartier low-tier, pseudo 6.4."
-      }
+      },
+      {"date": "2026-12-28", "type": "bond", "texte": "Se bat à l'amiable avec Louis, lui confie son vrai niveau et accepte d'entraîner ses partenaires."}
     ]
   },
   "apres_attaque": {

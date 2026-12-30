@@ -25,7 +25,8 @@
         "texte": "Piégée dans une bulle d'eau, appelle à l'aide par télépathie ; Isen l'aide à sortir : « Bordel je ne sers à rien… »."
       },
       {"date": "2026-10-24", "type": "plot", "texte": "À l'hôpital : « Notre niveau a été divisé par deux. »"},
-      {"date": "2026-11-02", "type": "bond", "texte": "Échange son numéro avec Louis."}
+      {"date": "2026-11-02", "type": "bond", "texte": "Échange son numéro avec Louis."},
+      {"date": "2026-12-30", "type": "evo", "texte": "Entraîne sa télépathie sur Blyke, volontaire, dans un couloir de Wellston."}
     ]
   },
   "apres_attaque": {"effet": "Niveau divisé", "statut": "complète", "recuperation": "Non désactivée : capacité retrouvée"}

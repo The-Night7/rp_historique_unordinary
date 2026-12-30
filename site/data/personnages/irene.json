@@ -24,7 +24,8 @@
       },
       {"date": "2026-09-07", "type": "plot", "texte": "Envoie Ramlethal chercher Hizo et Johaness."},
       {"date": "2026-10-12", "type": "bond", "texte": "Discute avec Marie au centre commercial."},
-      {"date": "2026-11-03", "type": "fight", "texte": "Teste la pression sur Marou."}
+      {"date": "2026-11-03", "type": "fight", "texte": "Teste la pression sur Marou."},
+      {"date": "2026-12-28", "type": "fight", "texte": "En l'absence du roi, met KO six élèves qui se battaient dans un couloir d'Agwin."}
     ]
   }
 }

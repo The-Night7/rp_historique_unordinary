@@ -1,6 +1,6 @@
 # Rein
 
-24 messages · du 23/08 au 22/10 · 5 scènes
+25 messages · du 23/08 au 21/12 · 6 scènes
 
 **Dominée par Orrin** — Agwin · Creation · Arachnid 4.9
 
@@ -54,17 +54,17 @@ Rein, aux pattes d'araignée, attaque Keito dans le dos, est poignardée au cou,
 
 ## Partenaires de scène (messages échangés)
 
-- Telemachus : 24
+- Telemachus : 25
 - Keito : 15
 - Mitsu : 10
+- Orrin : 10
 - Irene : 9
-- Orrin : 9
-- Lucina : 8
+- Lucina : 9
 - Kael : 8
 - Isaure : 6
 
 ## Lieux (messages)
 
+- salle-de-recharge : 10
 - zone-turf-wars : 9
-- salle-de-recharge : 9
 - plage : 6

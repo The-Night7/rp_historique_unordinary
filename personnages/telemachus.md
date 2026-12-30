@@ -1,6 +1,6 @@
 # Telemachus
 
-397 messages · du 17/08 au 21/12 · 110 scènes
+409 messages · du 17/08 au 30/12 · 118 scènes
 
 **Le roi copieur, piqué par son frère** — Westview · Roi · Meta
 
@@ -30,7 +30,7 @@ Aura Deity (aura jaune). Niveau actuel 6.3 = (potentiel 9.5 × maîtrise 6.6) / 
 
 - Effet subi : Injecté par Keito, enlevé
 - Capacité : **partielle**
-- Récupération : Injecté le 21 oct. ; 25 % rendus par Orrin le 22 (sous le niveau 2) ; fissure du « bouchon » le 25, puis 10–20 % de plus forcés vers le 28 (estimation du personnage) ; recharge hebdomadaire à renouveler à la base ; presque plus rien le 20 nov., puis recharge réglée à 50 % le 3 déc., soit 60–70 % avec ses 10–20 % forcés.
+- Récupération : Injecté le 21 oct. ; 25 % rendus par Orrin le 22 (sous le niveau 2) ; fissure du « bouchon » le 25, puis 10–20 % de plus forcés vers le 28 (estimation du personnage) ; recharge hebdomadaire à renouveler à la base ; presque plus rien le 20 nov., puis recharge réglée à 50 % le 3 déc., soit 60–70 % avec ses 10–20 % forcés ; recharge augmentée le 27 déc. (5.4 affiché, pour 6.3 à pleine puissance).
 
 ## Récupération de la capacité (estimation)
 
@@ -43,6 +43,7 @@ Aura Deity (aura jaune). Niveau actuel 6.3 = (potentiel 9.5 × maîtrise 6.6) / 
 - 31/10 : 35–45 % — Bouchon toujours là, plus fragile
 - 20/11 : 10–20 % — Recharge épuisée : il ne reste que ses 10–20 % forcés
 - 3/12 : 60–70 % — Recharge d'Orrin réglée à 50 %, plus ses 10–20 % forcés
+- 27/12 : 85 % — Recharge augmentée par Orrin : 5.4 affiché sur 6.3
 
 ## Chronologie de sa fiche
 
@@ -84,6 +85,9 @@ Aura Deity (aura jaune). Niveau actuel 6.3 = (potentiel 9.5 × maîtrise 6.6) / 
 - 6/12 · Évolution : Médite seul chez lui pour apprendre à tenir son flux d'énergie sans qu'il lui échappe.
 - 14/12 · Évolution : Le bouchon laissé par l'aiguille est fissuré de partout ; il refuse encore de sauter le 18.
 - 20/12 · Intrigue : Assomme Aris d'un coup de casque, lui injecte un sédatif et le livre à Orrin, en prétendant que Lucina l'a aidé.
+- 25/12 · Intrigue : Orrin lui réclame Hizo et John avant de lui rendre sa puissance de base.
+- 27/12 · Évolution : Nouvelle recharge d'Orrin, un peu plus forte : il affiche 5.4.
+- 28/12 · Évolution : Attaque le bouchon par vagues jusqu'à s'écrouler ; craquelé de partout, il tient encore.
 
 ## Événements
 
@@ -113,6 +117,8 @@ Aura Deity (aura jaune). Niveau actuel 6.3 = (potentiel 9.5 × maîtrise 6.6) / 
 - **7/12 → 8/12 · Recharge de Lucina, Kael et Rein** (Intrigue · Base Spectre de Wellston) : Telemachus rappelle les autres dans la salle de recharge. Lucina s'installe après lui, Kael attend son tour, et Rein, absente de la scène, passe aussi. Chacun leur tour, Orrin les branche ; une demi-heure plus tard, ils reprennent conscience, la capacité revenue à la moitié : Rein 4.9 ramenée à 2.5, Lucina 5.4 à 2.7, Kael 5.3 à 2.7. « Bien. Maintenant que ça c'est fait, je compte sur vous pour me ramener d'autres hauts niveaux. » Kael ne fait pas de vague, « oui m'sieur », et repart la tête dans les nuages. Lucina va vers Telemachus : « Ça va, Machus ? » Il lui sourit. Tout va bien, dit-il, et il acquiesce à Orrin. Le lendemain, les yeux de Lucina se mettent à briller, et Telemachus entend sa voix dans sa tête : ça fait du bien de se sentir un peu plus proche de sa puissance, « même si on en reste loin ».
 - **14/12 → 18/12 · Telemachus et le bouchon fissuré** (Intrigue · Chez Telemachus) : Porte verrouillée, en tailleur, Telemachus cale ses pulsations sur son souffle et, toutes les trois expirations, en glisse une plus lourde dans la brèche. La douleur lui remonte dans les avant-bras ; la fêlure se ramifie et un filet d'aura plus épais passe de l'autre côté. Le bouchon tient, fissuré de partout « comme une vitre qui attend son dernier coup ». Le 18, il tente un flux continu : le bouchon grince et tient, une fissure minuscule de plus. « Une séance, peut-être deux, hein. Bravo, Mac. Prophète. »
 - **20/12 → 21/12 · ★ Telemachus livre Aris à Orrin** (Intrigue · Vieille maison de Wellston, base Spectre de Wellston) : Par message, Telemachus rassure Lucina : il a fait ce qu'il fallait pour Orrin, on récupérera sa capacité. Devant une vieille maison de Wellston, Aris, haut niveau d'après son dossier scolaire, attend quelqu'un, le pied posé sur une marque au sol. Telemachus fait mine d'ôter son casque de moto et l'en frappe à la tempe. Il lui lie poignets et chevilles, lui injecte un sédatif, photographie la marque sous deux angles, et l'emmène à moto comme un ami épuisé. Dans la salle de recharge, il le dépose devant Orrin : « La mission est terminée. Lucina m'a aidé, sans elle ça n'aurait pas été aussi propre. » C'est faux. Lucina arrive de Westview ; il la remercie « pour tout à l'heure », et pense : joue le jeu. Isaure, qui suit sa localisation en direct depuis qu'elle a cloné son téléphone, peut voir où il est allé ce soir-là.
+- **21/12 → 28/12 · ★ Orrin veut Hizo et John** (Intrigue · Base Spectre de Wellston) : Aris est toujours inconscient contre le mur. Orrin constate qu'ils ne sont que deux : les autres ne tiennent sans doute pas à récupérer leur capacité. Lucina lance que nul ne peut faire face à la sienne ; Orrin active la sienne, et son corps refuse de lui obéir. Telemachus se fige, {s'il voit que ça me touche, il s'en servira}, puis demande qu'il la libère, s'il vous plaît. La leçon passée, Orrin augmente un peu le pourcentage pour les récompenser, mais il lui faut une dernière mission avant de leur rendre leur puissance de base : ramener les deux qui n'ont pas été capturés la première fois. Hizo, le roi d'Agwin, et John, l'ancien roi de Wellston. Telemachus objecte que Hizo n'a jamais été haut niveau ; Orrin le traite de stalker, Lucina rappelle qu'un roi connaît ses voisins. « Ramenez-les-moi tous les deux, je ne veux pas d'histoire. » Après la recharge, Telemachus affiche 5.4 et Lucina 4.1. Elle propose de commencer par John, à Wellston, en manipulant les esprits pour passer inaperçus. Ils quittent la base.
+- **28/12 → 29/12 · Telemachus force le bouchon** (Intrigue · Chez Telemachus, messagerie privée) : Fini les pulsations timides : par vagues, jusqu'à ce que ça casse. Un flux long, trois impulsions sèches, et on recommence. La fissure se ramifie, un filet d'aura un peu plus épais passe, puis la brèche se resserre. À la quatrième série, sa vision se trouble et il s'écroule sur le tapis. Le bouchon est toujours là, craquelé de partout. « Têtu, lui aussi. » Peu après minuit, il écrit à Lucina : [Comment on s'organise pour choper les deux poulets ?]
 
 ## Mystères liés
 
@@ -123,20 +129,20 @@ Aura Deity (aura jaune). Niveau actuel 6.3 = (potentiel 9.5 × maîtrise 6.6) / 
 
 ## Partenaires de scène (messages échangés)
 
-- Lucina : 92
+- Lucina : 101
 - Beta : 69
 - Isaure : 51
 - Keito : 43
 - Ice : 40
 - Mitsu : 38
 - Kael : 33
-- Kaïra : 25
+- Rein : 26
 
 ## Lieux (messages)
 
+- salle-de-recharge : 52
 - toit : 51
-- salle-de-recharge : 44
-- chez-telemachus : 38
+- chez-telemachus : 40
 - plage : 30
 - zone-turf-wars : 30
 - bureau-wellston : 29

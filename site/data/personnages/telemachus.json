@@ -70,7 +70,10 @@
         "date": "2026-12-20",
         "type": "plot",
         "texte": "Assomme Aris d'un coup de casque, lui injecte un sédatif et le livre à Orrin, en prétendant que Lucina l'a aidé."
-      }
+      },
+      {"date": "2026-12-25", "type": "plot", "texte": "Orrin lui réclame Hizo et John avant de lui rendre sa puissance de base."},
+      {"date": "2026-12-27", "type": "evo", "texte": "Nouvelle recharge d'Orrin, un peu plus forte : il affiche 5.4."},
+      {"date": "2026-12-28", "type": "evo", "texte": "Attaque le bouchon par vagues jusqu'à s'écrouler ; craquelé de partout, il tient encore."}
     ]
   },
   "chronologie_fiche": [
@@ -133,7 +136,7 @@
   "apres_attaque": {
     "effet": "Injecté par Keito, enlevé",
     "statut": "partielle",
-    "recuperation": "Injecté le 21 oct. ; 25 % rendus par Orrin le 22 (sous le niveau 2) ; fissure du « bouchon » le 25, puis 10–20 % de plus forcés vers le 28 (estimation du personnage) ; recharge hebdomadaire à renouveler à la base ; presque plus rien le 20 nov., puis recharge réglée à 50 % le 3 déc., soit 60–70 % avec ses 10–20 % forcés."
+    "recuperation": "Injecté le 21 oct. ; 25 % rendus par Orrin le 22 (sous le niveau 2) ; fissure du « bouchon » le 25, puis 10–20 % de plus forcés vers le 28 (estimation du personnage) ; recharge hebdomadaire à renouveler à la base ; presque plus rien le 20 nov., puis recharge réglée à 50 % le 3 déc., soit 60–70 % avec ses 10–20 % forcés ; recharge augmentée le 27 déc. (5.4 affiché, pour 6.3 à pleine puissance)."
   },
   "recuperation_capacite": [
     {"date": "2026-10-19", "min": 100, "max": 100, "texte": "Pleine capacité"},
@@ -144,6 +147,7 @@
     {"date": "2026-10-28", "min": 35, "max": 45, "texte": "10–20 % forcés en plus du quart"},
     {"date": "2026-10-31", "min": 35, "max": 45, "texte": "Bouchon toujours là, plus fragile"},
     {"date": "2026-11-20", "min": 10, "max": 20, "texte": "Recharge épuisée : il ne reste que ses 10–20 % forcés"},
-    {"date": "2026-12-03", "min": 60, "max": 70, "texte": "Recharge d'Orrin réglée à 50 %, plus ses 10–20 % forcés"}
+    {"date": "2026-12-03", "min": 60, "max": 70, "texte": "Recharge d'Orrin réglée à 50 %, plus ses 10–20 % forcés"},
+    {"date": "2026-12-27", "min": 85, "max": 85, "texte": "Recharge augmentée par Orrin : 5.4 affiché sur 6.3"}
   ]
 }

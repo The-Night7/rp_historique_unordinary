@@ -52,7 +52,9 @@
         "type": "bond",
         "texte": "Accueille Andrea, nouvelle de Rowden, sur le toit ; un burger, un trajet, et un nom de plus dans le livre."
       },
-      {"date": "2026-12-24", "type": "evo", "texte": "Passe au niveau 7.6."}
+      {"date": "2026-12-24", "type": "evo", "texte": "Passe au niveau 7.6."},
+      {"date": "2026-12-28", "type": "evo", "texte": "Une heure sur le toit de Rowden à travailler l'encaissement."},
+      {"date": "2026-12-30", "type": "fight", "texte": "Sous le casque d'Arlequin, met Volcan à terre à Branish."}
     ]
   },
   "fiche_rp": {

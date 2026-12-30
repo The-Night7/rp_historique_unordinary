@@ -1,6 +1,6 @@
 # Blyke
 
-60 messages · du 20/10 au 18/12 · 12 scènes
+64 messages · du 20/10 au 30/12 · 13 scènes
 
 **Le roi qui veut apprendre le contrôle** — Wellston · Roi
 
@@ -47,17 +47,18 @@ Statuts : vigilantisme, distribution de substances illégales.
 - **6/12 · ★ Brims : l'homme d'Ember réclame ses fioles** (Combat · Lovun (toits)) : Trois toits plus au sud, un arc électrique s'abat là où Nobody allait se poser. Combinaison noire, capuche, masque strié d'orange, gants noirs, emblème de flamme sur la veste : Brims, 6.0, un « + » à côté de chaque chiffre. Ces fioles, dit-il, c'est eux qui les avaient confiées au vendeur, et il veut un nom et une école. Ses mains crachent de l'électricité, puis s'allongent en griffes de feu. Deux capacités, pense Blyke, c'est quoi ce délire. Les griffes roussissent sa manche ; une salve rouge lui déchire le flanc, et la peau se referme sous ses yeux. « De l'énergie pure, qui frappe au lieu de brûler. T'as pas un pouvoir de gamin de quartier. » Plus rapide, plus solide, et il guérit : Nobody comprend qu'il ne fait pas le poids. Les griffes lui lacèrent le mollet ; il se sert d'une explosion à bout portant pour basculer dans la rue plutôt que vers le ciel, et s'enfuit en boitant. Brims ne le suit pas. Il glisse dans sa poche un lambeau de sweat gris roussi, taché de sang. « Cours, petit. Soigne ta jambe. On se reverra, et ce jour-là, tu me rembourseras les trois fioles. » Au loin, une sirène commence enfin à monter.
 - **8/12 → 13/12 · Blyke et John : la couronne de trop** (École · Cour arrière du lycée de Wellston) : Adossé au mur de la cour arrière, Blyke lit trois fois le même paragraphe, ses notes de défaite pliées en marque-page. John passe : il fait un combat de regard avec son livre ? Blyke cache la couverture. Il a la tête ailleurs : le titre, tout le monde qui attend qu'il sache déjà quoi faire. {Et c'est toi qui me l'as refilé.} John hausse les épaules : il n'était pas fait pour être roi, Blyke, Remi et Isen s'en sortiront mieux ; lui, sans sa capacité, devra faire profil bas. Blyke se lève, plus grand d'un coup : il n'a pas besoin de sa bénédiction, il fera mieux, et qu'il laisse Isen en dehors de ça. John ne voit pas où est l'attaque. « Je vais gérer. À ma façon. »
 - **18/12 · Blyke, le roi transpire** (École · Salle de sport de Wellston) : Les élèves se figent quand Blyke entre. « Faites comme si j'étais pas là. » Tractions, mâchoire serrée : roi ou pas, s'il se ramollit, le premier qui le défiera le remettra à sa place. En partant : « Rangez les haltères. C'est pas parce qu'y a un nouveau roi que le ménage se fait tout seul. »
+- **29/12 → 30/12 · Julia cherche un cobaye, Blyke se propose** (École · Couloir A du lycée de Wellston) : Julia traîne dans le couloir, sans cours et sans idée : comment entraîner la télépathie sans embêter tout le monde ? Blyke s'adosse au mur et se propose, à deux conditions : elle le prévient avant, et elle s'arrête s'il dit stop. Elle ne lit pas les pensées, explique-t-elle directement dans sa tête, mais elle peut parler ainsi et entendre la réponse. Il sursaute, puis sourit. {Bon. Si tu m'entends, dis-le-moi.}
 
 ## Partenaires de scène (messages échangés)
 
 - Isen : 26
 - Beta : 15
 - Arlo : 14
+- Julia : 14
 - Liam : 11
 - Kael : 10
-- Julia : 10
 - Lucina : 9
-- Hizo Vertini : 4
+- Telemachus : 6
 
 ## Lieux (messages)
 
@@ -65,5 +66,5 @@ Statuts : vigilantisme, distribution de substances illégales.
 - chambre-isen-blyke : 12
 - centre-ville : 9
 - cours-arriere : 7
+- couloir-a : 4
 - plage : 2
-- salle-de-sport : 2

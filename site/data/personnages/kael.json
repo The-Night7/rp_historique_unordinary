@@ -37,7 +37,9 @@
       },
       {"date": "2026-11-06", "type": "fight", "texte": "S'entraîne contre Laura et saigne du nez."},
       {"date": "2026-12-03", "type": "plot", "texte": "Comprend qu'avec les hauts niveaux qu'il réclame, Orrin pourrait se bâtir une armée."},
-      {"date": "2026-12-07", "type": "evo", "texte": "Recharge d'Orrin à 50 % : 5.3 ramené à 2.7. « Oui m'sieur. »"}
+      {"date": "2026-12-07", "type": "evo", "texte": "Recharge d'Orrin à 50 % : 5.3 ramené à 2.7. « Oui m'sieur. »"},
+      {"date": "2026-12-28", "type": "fight", "texte": "Au parc, repousse quatre racketteurs avec un panneau rendu tranchant ; touché d'un laser au flanc."},
+      {"date": "2026-12-28", "type": "plot", "texte": "Avoue à John qu'on lui a rendu 50 % pour ramener un haut niveau, sans nommer Orrin."}
     ]
   },
   "apres_attaque": {

@@ -1,6 +1,6 @@
 # Elina
 
-38 messages · du 12/11 au 20/12 · 14 scènes
+48 messages · du 12/11 au 30/12 · 15 scènes
 
 ## Événements
 
@@ -10,13 +10,14 @@
 - **9/12 → 12/12 · Elina s'effondre** (Intrigue · Couloirs et infirmerie du lycée de New Bostin) : À peine éloignée, Elina est prise d'une de ses crises de mémoire. Elle s'appuie contre un mur, tente de marcher vers le toit, et s'écroule dans le couloir. Au bruit sourd, Wu Dao et Ruby accourent et la trouvent évanouie, sans une blessure. Wu Dao porte la reine du lycée jusqu'à l'infirmerie ; l'infirmier parle de fatigue, sans y croire lui-même. Dans le couloir, Wu Dao rend à Ruby son cache-œil. Contrôler la météo, alors ? Ruby s'approche, ses deux yeux bicolores et un sourire inquiétant : et si elle le manipulait depuis le début ? Puis elle éclate de rire. Le cours du matin est perdu ; ils partent vers le toit, elle en courant, lui sur l'ombre d'un tigre de l'Oussouri, noir et violet. « Tricheur. » Au détour d'une fenêtre, Ruby s'envole.
 - **14/12 → 21/12 · Sur le toit : le Valet et le roi de New Bostin** (Rencontre · Toit du lycée de New Bostin) : Wu Dao arrive sur le toit sur son tigre d'ombre et cherche Ruby, censée être passée par la fenêtre. Il glisse à Axel ce qu'il a appris : le Valet de New Bostin, c'est elle. Axel n'en revient pas, et lui conseille une routine d'entraînement comme celle que lui a transmise son oncle. Puis Ruby sort de sa cachette, elle a tout écouté, et défie Axel sur-le-champ. Un élève monte chercher le calme et trouve du monde : Sun, 5.7, quatrième année, roi de New Bostin. Wu Dao lui passe un bras autour des épaules, Sun le retire, et observe celle qui est donc le Valet. Elina, rétablie, s'installe dans un coin d'ombre pour regarder le ciel.
 - **15/12 → 16/12 · ★ Axel contre Ruby : l'orage du Valet** (Combat · Toit du lycée de New Bostin) : Une pièce lancée, et le combat commence au moment où elle touche le sol. Axel jette sa veste au visage de Ruby et fonce ; elle prend appui sur son bras pour lui grimper dessus, il la plaque au sol d'une poussée invisible, elle retourne la prise et lui tord le bras. Une feinte à la mâchoire, un vrai coup de pied dans les côtes. Axel répond en faisant voler sa veste dans son dos pour lui couvrir la tête, et enchaîne genou et coude. Mais plus il frappe, plus Ruby rit, et son aura grandit. Elle ôte son cache : l'œil d'émeraude, « on a la même couleur », dit Axel. La pluie tombe. Il lève les flaques en sphères, elle les plaque au sol d'un doigt et le cloue au toit sous les rafales. Il l'attire contre lui dans un champ de force ; elle le fauche d'une jambe, renonce à lui poser le pied sur la tête, puis s'élève dans le vent sous des nuages chargés d'éclairs : « moi sur cette terre, je prends mon pouvoir à cœur pour châtier… » Elle n'achève pas. Elle crache du sang et s'évanouit ; le vent la dépose devant Axel. Trop d'énergie, et trop de douleur ignorée, revenue d'un coup. Wu Dao va chercher Elina dans l'ombre, qui la soigne. Ruby se réveille, le haut blanc taché de rouge, le cache perdu dans le vide. Wu Dao, une larme sur la joue, la porte jusqu'à l'infirmerie sur un ours d'ombre, sa main dans la sienne, et demande qu'on signale l'accident aux professeurs. Ce n'est pas la faute d'Axel, dit-il.
+- **30/12 · Le cours d'autodéfense d'Elina** (École · Salle de sport du lycée de New Bostin) : Lassée de voir des élèves en embêter d'autres, la reine de New Bostin ouvre un cours d'autodéfense. Axel arrive le premier et espère qu'elle ne se souvient pas de lui ; Ruby, lunettes de soleil sur le nez, le présente comme « le seul mec à m'avoir “battue” ». Elina avait tout vu, et lui souhaite la bienvenue. Axel a appris à se battre avec son oncle depuis ses dix ans ; Ruby, avec son grand frère, dans le froid et la neige de son pays natal. Elina, elle, préfère ne pas parler de son passé : et si on commençait ? Premier exercice, frapper dans le vide. Wu Dao entre, essoufflé d'avoir couru, et soupire de soulagement en voyant Ruby entière. Axel remarque qu'elle a la tête lourde, à la poser sur toutes les épaules : elle le mord, essuie d'un coup de manche, et repose la tête.
 
 ## Partenaires de scène (messages échangés)
 
-- Wu Dao : 47
+- Wu Dao : 51
+- Axel : 23
 - Orion : 18
-- Axel : 14
-- Ruby : 9
+- Ruby : 18
 - Yugo Kurosagi : 3
 - Sun : 3
 - John : 1
@@ -25,8 +26,8 @@
 ## Lieux (messages)
 
 - parc : 17
+- salle-de-sport : 10
 - bureau-du-directeur : 7
 - salle-de-classe-1 : 7
 - toit : 3
 - entrée : 2
-- centre-ville : 1

@@ -1,6 +1,6 @@
 # Ruby
 
-65 messages · du 4/12 au 20/12 · 19 scènes
+85 messages · du 4/12 au 30/12 · 28 scènes
 
 ## Événements
 
@@ -11,12 +11,14 @@
 - **11/12 → 13/12 · Axel s'entraîne sur le toit** (Rencontre · Toit du lycée de New Bostin) : Les cours finis, Axel monte seul sur le toit. Shadow boxing : un crochet bloqué, une poussée de télékinésie pour faire reculer l'adversaire imaginaire, son sac qui décolle pour simuler une attaque dans l'angle mort, un coup de pied circulaire pour finir. Il cherche à fondre son pouvoir dans ses coups plutôt qu'à s'en servir comme d'un mur : « c'est pas encore suffisant ». Le 13, Ruby atterrit dans une bourrasque, essoufflée, et Wu Dao enfonce la porte sur son tigre d'ombre avant de le faire disparaître. Axel ne se dit pas dérangé : « Que fais-tu ici ? »
 - **14/12 → 21/12 · Sur le toit : le Valet et le roi de New Bostin** (Rencontre · Toit du lycée de New Bostin) : Wu Dao arrive sur le toit sur son tigre d'ombre et cherche Ruby, censée être passée par la fenêtre. Il glisse à Axel ce qu'il a appris : le Valet de New Bostin, c'est elle. Axel n'en revient pas, et lui conseille une routine d'entraînement comme celle que lui a transmise son oncle. Puis Ruby sort de sa cachette, elle a tout écouté, et défie Axel sur-le-champ. Un élève monte chercher le calme et trouve du monde : Sun, 5.7, quatrième année, roi de New Bostin. Wu Dao lui passe un bras autour des épaules, Sun le retire, et observe celle qui est donc le Valet. Elina, rétablie, s'installe dans un coin d'ombre pour regarder le ciel.
 - **15/12 → 16/12 · ★ Axel contre Ruby : l'orage du Valet** (Combat · Toit du lycée de New Bostin) : Une pièce lancée, et le combat commence au moment où elle touche le sol. Axel jette sa veste au visage de Ruby et fonce ; elle prend appui sur son bras pour lui grimper dessus, il la plaque au sol d'une poussée invisible, elle retourne la prise et lui tord le bras. Une feinte à la mâchoire, un vrai coup de pied dans les côtes. Axel répond en faisant voler sa veste dans son dos pour lui couvrir la tête, et enchaîne genou et coude. Mais plus il frappe, plus Ruby rit, et son aura grandit. Elle ôte son cache : l'œil d'émeraude, « on a la même couleur », dit Axel. La pluie tombe. Il lève les flaques en sphères, elle les plaque au sol d'un doigt et le cloue au toit sous les rafales. Il l'attire contre lui dans un champ de force ; elle le fauche d'une jambe, renonce à lui poser le pied sur la tête, puis s'élève dans le vent sous des nuages chargés d'éclairs : « moi sur cette terre, je prends mon pouvoir à cœur pour châtier… » Elle n'achève pas. Elle crache du sang et s'évanouit ; le vent la dépose devant Axel. Trop d'énergie, et trop de douleur ignorée, revenue d'un coup. Wu Dao va chercher Elina dans l'ombre, qui la soigne. Ruby se réveille, le haut blanc taché de rouge, le cache perdu dans le vide. Wu Dao, une larme sur la joue, la porte jusqu'à l'infirmerie sur un ours d'ombre, sa main dans la sienne, et demande qu'on signale l'accident aux professeurs. Ce n'est pas la faute d'Axel, dit-il.
+- **21/12 → 30/12 · Ruby à l'infirmerie, Dao tient parole** (Lien · Infirmerie du lycée de New Bostin) : L'infirmier est formel : Elina a fait du bon travail, il ne faut plus que du repos. Qui est Wu Dao pour elle ? « Actuellement, on est amis », répond-il en rougissant, et l'infirmier note le « actuellement ». Dao retrouve le cache-œil dans un couloir, le lave, et revient à midi avec deux sandwichs. Ruby porte des lunettes de soleil sur son œil vert, boite, lui réclame son pull et se relève sans cesse pour le faire tourner en bourrique. Il lui promet de revenir après les cours, un baiser sur le front, et il revient. Elle a fui ses parents et vit seule dans un appartement à quarante-cinq minutes à pied ; on lui a toujours dit qu'elle était bizarre, et elle le raconte en souriant. Elle se sent seule : c'est lui qui viendra dormir chez elle, goûter ses plats et son « petit élixir secret ». Dao hésite, accepte, et part prévenir la direction et sa famille. Mais il reste un cours, et Ruby est déjà en route.
+- **30/12 · Le cours d'autodéfense d'Elina** (École · Salle de sport du lycée de New Bostin) : Lassée de voir des élèves en embêter d'autres, la reine de New Bostin ouvre un cours d'autodéfense. Axel arrive le premier et espère qu'elle ne se souvient pas de lui ; Ruby, lunettes de soleil sur le nez, le présente comme « le seul mec à m'avoir “battue” ». Elina avait tout vu, et lui souhaite la bienvenue. Axel a appris à se battre avec son oncle depuis ses dix ans ; Ruby, avec son grand frère, dans le froid et la neige de son pays natal. Elina, elle, préfère ne pas parler de son passé : et si on commençait ? Premier exercice, frapper dans le vide. Wu Dao entre, essoufflé d'avoir couru, et soupire de soulagement en voyant Ruby entière. Axel remarque qu'elle a la tête lourde, à la poser sur toutes les épaules : elle le mord, essuie d'un coup de manche, et repose la tête.
 
 ## Partenaires de scène (messages échangés)
 
-- Wu Dao : 58
-- Axel : 28
-- Elina : 12
+- Wu Dao : 73
+- Axel : 34
+- Elina : 19
 - Sun : 4
 - John : 2
 - Issei : 1
@@ -24,8 +26,8 @@
 ## Lieux (messages)
 
 - salle-de-classe-1 : 25
+- infirmerie : 19
 - couloir-c : 17
 - toit : 7
-- infirmerie : 6
+- salle-de-sport : 7
 - Axel vs Ruby : 6
-- couloir-b : 3

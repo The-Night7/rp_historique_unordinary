@@ -1,6 +1,6 @@
 # Lucina
 
-309 messages · du 7/09 au 21/12 · 47 scènes
+317 messages · du 7/09 au 29/12 · 53 scènes
 
 **God's Mind, réduite au silence** — Westview · Mental · 5.2 → 5.3
 
@@ -24,7 +24,7 @@ Télépathe de haut niveau, Lucina perd presque tout dans l'attaque. Rechargée 
 
 - Effet subi : Injectée par un téléporteur, enlevée
 - Capacité : **partielle**
-- Récupération : Recharge de ~10 min, partielle et temporaire ; « quasiment rien » le 22, « affaiblie voire disparue » le 28 ; épuisée le 24 nov. ; recharge à 50 % le 7 déc. (5.4 ramené à 2.7)
+- Récupération : Recharge de ~10 min, partielle et temporaire ; « quasiment rien » le 22, « affaiblie voire disparue » le 28 ; épuisée le 24 nov. ; recharge à 50 % le 7 déc. (5.4 ramené à 2.7) ; recharge augmentée le 27 déc. (4.1)
 
 ## Récupération de la capacité (estimation)
 
@@ -35,6 +35,7 @@ Télépathe de haut niveau, Lucina perd presque tout dans l'attaque. Rechargée 
 - 28/10 : 10–25 % — « Affaiblie voire disparue »
 - 24/11 : 0 % — Recharge épuisée au bout d'une semaine
 - 7/12 : 50 % — Recharge d'Orrin : 5.4 ramené à 2.7
+- 27/12 : 75 % — Recharge augmentée par Orrin : 4.1 affiché sur 5.4
 
 ## Sa fiche RP
 
@@ -65,6 +66,9 @@ Source : https://docs.google.com/document/d/19va5De-jDkUA-LKT9YRGGOm9Cvcvpg4t0Ue
 - 28/10 · Arc : Confie à Ice sa capacité « affaiblie voire disparue » ; ressent ce que vivent les plus faibles.
 - 2/12 · Arc : Prévient Orrin : à son niveau actuel, affronter un haut niveau serait du suicide.
 - 7/12 · Évolution : Recharge d'Orrin à 50 % : 5.4 ramené à 2.7. « Ça va, Machus ? »
+- 23/12 · Arc : Se vante devant Orrin, qui la paralyse d'une pensée ; elle reste calme.
+- 27/12 · Évolution : Recharge augmentée : sa fiche affiche 4.1.
+- 28/12 · Intrigue : Propose de commencer par John, en manipulant les esprits pour passer inaperçus.
 
 ## Événements
 
@@ -85,6 +89,8 @@ Source : https://docs.google.com/document/d/19va5De-jDkUA-LKT9YRGGOm9Cvcvpg4t0Ue
 - **7/12 → 8/12 · Recharge de Lucina, Kael et Rein** (Intrigue · Base Spectre de Wellston) : Telemachus rappelle les autres dans la salle de recharge. Lucina s'installe après lui, Kael attend son tour, et Rein, absente de la scène, passe aussi. Chacun leur tour, Orrin les branche ; une demi-heure plus tard, ils reprennent conscience, la capacité revenue à la moitié : Rein 4.9 ramenée à 2.5, Lucina 5.4 à 2.7, Kael 5.3 à 2.7. « Bien. Maintenant que ça c'est fait, je compte sur vous pour me ramener d'autres hauts niveaux. » Kael ne fait pas de vague, « oui m'sieur », et repart la tête dans les nuages. Lucina va vers Telemachus : « Ça va, Machus ? » Il lui sourit. Tout va bien, dit-il, et il acquiesce à Orrin. Le lendemain, les yeux de Lucina se mettent à briller, et Telemachus entend sa voix dans sa tête : ça fait du bien de se sentir un peu plus proche de sa puissance, « même si on en reste loin ».
 - **20/12 → 21/12 · Marc et Lucina à la limite de la ville** (Rencontre · Plage et limite de la ville de Westview) : Sur la plage, Marc, 8.7, enchaîne ses formes, Vélocité, Défensif, Offensif, entre deux lignes tracées dans le sable, jusqu'à vider sa jauge. Un coup de vent emporte la page de ses notes. « …Évidemment. » Épuisé, il s'assied sur une pierre à la limite de la ville. Plus loin, Lucina lit les messages de Telemachus et sourit (« quel entêté ») ; sa capacité rechargée, dit-elle, perd en stabilité. Elle tente de contrôler un chat, qui lui résiste, et se tient la tête. Le Scanner de Marc lit sur elle une finesse très haute. Elle le prend pour un espion ; il lève les mains. « Tu serais déjà sous mon contrôle sans t'en rendre compte. » En elle-même, elle a eu peur : tant qu'on la croira Lucina la Manipulatrice, elle ne craint rien. Elle repart vers Wellston, d'un pas pressé.
 - **20/12 → 21/12 · ★ Telemachus livre Aris à Orrin** (Intrigue · Vieille maison de Wellston, base Spectre de Wellston) : Par message, Telemachus rassure Lucina : il a fait ce qu'il fallait pour Orrin, on récupérera sa capacité. Devant une vieille maison de Wellston, Aris, haut niveau d'après son dossier scolaire, attend quelqu'un, le pied posé sur une marque au sol. Telemachus fait mine d'ôter son casque de moto et l'en frappe à la tempe. Il lui lie poignets et chevilles, lui injecte un sédatif, photographie la marque sous deux angles, et l'emmène à moto comme un ami épuisé. Dans la salle de recharge, il le dépose devant Orrin : « La mission est terminée. Lucina m'a aidé, sans elle ça n'aurait pas été aussi propre. » C'est faux. Lucina arrive de Westview ; il la remercie « pour tout à l'heure », et pense : joue le jeu. Isaure, qui suit sa localisation en direct depuis qu'elle a cloné son téléphone, peut voir où il est allé ce soir-là.
+- **21/12 → 28/12 · ★ Orrin veut Hizo et John** (Intrigue · Base Spectre de Wellston) : Aris est toujours inconscient contre le mur. Orrin constate qu'ils ne sont que deux : les autres ne tiennent sans doute pas à récupérer leur capacité. Lucina lance que nul ne peut faire face à la sienne ; Orrin active la sienne, et son corps refuse de lui obéir. Telemachus se fige, {s'il voit que ça me touche, il s'en servira}, puis demande qu'il la libère, s'il vous plaît. La leçon passée, Orrin augmente un peu le pourcentage pour les récompenser, mais il lui faut une dernière mission avant de leur rendre leur puissance de base : ramener les deux qui n'ont pas été capturés la première fois. Hizo, le roi d'Agwin, et John, l'ancien roi de Wellston. Telemachus objecte que Hizo n'a jamais été haut niveau ; Orrin le traite de stalker, Lucina rappelle qu'un roi connaît ses voisins. « Ramenez-les-moi tous les deux, je ne veux pas d'histoire. » Après la recharge, Telemachus affiche 5.4 et Lucina 4.1. Elle propose de commencer par John, à Wellston, en manipulant les esprits pour passer inaperçus. Ils quittent la base.
+- **28/12 → 29/12 · Telemachus force le bouchon** (Intrigue · Chez Telemachus, messagerie privée) : Fini les pulsations timides : par vagues, jusqu'à ce que ça casse. Un flux long, trois impulsions sèches, et on recommence. La fissure se ramifie, un filet d'aura un peu plus épais passe, puis la brèche se resserre. À la quatrième série, sa vision se trouble et il s'écroule sur le tapis. Le bouchon est toujours là, craquelé de partout. « Têtu, lui aussi. » Peu après minuit, il écrit à Lucina : [Comment on s'organise pour choper les deux poulets ?]
 
 ## Mystères liés
 
@@ -94,11 +100,11 @@ Source : https://docs.google.com/document/d/19va5De-jDkUA-LKT9YRGGOm9Cvcvpg4t0Ue
 ## Partenaires de scène (messages échangés)
 
 - Ice : 189
-- Telemachus : 92
+- Telemachus : 100
 - Beta : 38
+- Orrin : 26
 - Isaure : 24
 - Kael : 19
-- Orrin : 18
 - Julia : 17
 - Hizo Vertini : 9
 
@@ -107,6 +113,6 @@ Source : https://docs.google.com/document/d/19va5De-jDkUA-LKT9YRGGOm9Cvcvpg4t0Ue
 - limite-de-la-ville : 98
 - centre-ville : 59
 - bibliotèque : 48
-- salle-de-recharge : 23
+- salle-de-recharge : 31
 - centre-commercial : 18
 - toit : 14
