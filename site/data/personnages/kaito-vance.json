@@ -28,5 +28,8 @@
         "texte": "Avocat charismatique et brillant, il garde un amour de jeunesse pour la magie de scène et utilise des métaphores d'illusionniste au tribunal. Icthyophobie (peur extrême des poissons)."
       }
     ]
-  }
+  },
+  "niveaux_dates": [
+    {"date": "2026-10-02", "niveau": 7.1}
+  ]
 }

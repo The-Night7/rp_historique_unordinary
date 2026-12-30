@@ -47,6 +47,13 @@ for (const [nom, { f, p }] of Object.entries(persos)) {
   if (!(stats && stats.chars[nom])) warn(`${w} : "${nom}" n'a pas de messages dans les logs (pas de page personnage, sa fiche n'est utilisée que dans les tableaux)`);
 }
 
+// 4 bis. progression (relevé du tableau des inscrits)
+const prog = read("progression.json");
+if (prog) {
+  if (!isDate(prog.releve)) err(`progression.json : releve invalide (${prog.releve})`);
+  (prog.persos || []).forEach(r => { for (const k of ["depart", "actuel", "points"]) if (typeof r[k] !== "number") err(`progression.json, ${r.nom || "?"} : "${k}" doit être un nombre`); if (r.paliers_doubles && !(Array.isArray(r.paliers_doubles) && r.paliers_doubles.every(v => typeof v === "number"))) err(`progression.json, ${r.nom || "?"} : "paliers_doubles" doit être une liste de niveaux`); });
+}
+
 // 5. mystères
 if (Array.isArray(myst)) myst.forEach(m => { try { new RegExp(m.regex); } catch (e) { err(`mysteres.json, « ${m.titre} » : regex invalide (${e.message})`); } (m.personnes || []).forEach(c => { if (!known.has(c)) warn(`mysteres.json, « ${m.titre} » : personne "${c}" inconnue`); }); });
 

@@ -213,3 +213,12 @@ a.bd-open{background:#fff2c9;color:#8a2a22}
 .tb-bar{position:static;padding:6px 10px;margin-bottom:8px}
 .bd-scroll:has(#bd-tout){overflow:hidden;cursor:default;border:1px solid var(--line);border-radius:10px;min-height:0}
 .bd-act b,.bd-act span{z-index:3}
+
+/* vignettes « Niveaux au fil du temps » */
+h3.lvt{margin:20px 0 4px}
+.lvgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(280px,100%),1fr));gap:12px;margin:10px 0 22px}
+.lvmini{padding:12px 14px}
+.lvmini-h{display:flex;justify-content:space-between;gap:10px;margin-bottom:4px}
+.lvmini-h a{font-weight:700}
+.lvmini-h span{white-space:nowrap}
+.lvmini svg{display:block;width:100%;height:auto}

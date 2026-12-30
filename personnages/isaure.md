@@ -26,6 +26,7 @@ Isaure se bat blessée à la jambe pendant l'attaque et en sort avec un « certa
 
 - 3/11 : 6.8
 - 24/12 : 7.6
+- 30/12 : 8.2 — Date du relevé : 8.2 dans le tableau des inscrits
 
 ## Sa fiche RP
 

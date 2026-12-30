@@ -144,6 +144,7 @@
   ],
   "niveaux_dates": [
     {"date": "2026-11-03", "niveau": 6.8},
-    {"date": "2026-12-24", "niveau": 7.6}
+    {"date": "2026-12-24", "niveau": 7.6},
+    {"date": "2026-12-30", "niveau": 8.2, "texte": "Date du relevé : 8.2 dans le tableau des inscrits"}
   ]
 }

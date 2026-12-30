@@ -13,7 +13,7 @@ function readJson(rel) {
   catch (e) { throw new Error(path.relative(root, f) + " : " + e.message); }
 }
 function loadAll() {
-  const D = { stats: readJson("stats.json"), actes: readJson("actes.json"), evenements: readJson("evenements.json"), mysteres: readJson("mysteres.json"), fils: readJson("fils.json"), tableaux: readJson("tableaux.json") };
+  const D = { stats: readJson("stats.json"), actes: readJson("actes.json"), evenements: readJson("evenements.json"), mysteres: readJson("mysteres.json"), fils: readJson("fils.json"), tableaux: readJson("tableaux.json"), progression: readJson("progression.json") };
   D.personnages = fs.readdirSync(path.join(dataDir, "personnages")).filter(f => f.endsWith(".json")).sort().map(f => readJson("personnages/" + f));
   return { D, ...loaderApi().assemble(D) };
 }

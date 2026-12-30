@@ -12,6 +12,7 @@ Tout le contenu est dans **`site/data/`**, en fichiers JSON lisibles. Il n'y a p
 | Les mystères (« Qui est l'homme aux cheveux bleus ? »…) | `site/data/mysteres.json` |
 | Les frises « Fils rouges » (Ember, atténuateur) | `site/data/fils.json` |
 | Les tableaux d'enquête d'Ember / Spectre / Arlequin | `site/data/tableaux.json` |
+| Niveau de départ, niveau actuel et points en cours (relevé du tableau des inscrits) ; `"paliers_doubles": [6.3]` = passer de 6.3 à 6.4 demande ×2 points | `site/data/progression.json` |
 | Les statistiques tirées des logs Discord | `site/data/stats.json` (généré par `tools/maj_stats.js`, **ne pas modifier à la main**) |
 
 Tout le reste (`site/app.js`, `site/style.css`, `site/loader.js`) est le code : inutile d'y toucher pour changer du contenu.

@@ -6,6 +6,10 @@
 
 Avocat, il envoie la lettre à Hizo, enquête sur les victimes de l'attaque et cherche un remède à la perte de capacité.
 
+## Level up datés
+
+- 2/10 : 7.1
+
 ## Sa fiche RP
 
 - **Identité** : Kaito Vance, 21 ans, avocat dirigeant le cabinet Vance & Associés, High Tier 5.8 (potentiel de contrôle 58 %), QI mesuré à 400, 1 m 75.

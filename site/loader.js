@@ -18,7 +18,8 @@
   const ren = (o, m) => { const r = {}; for (const k of Object.keys(o)) r[m[k] || k] = o[k]; return r; };
 
   function assemble(D) {
-    const C = { ACTS: [], EVENTS: [], ARCS: {}, FICHES: {}, FICHE_RP: {}, FICHE_CHRONO: {}, TRACKER: [], DEBLOCAGE: {}, NIVEAUX: {}, THREADS: [], MYSTERIES: [], BOARDS: [], IMAGES: {} };
+    const C = { ACTS: [], EVENTS: [], ARCS: {}, FICHES: {}, FICHE_RP: {}, FICHE_CHRONO: {}, TRACKER: [], DEBLOCAGE: {}, NIVEAUX: {}, PROGRESSION: { releve: "", persos: {} }, THREADS: [], MYSTERIES: [], BOARDS: [], IMAGES: {} };
+    if (D.progression) { C.PROGRESSION.releve = D.progression.releve; for (const p of D.progression.persos) C.PROGRESSION.persos[p.nom] = p; }
     C.ACTS = D.actes.map(a => ren(a, inv(M.act)));
     C.EVENTS = D.evenements.map(e => ren(e, inv(M.ev))).sort((a, b) => a.d < b.d ? -1 : a.d > b.d ? 1 : (a.e || a.d) < (b.e || b.d) ? -1 : 1);
     C.MYSTERIES = D.mysteres.map(m => ren(m, inv(M.myst)));
@@ -74,7 +75,7 @@
     base = base || "data/";
     const get = async f => { const r = await fetch(base + f, { cache: "no-cache" }); if (!r.ok) throw new Error(base + f + " : " + r.status + " " + r.statusText); try { return await r.json(); } catch (e) { throw new Error(base + f + " : JSON invalide (" + e.message + ")"); } };
     const D = {};
-    for (const [k, f] of [["stats", "stats.json"], ["actes", "actes.json"], ["evenements", "evenements.json"], ["mysteres", "mysteres.json"], ["fils", "fils.json"], ["tableaux", "tableaux.json"]]) D[k] = await get(f);
+    for (const [k, f] of [["stats", "stats.json"], ["actes", "actes.json"], ["evenements", "evenements.json"], ["mysteres", "mysteres.json"], ["fils", "fils.json"], ["tableaux", "tableaux.json"], ["progression", "progression.json"]]) D[k] = await get(f);
     const list = await get("personnages.json");
     D.personnages = await Promise.all(list.map(s => get("personnages/" + s + ".json")));
     return assemble(D);

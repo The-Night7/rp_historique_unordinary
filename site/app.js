@@ -130,9 +130,33 @@ function baseLevels(name) {
   const out = [...up];
   ps.forEach(p => { if (out.every(u => u[0] <= p[0] ? u[1] < p[1] : u[1] > p[1])) out.push(p); });
   out.sort((a, b) => a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : a[1] - b[1]);
+  const pr = CU.PROGRESSION.persos[name];
+  if (c && pr && c.first < out[0][0] && pr.depart < out[0][1]) { out.unshift([c.first, pr.depart, "Niveau de départ"]); return out; }
   const prev = f ? f.rows.map(r => r[0]).filter(v => v < out[0][1] && out[0][1] - v < .11) : [];
   if (c && prev.length && c.first < out[0][0]) out.unshift([c.first, Math.max(...prev), "Palier de sa fiche avant le premier level up daté"]);
   return out;
+}
+// Points nécessaires pour franchir un niveau (+0.1) : même barème que la colonne « Points Max » du tableau des inscrits.
+function levelCost(v) {
+  const n = Math.round(v * 10);
+  if (n <= 11) return 13;
+  if (n <= 14) return 7;
+  if (n <= 94) return 13 + 6 * Math.ceil((n - 19) / 5);
+  return n <= 98 ? 109 : n <= 99 ? 115 : 0;
+}
+// Niveau de base (départ → actuel) et total de points gagnés = paliers franchis + points en cours.
+// Le tableau met à 1 les personnages privés de capacité : on reprend alors leur niveau de base.
+function progression(name) {
+  const p = CU.PROGRESSION.persos[name]; if (!p) return null;
+  const bl = baseLevels(name), known = Math.max(p.depart, ...bl.map(x => x[1])), cripple = p.actuel <= 1 && p.depart > 1;
+  const now = cripple ? known : Math.max(p.actuel, known);
+  // paliers_doubles : niveaux dont le passage au suivant demande deux fois plus de points
+  const dbl = v => (p.paliers_doubles || []).some(x => Math.round(x * 10) === Math.round(v * 10)), cost = v => levelCost(v) * (dbl(v) ? 2 : 1);
+  let done = 0;
+  for (let n = Math.round(p.depart * 10); n < Math.round(now * 10); n++) done += cost(n / 10);
+  // tableau en retard sur un level up annoncé : ses points en cours datent d'avant, déjà comptés dans le palier
+  const cur = cripple || p.actuel >= now ? p.points : 0;
+  return { from: p.depart, now, done, cur, total: done + cur, cost: cost(now), dbl: dbl(now), cripple };
 }
 // Après l'attaque : niveau effectif = niveau de base à cette date × part de capacité disponible (recuperation_capacite).
 // Plancher à 1.0 : sans capacité, le personnage est Cripple.
@@ -143,6 +167,21 @@ function levelSeries(name) {
   const baseAt = d => { const l = bl.filter(p => p[0] <= d); return l.length ? l[l.length - 1][1] : f && f.rows.length ? Math.max(...f.rows.map(r => r[0])) : 0; };
   if (!baseAt(deb[0][0])) return bl;
   return [...before, ...deb.map(([d, mn, mx, t]) => { const base = baseAt(d), pc = (mn + mx) / 2; return [d, Math.max(1, Math.round(base * pc) / 100), `Capacité ${mn === mx ? mn : mn + "–" + mx} % de ${base.toFixed(1)} · ${t}`]; })];
+}
+// Vignette : une courbe par personnage, avec sa propre échelle verticale (les +0.1 restent visibles).
+function levelMini({ name, pts }) {
+  const W = 320, H = 120, L = 32, R = 10, TOP = 10, B = 22, t0 = T(START), t1 = T(END), col = ccol(name);
+  const vs = pts.map(p => p[1]), mn = Math.min(...vs), mx = Math.max(...vs), pad = Math.max(.1, (mx - mn) * .12), lo = mn - pad, hi = mx + pad;
+  const X = d => L + (T(d) - t0) / (t1 - t0) * (W - L - R), Y = v => H - B - (v - lo) / (hi - lo) * (H - B - TOP);
+  let s = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Niveau de ${esc(name)} : ${pts.map(p => fd(p[0]) + " " + p[1].toFixed(1)).join(", ")}">`;
+  ACTS.forEach(a => s += `<rect x="${X(a.from)}" y="${TOP}" width="${X(a.to) - X(a.from)}" height="${H - B - TOP}" fill="${a.color}" opacity=".08"/>`);
+  [mn, mx].forEach(v => s += `<line x1="${L}" x2="${W - R}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)"/><text x="${L - 6}" y="${Y(v) + 4}" text-anchor="end">${v.toFixed(1)}</text>`);
+  for (let m = 1; m < 12; m++) { const d = new Date(Date.UTC(2026, 7 + m, 1)).toISOString().slice(0, 10); if (d > END) break; s += `<text x="${X(d)}" y="${H - 6}">${MONTHS[(7 + m) % 12]}</text>`; }
+  let path = "";
+  pts.forEach(([d, v], i) => path += i ? `H${X(d)}V${Y(v)}` : `M${X(d)} ${Y(v)}`);
+  s += `<path d="${path}H${X(END)}" fill="none" stroke="${col}" stroke-width="2" stroke-linejoin="round"/>`;
+  pts.forEach(([d, v, note]) => s += `<circle cx="${X(d)}" cy="${Y(v)}" r="3.5" fill="${col}" stroke="var(--surface)" stroke-width="1.2" data-tip="${tp(name + " — " + v.toFixed(1), fd(d), tierOf(v) + (note ? " · " + note : ""))}"/>`);
+  return `<div class="card lvmini"><div class="lvmini-h"><a href="#/perso/${slug(name)}">${esc(name)}</a><span>${pts[0][1].toFixed(1)} → <b>${pts[pts.length - 1][1].toFixed(1)}</b></span></div>${s}</svg></div>`;
 }
 function levelLines(list, h = 380) {
   const W = 1000, padL = 34, padR = 110, padT = 14, padB = 28;
@@ -299,8 +338,8 @@ function viewPerso(name) {
   const lv = levelSeries(name);
   const lvChart = lv.length > 1 ? levelLines([{ name, pts: lv }], 230) : "";
   const rows = f ? f.rows : [];
-  const pe = c.pe || {}, peTot = pe.total || 0;
-  const peParts = [["training", "Entraînement"], ["fight", "Combat"]].filter(([k]) => pe[k]);
+  const pg = progression(name), peTot = pg ? pg.total : (c.pe || {}).total || 0;
+  const peTxt = pg ? `${pg.done} en paliers franchis, ${pg.cur} en cours sur ${pg.cost}${pg.dbl ? " (×2)" : ""}` : "annonces du bot";
   const sc = [...c.scenes].sort((x, y) => x[0] < y[0] ? 1 : -1);
   const pm = {}; sc.forEach(([d, , , m, w]) => w.forEach(n => { if (n === name || NOT_PERSO.has(n)) return; const p = pm[n] || (pm[n] = [n, 0, 0, d, d]); p[1]++; p[2] += m; if (d < p[3]) p[3] = d; if (d > p[4]) p[4] = d; }));
   const pa = Object.values(pm).sort((x, y) => y[1] - x[1] || y[2] - x[2] || x[0].localeCompare(y[0]));
@@ -310,7 +349,7 @@ function viewPerso(name) {
   <div class="hero">${av(name, true)}<div><h1>${esc(name)}</h1><p class="sub">${esc(a ? a.tag : f ? f.ecole : "")} · ${c.msgs} messages · vu du ${fd(c.first)} au ${fd(c.last)}</p></div></div>
   ${a ? `<p class="lead"><b>${esc(a.title)}.</b> ${esc(a.summary)}</p>` : ""}
   <div class="grid g2">
-   ${f ? `<div class="card fiche"><h3>Fiche (unodex)</h3><dl><dt>École</dt><dd>${esc(f.ecole)}</dd><dt>Taille</dt><dd>${esc(f.taille)}</dd><dt>Type</dt><dd>${esc(f.type)}</dd><dt>Capacité</dt><dd>${esc(f.ability)}</dd><dt>Nature</dt><dd>${esc(f.nature)}</dd>${rows.length ? `<dt>Niveau</dt><dd>${rows[0][0].toFixed(1)} → ${rows[rows.length - 1][0].toFixed(1)} · ${tierOf(rows[rows.length - 1][0])}</dd>` : ""}${peTot ? `<dt>Points d'évolution</dt><dd>${peTot} (${peParts.map(([k, l]) => l + " " + pe[k]).join(", ")})</dd>` : ""}</dl>${f.note ? `<div class="note">${esc(f.note)}</div>` : ""}</div>` :
+   ${f ? `<div class="card fiche"><h3>Fiche (unodex)</h3><dl><dt>École</dt><dd>${esc(f.ecole)}</dd><dt>Taille</dt><dd>${esc(f.taille)}</dd><dt>Type</dt><dd>${esc(f.type)}</dd><dt>Capacité</dt><dd>${esc(f.ability)}</dd><dt>Nature</dt><dd>${esc(f.nature)}</dd>${pg || rows.length ? (([a, b]) => `<dt>Niveau${pg && pg.cripple ? " de base" : ""}</dt><dd>${a.toFixed(1)} → ${b.toFixed(1)} · ${tierOf(b)}</dd>`)(pg ? [pg.from, pg.now] : [rows[0][0], rows[rows.length - 1][0]]) : ""}${peTot ? `<dt>Points d'évolution</dt><dd>${peTot} (${peTxt})</dd>` : ""}</dl>${f.note ? `<div class="note">${esc(f.note)}</div>` : ""}</div>` :
    `<div class="card fiche"><h3>Fiche</h3><p class="sub">Pas de fiche dans l'unodex pour ce personnage (ou personnage secondaire).${peTot ? ` Points d'évolution : ${peTot}.` : ""}</p></div>`}
    ${rows.length ? `<div class="card"><h3>Statistiques par palier</h3>${rows.length > 1 && rows.some(r => r[1].some((v, i) => v !== rows[0][1][i])) ? palierChart(rows) : ""}<div class="sel" id="rsel">${rows.map((r, i) => `<button data-i="${i}" class="${i === rows.length - 1 ? "on" : ""}">${r[0].toFixed(1)}</button>`).join("")}</div><div id="rad">${radar(rows[rows.length - 1][1], ccol(name))}</div></div>` : `<div class="card"><h3>Partenaires de scène <span class="sub">(messages échangés)</span></h3>${bars(c.partners.slice(0, 8), { href: n => CH[n] ? "#/perso/" + slug(n) : "" })}</div>`}
   </div>
@@ -387,16 +426,23 @@ function afterPerso(name) {
 }
 
 function viewEvo() {
-  const lines = Object.keys(CH).map(n => ({ name: n, pts: levelSeries(n) })).filter(x => x.pts.length >= 2 && new Set(x.pts.map(p => p[1])).size > 1);
-  const peList = Object.entries(CH).filter(([, c]) => (c.pe.total || 0) > 0).sort((a, b) => b[1].pe.total - a[1].pe.total).slice(0, 18);
-  const maxPE = peList[0][1].pe.total;
-  const ladder = Object.entries(FICHES).filter(([n]) => n !== "Arlequin").map(([n, f]) => [n, f.rows.filter(r => r[0] > 1)]).filter(([, r]) => r.length > 1).map(([n, r]) => [n, r[0][0], r[r.length - 1][0]]).filter(r => r[2] > r[1]).sort((a, b) => (b[2] - b[1]) - (a[2] - a[1]));
-  return `<h1>Évolutions & montées de niveau</h1><p class="lead">Les niveaux viennent des level up datés du serveur, complétés par les pseudos Discord, et les paliers dans l'unodex-rp. Les points d'évolution viennent des embeds du bot uru-chan.</p>
+  const lines = Object.keys(CH).map(n => ({ name: n, pts: levelSeries(n) })).filter(x => x.pts.length >= 2 && new Set(x.pts.map(p => p[1])).size > 1)
+    .sort((a, b) => b.pts[b.pts.length - 1][1] - a.pts[a.pts.length - 1][1] || a.name.localeCompare(b.name));
+  const hit = lines.filter(l => (CU.DEBLOCAGE || {})[l.name]), free = lines.filter(l => !hit.includes(l));
+  const prog = Object.keys(CU.PROGRESSION.persos).map(n => [n, progression(n)]);
+  const link = n => CH[n] ? `<a href="#/perso/${slug(n)}">${esc(n)}</a>` : `<span>${esc(n)}</span>`;
+  const ladder = prog.filter(([, p]) => p.now > p.from).sort((a, b) => (b[1].now - b[1].from) - (a[1].now - a[1].from) || b[1].now - a[1].now);
+  const peList = prog.filter(([, p]) => p.total > 0).sort((a, b) => b[1].total - a[1].total);
+  const maxPE = peList[0][1].total;
+  return `<h1>Évolutions & montées de niveau</h1><p class="lead">Les niveaux viennent des level up datés du serveur, complétés par les pseudos Discord et le tableau des inscrits.</p>
   <h2>Niveaux au fil du temps</h2>
-  <div class="card">${levelLines(lines)}<p class="sub">Seuls les personnages dont le niveau change au moins une fois figurent ici. Les chutes après l\'attaque du 20 octobre (atténuateur, seringues) et les recharges d\'Orrin donnent le niveau effectif : niveau de base × part de capacité disponible, jamais sous 1.0 (sans capacité, le personnage est Cripple). Bandes colorées : actes I à IV.</p></div>
+  <p class="sub">Seuls les personnages dont le niveau change au moins une fois figurent ici, du plus haut niveau actuel au plus bas. Chaque vignette a sa propre échelle : comparez les chiffres, pas les hauteurs. Bandes colorées : actes I à IV.</p>
+  ${hit.length ? `<h3 class="lvt">Capacité touchée par l'attaque du 20 octobre</h3><p class="sub">Niveau effectif après l'attaque : niveau de base × part de capacité disponible, jamais sous 1.0 (sans capacité, le personnage est Cripple).</p><div class="lvgrid">${hit.map(levelMini).join("")}</div>` : ""}
+  <h3 class="lvt">Progression</h3><div class="lvgrid">${free.map(levelMini).join("")}</div>
   <div class="grid g2" style="margin-top:14px">
-   <div class="card"><h3>Paliers de fiche (unodex)</h3><div class="scroll"><table><thead><tr><th>Perso</th><th>1er palier</th><th>Actuel</th><th>Gain</th></tr></thead><tbody>${ladder.map(([n, a, b]) => `<tr><td><a href="#/perso/${slug(n)}">${esc(n)}</a></td><td>${a.toFixed(1)}</td><td>${b.toFixed(1)} <span class="sub">${tierOf(b)}</span></td><td>+${(b - a).toFixed(1)}</td></tr>`).join("")}</tbody></table></div></div>
-   <div class="card"><h3>Points d'évolution gagnés</h3>${peList.map(([n, c]) => `<div class="bar"><a href="#/perso/${slug(n)}">${esc(n)}</a><div class="t" style="display:flex"><i style="width:${(c.pe.training || 0) / maxPE * 100}%;background:var(--lien);border-radius:999px 0 0 999px"></i><i style="width:${(c.pe.fight || 0) / maxPE * 100}%;background:var(--combat);border-radius:0 999px 999px 0"></i></div><span class="n">${c.pe.total}</span></div>`).join("")}<div class="legend"><span><i style="background:var(--lien)"></i>Entraînement</span><span><i style="background:var(--combat)"></i>Combat</span></div></div></div>`;
+   <div class="card"><h3>Niveau de départ → actuel</h3><div class="scroll"><table><thead><tr><th>Perso</th><th>Départ</th><th>Actuel</th><th>Gain</th></tr></thead><tbody>${ladder.map(([n, p]) => `<tr><td>${link(n)}</td><td>${p.from.toFixed(1)}</td><td>${p.now.toFixed(1)}${p.cripple ? "*" : ""} <span class="sub">${tierOf(p.now)}</span></td><td>+${(p.now - p.from).toFixed(1)}</td></tr>`).join("")}</tbody></table></div><p class="sub">* Niveau de base : capacité touchée par l'attaque, son niveau effectif est plus bas.</p></div>
+   <div class="card"><h3>Points d'évolution gagnés depuis le départ</h3>${peList.map(([n, p]) => `<div class="bar">${link(n)}<div class="t" style="display:flex" data-tip="${tp(n + " — " + p.total + " points", p.from.toFixed(1) + " → " + p.now.toFixed(1), p.done + " en paliers franchis · " + p.cur + " / " + p.cost + " en cours" + (p.dbl ? " (×2)" : ""))}"><i style="width:${p.done / maxPE * 100}%;background:var(--lien);border-radius:0"></i><i style="width:${p.cur / maxPE * 100}%;background:var(--combat);border-radius:0"></i></div><span class="n">${p.total}</span></div>`).join("")}<div class="legend"><span><i style="background:var(--lien)"></i>Paliers franchis</span><span><i style="background:var(--combat)"></i>En cours vers le suivant</span></div></div></div>
+  <p class="sub">Relevé du tableau des inscrits au ${fd(CU.PROGRESSION.releve)}, complété par les level up annoncés. Chaque +0.1 compte pour le nombre de points qu'il demande à ce niveau.</p>`;
 }
 
 function viewLieux(q) {
